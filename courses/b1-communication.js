@@ -1,14 +1,60 @@
 (() => {
 function createCommunicationLesson(id, title, sourcePages, goal, explanation, cards, questions) {
-  return {
-    id,
-    title,
-    sourcePages,
-    goal,
-    explanation,
-    cards,
-    questions: [...questions, supplementaryQuestions[id], ...extendedQuestions[id]]
-  };
+  const [firstPage, lastPage = firstPage] = sourcePages.match(/\d+/g).map(Number);
+  const allTerms = pagePractice.flatMap(({ items }) => items.map(({ term }) => term));
+
+  return Array.from({ length: lastPage - firstPage + 1 }, (_, pageIndex) => {
+    const page = firstPage + pageIndex;
+    const practice = pagePractice[page - 8];
+    const [firstItem, secondItem] = practice.items;
+    const selectedExplanation = explanation[pageIndex % explanation.length];
+    const choicesFor = (answer, itemIndex) => {
+      const distractors = [...new Set(allTerms.filter((term) => term !== answer))];
+      const start = (pageIndex * 11 + itemIndex * 73 + page) % distractors.length;
+      return [answer, distractors[start], distractors[(start + 37) % distractors.length]];
+    };
+
+    return {
+      id: `b1-communication-page-${page}`,
+      title: `${title} · page ${page}`,
+      sourcePages: String(page),
+      goal: `${goal} Situation ciblée : ${practice.focus}.`,
+      explanation: [
+        selectedExplanation,
+        `Dans « ${practice.focus} », ${firstItem.term} signifie ${firstItem.meaning} ; ${secondItem.term} exprime ${secondItem.meaning}.`
+      ],
+      cards: [{
+        title: practice.focus,
+        text: `${firstItem.term} · ${secondItem.term}`,
+        tone: cards[pageIndex % cards.length].tone
+      }],
+      questions: [
+        text(
+          `Complétez la situation « ${practice.focus} » : ${firstItem.example}`,
+          firstItem.term,
+          `L’expression « ${firstItem.term} » convient ici : ${firstItem.meaning}.`
+        ),
+        choice(
+          `Quel terme exprime « ${firstItem.meaning} » dans « ${practice.focus} » ?`,
+          choicesFor(firstItem.term, 0),
+          firstItem.term,
+          `« ${firstItem.term} » exprime ${firstItem.meaning}.`
+        ),
+        text(
+          `Complétez cet autre échange de « ${practice.focus} » : ${secondItem.example}`,
+          secondItem.term,
+          `On emploie « ${secondItem.term} » pour ${secondItem.meaning}.`
+        ),
+        choice(
+          `Que signifie « ${secondItem.term} » dans « ${practice.focus} » ?`,
+          choicesFor(secondItem.term, 1),
+          secondItem.term,
+          `Dans cette situation, « ${secondItem.term} » signifie ${secondItem.meaning}.`
+        )
+      ],
+      ...(pageIndex === 0 ? { legacyProgressIds: [id] } : {})
+    };
+  });
 }
 
 function choice(prompt, choices, answer, explanation) {
@@ -18,6 +64,65 @@ function choice(prompt, choices, answer, explanation) {
 function text(prompt, answer, explanation) {
   return { type: 'text', prompt, answer, explanation };
 }
+
+const evaluationLessons = [
+  {
+    id: 'b1-communication-page-236',
+    title: 'Évaluation · Lexique en contexte · page 236',
+    sourcePages: '236',
+    goal: 'Choisir une expression précise selon la situation.',
+    explanation: ['En contexte, vérifiez le sens, le registre et la nuance avant de choisir une expression.'],
+    cards: [{ title: 'Choix du mot', text: 'Sens · registre · contexte', tone: 'lilac' }],
+    questions: [
+      choice('Une personne paraît ordinaire au premier regard. Quelle expression convient ?', ['Elle ne paie pas de mine.', 'Elle coûte les yeux de la tête.', 'Elle est tirée à quatre épingles.'], 'Elle ne paie pas de mine.', 'Ne pas payer de mine décrit une apparence peu remarquable.'),
+      text('Complétez : Pour mettre fin à un désaccord, les deux parties cherchent un ______.', 'compromis', 'Un compromis est une solution qui tient compte des intérêts de chacun.'),
+      choice('Quelle expression indique une forte inquiétude ?', ['Se faire un sang d’encre', 'Avoir de l’allure', 'Saisir une occasion'], 'Se faire un sang d’encre', 'Cette expression signifie être très inquiet.'),
+      text('Complétez : Une plaisanterie organisée pour tromper momentanément quelqu’un est un ______.', 'canular', 'Un canular est une tromperie conçue pour surprendre ou amuser.')
+    ]
+  },
+  {
+    id: 'b1-communication-page-237',
+    title: 'Évaluation · Dialogues et réactions · page 237',
+    sourcePages: '237',
+    goal: 'Réagir avec tact et formuler une demande adaptée.',
+    explanation: ['Dans un échange, le conditionnel adoucit une demande et une réponse précise évite les malentendus.'],
+    cards: [{ title: 'Interaction', text: 'Demander · répondre · clarifier', tone: 'peach' }],
+    questions: [
+      choice('Quelle formulation est la plus courtoise pour demander un changement d’horaire ?', ['Pourriez-vous décaler la réunion ?', 'Décalez la réunion tout de suite.', 'Vous décalez la réunion.'], 'Pourriez-vous décaler la réunion ?', 'Le conditionnel rend la demande plus polie.'),
+      text('Complétez : Si tu ______, tu pourrais nous donner un coup de main. (vouloir)', 'voulais', 'Si + imparfait introduit ici une hypothèse suivie du conditionnel.'),
+      choice('Pour corriger une interprétation erronée, il vaut mieux…', ['expliquer calmement les faits', 'répéter la rumeur', 'accuser sans vérifier'], 'expliquer calmement les faits', 'Clarifier les faits aide à éviter qu’un malentendu s’installe.'),
+      text('Complétez : Je crains de ne pas ______ assister à la réunion.', 'pouvoir', 'Pouvoir exprime ici une impossibilité annoncée avec tact.')
+    ]
+  },
+  {
+    id: 'b1-communication-page-238',
+    title: 'Évaluation · Sens et reformulation · page 238',
+    sourcePages: '238',
+    goal: 'Reformuler une idée en respectant le sens et le registre.',
+    explanation: ['Une reformulation réussie conserve le sens tout en choisissant une tournure adaptée au registre.'],
+    cards: [{ title: 'Reformuler', text: 'Sens équivalent · registre adapté', tone: 'mint' }],
+    questions: [
+      text('Complétez l’expression : saisir une ______, c’est profiter d’une situation favorable.', 'occasion', 'Saisir une occasion signifie profiter d’une opportunité.'),
+      choice('Quelle phrase exprime une concession ?', ['Bien qu’il soit inquiet, il accepte le poste.', 'Parce qu’il est inquiet, il refuse le poste.', 'Il est inquiet, donc il attend.'], 'Bien qu’il soit inquiet, il accepte le poste.', 'Bien que introduit une concession et se construit avec le subjonctif.'),
+      choice('« Être fauché » signifie…', ['manquer d’argent', 'être très élégant', 'avoir beaucoup de temps'], 'manquer d’argent', 'Fauché est une expression familière pour dire que l’on n’a plus d’argent.'),
+      text('Dans « sous huitaine », le délai est d’environ ______ jours.', 'huit', 'Sous huitaine signifie dans les huit jours environ.')
+    ]
+  },
+  {
+    id: 'b1-communication-page-239',
+    title: 'Évaluation · Synthèse communicative · page 239',
+    sourcePages: '239',
+    goal: 'Mobiliser le vocabulaire et les structures du parcours.',
+    explanation: ['Pour vérifier une réponse, contrôlez la construction grammaticale autant que le sens global de la phrase.'],
+    cards: [{ title: 'Synthèse', text: 'Précision · cohérence · nuance', tone: 'blue' }],
+    questions: [
+      choice('Un rapport réalisé trop vite et sans soin est un rapport…', ['bâclé', 'prometteur', 'polyvalent'], 'bâclé', 'Bâclé signifie fait sans soin, souvent trop rapidement.'),
+      text('Un imprévu qui retarde une action est un ______.', 'contretemps', 'Un contretemps perturbe le déroulement prévu.'),
+      choice('Quelle phrase rapporte une supposition concernant le passé ?', ['Il aura oublié le rendez-vous.', 'Il oublie son agenda.', 'Il oubliera le rendez-vous demain.'], 'Il aura oublié le rendez-vous.', 'Le futur antérieur peut exprimer une hypothèse sur un fait passé.'),
+      text('Complétez : Une personne très soignée est tirée à quatre ______.', 'épingles', 'L’expression « tiré à quatre épingles » décrit une tenue très soignée.')
+    ]
+  }
+];
 
 const supplementaryQuestions = {
   quantites: choice('Quel mot indique une quantité trop importante ?', ['trop de', 'peu de', 'à peine'], 'trop de', 'Trop de indique une quantité supérieure à ce qui est souhaité.'),
@@ -363,6 +468,246 @@ const extendedQuestions = {
 };
 
 window.eduardingoCourses = window.eduardingoCourses || [];
+const pagePractice = `
+Les cafés de Paris|regorge|contenir en grande quantité|Ce quartier ___ de petites adresses.|une foule de|un très grand nombre de|Le marché attire ___ visiteurs le dimanche.
+Quantités et proportions|une poignée|une petite quantité de|Il ne reste qu’___ d’olives dans le plat.|à peine|presque pas|Nous avons ___ eu le temps de réserver.
+Le restaurant isolé|un trou perdu|un lieu très éloigné|Ils vivent dans un endroit que tous appellent ___.|au bout du monde|très loin de tout|Le hameau se trouve ___, loin de la gare.
+Répondre par la négative|ne fréquente plus|cesser de faire quelque chose|Depuis son déménagement, elle ___ ce café.|aucun|pas un seul|Il n’y avait ___ client dans la salle.
+Une famille peu ordinaire|se ressemblent|avoir une apparence semblable|Les deux sœurs ___ beaucoup.|comme deux gouttes d’eau|être presque identique|À première vue, ces jumeaux sont ___.
+Comparer des descriptions|aussi|dans la même mesure|Cette maison est ___ lumineuse que l’autre.|à peu près|de manière approximative|Le jardin fait ___ la même superficie.
+La résidence secondaire|spacieux|offrir beaucoup d’espace|Le salon est assez ___ pour recevoir tout le monde.|une résidence secondaire|un logement utilisé surtout pour les séjours|Ils passent leurs vacances dans ___ à la campagne.
+Décrire une maison|poutre|une pièce longue qui soutient un plafond|Une grosse ___ traverse le plafond du séjour.|façade|le côté extérieur principal d’un bâtiment|La ___ de la maison donne sur la place.
+Au magasin de bricolage|un embout|une pièce qui s’adapte à l’extrémité d’un outil|Il me faut ___ compatible avec cette perceuse.|une perceuse|un outil qui fait des trous|Pour fixer l’étagère au mur, prends ___.
+Choisir un outil|sert à|avoir pour fonction de|Cette clé ___ serrer les écrous.|mesurer|déterminer une longueur ou une quantité|Avant de couper la planche, il faut la ___.
+Problèmes de voisinage|tailler|couper pour donner une forme|Le voisin doit ___ la haie avant l’été.|une haie mitoyenne|une clôture végétale partagée|Les deux jardins sont séparés par ___.
+Parler au voisin|débroussailler|enlever les broussailles d’un terrain|Il faut ___ le passage derrière le garage.|à l’amiable|sans recourir à un conflit|Ils ont réglé le désaccord ___.
+Assistance technique|redémarrer|éteindre puis rallumer un appareil|Après le blocage, essayez de ___ l’ordinateur.|brancher|relier un appareil à une prise|Pour remettre l’imprimante en marche, il faut la ___.
+Décrire une panne|se bloquer|cesser de fonctionner ou de bouger|Mon écran vient de ___.|déconnecté|perdre la liaison avec un réseau|L’appareil s’est ___ du réseau sans prévenir.
+Une crevaison|une crevaison|un trou ou une fuite dans un pneu|La voiture est immobilisée à cause d’___.|un pneu crevé|un pneu endommagé qui perd son air|Nous devons remplacer ___ avant de repartir.
+Réparations et verbes pronominaux|se répare|être remis en état de marche|Cette serrure ___ facilement.|se vend|être proposé à l’achat|Dans ce magasin, le modèle ___ très bien.
+Déjeuner ensemble|manger un morceau|prendre un repas léger|On peut ___ avant de reprendre le travail.|inviter|proposer à quelqu’un de participer|Ils vont ___ leurs collègues à déjeuner.
+Mettre un élément en relief|C’est la cheffe qui|construction qui met le sujet en valeur|___ a choisi le menu.|C’est la sauce que|construction qui met un complément en valeur|___ Léa préfère.
+La préparation d’une sauce|relever|rendre un goût plus fort ou plus épicé|Une pointe de poivre suffit à ___ la sauce.|assaisonner|ajouter des ingrédients pour donner du goût|N’oublie pas d’___ les légumes avant de servir.
+Décrire un plat|onctueuse|d’une texture douce et crémeuse|La soupe est épaisse et ___.|acidulé|qui a une saveur légèrement acide|Le citron donne au dessert un goût ___.
+Un été changeant|se couvrir|devenir nuageux|Depuis midi, le ciel ne cesse de ___.|se rafraîchir|devenir moins chaud|En soirée, l’air va ___.
+Parler du temps|bruiner|tomber une pluie très fine|Il va ___ toute la matinée, sans forte averse.|menaçant|qui annonce un risque ou un danger|Le ciel est noir et l’orage semble ___.
+Un froid de canard|gelée|une couche de glace formée par le froid|La ___ a rendu les routes glissantes.|verglas|une fine couche de glace sur le sol|Les automobilistes avancent prudemment à cause du ___.
+Les phénomènes météo|giboulée|une averse brève et soudaine|Une ___ de mars a surpris les promeneurs.|rafale|un coup de vent soudain et fort|Une ___ a fait claquer les volets.
+Surmenage|surmenage|une fatigue causée par un excès de travail|Après plusieurs semaines sans repos, elle souffre de ___.|as une petite mine|avoir l’air fatigué ou malade|Tu ___ aujourd’hui, as-tu bien dormi ?
+Parler de santé|tiré d’affaire|être sorti d’une situation grave|Après l’opération, il est enfin ___.|sa convalescence|la période de rétablissement après une maladie|Elle se repose pendant ___.
+Il récupère|se remettre|retrouver progressivement sa santé|Après la grippe, il lui faut du temps pour ___.|une complication|un problème qui s’ajoute à une maladie|Le médecin surveille l’apparition d’___.
+Vocabulaire du rétablissement|remis sur pied|avoir retrouvé ses forces|Quelques jours de repos l’ont ___.|un traitement|des soins destinés à soigner une maladie|Le médecin lui a prescrit ___ adapté.
+Un pot au bureau|pointé|arriver familièrement à un endroit|Il s’est ___ au bureau avec un gâteau.|éclipsée|partir discrètement|Après avoir salué tout le monde, elle s’est ___.
+Décrire les mouvements|gesticule|faire de grands gestes|Il ___ en racontant son aventure.|se déplacer|changer de place ou de lieu|Les participants peuvent ___ librement dans la salle.
+Pétrifiés|pétrifiés|rester immobile sous l’effet d’une émotion|En entendant le bruit, ils sont restés ___.|scotché à|rester fixé à quelque chose|Il est resté ___ l’écran toute la soirée.
+Exprimer l’immobilité|pas bougé d’un pouce|rester complètement immobile|Même surpris, le gardien n’a ___.|figée|devenir soudain immobile|À l’annonce, elle s’est ___ sur place.
+Au cours de gym|s’allonger|prendre une position horizontale|Après l’échauffement, il faut ___ sur le tapis.|contracter|tendre un muscle|Le professeur demande de ___ les abdominaux.
+Construire une exclamation|Comme|forme exclamative qui marque l’intensité|___ cette salle est grande !|Quel|forme exclamative suivie d’un nom|___ effort vous avez fourni !
+Bilan 1 : décrire une action|s’accroupir|se baisser en pliant les jambes|Pour ramasser la balle, l’enfant doit ___.|s’immobiliser|arrêter tout mouvement|Au signal, les coureurs doivent ___.
+Bilan 1 : gestes et postures|étendu|être allongé sur une surface|Le blessé est ___ sur le canapé.|un mouvement brusque|bouger soudainement et rapidement|Il a évité la porte par ___.
+Des nouvelles d’Elsa|Que devient|demander ce qu’une personne fait maintenant|___ Elsa depuis son départ à Lyon ?|rester en contact|continuer à communiquer|Même à distance, ils essaient de ___.
+Donner des nouvelles|au courant|être informé d’une situation|Je ne suis pas ___ de son changement de poste.|eu des nouvelles|recevoir des informations récentes|As-tu ___ de tes anciens collègues ?
+Le temps passe|ça fait des lustres|cela fait très longtemps|___ que nous ne nous sommes pas vus !|reprendre contact|communiquer de nouveau après une période|Après des années, elle a décidé de ___ avec son amie.
+Parler du passé récent|depuis|marque le point de départ d’une durée|Il travaille ici ___ trois mois.|n’ai plus de nouvelles|ne plus recevoir d’informations|Depuis le déménagement, je ___ de mes voisins.
+Un coup de main|donner un coup de main|aider concrètement quelqu’un|Peux-tu me ___ pour porter ces cartons ?|avoir recours à|faire appel à une personne ou à un service|Pour le déménagement, ils vont ___ des professionnels.
+Reformuler une aide|se faire aider|recevoir l’aide d’une autre personne|Elle va ___ pour repeindre la cuisine.|secondé|être aidé dans une tâche|Le responsable est ___ par son équipe.
+Un soutien sans faille|bras droit|un collaborateur de confiance|Son assistant est son ___.|sans faille|constant et solide|Il lui apporte un soutien ___.
+Comprendre une collaboration|se secondent|s’entraider dans un travail|Les deux collègues ___ pendant le projet.|épaulée|recevoir un appui|La nouvelle recrue a été ___ par un mentor.
+C’est envisageable ?|envisageable|possible à considérer ou à réaliser|Un séjour d’un an à Rome est-il ___ pour toi ?|Ça te dirait|demander si une proposition plaît|___ de partir en voyage en septembre ?
+Demander et accepter|accepté|dire oui à une proposition|Elle a ___ l’invitation à dîner.|refuser|décliner une proposition avec tact|Il a dû ___ l’offre, faute de temps.
+Service technique|donner suite à|traiter une demande et y répondre|Le service va ___ votre réclamation.|occupée|une ligne téléphonique déjà utilisée|Je rappellerai plus tard, la ligne est ___.
+Laisser un message|rappellera|téléphoner de nouveau|Le technicien vous ___ dans l’après-midi.|transmettre|faire parvenir une information|Merci de ___ votre demande au responsable.
+Une réunion importante|serait-il possible de… ?|formule polie pour demander|___ déplacer la réunion à jeudi ?|un ordre du jour|la liste des sujets à traiter en réunion|Les participants ont reçu ___ avant la séance.
+Parler d’une réunion|une convocation|un avis officiel demandant d’assister à une réunion|Chaque membre a reçu ___ par courriel.|un compte rendu|un texte qui résume une réunion|La secrétaire rédige ___ après la séance.
+En marge d’une réunion|convoquer|demander officiellement à quelqu’un d’assister|La direction va ___ les responsables lundi.|prendre la parole|commencer à parler devant un groupe|Après le rapport, la déléguée souhaite ___.
+Organiser une conférence|faire parvenir|envoyer à une personne|Peux-tu ___ les documents aux participants ?|ajourner|reporter une réunion ou une décision|Faute de quorum, il faut ___ la séance.
+Les responsabilités : négligence|une négligence|un manque d’attention dans une tâche|Le dossier a été perdu à cause d’___.|accuser|affirmer qu’une personne a commis une faute|Il refuse d’___ son collègue sans preuve.
+Décrire une faute|une omission|un élément qui a été oublié|L’absence de signature est une simple ___.|reconnaître sa faute|admettre avoir commis une erreur|Après vérification, il a fini par ___.
+Prendre ses responsabilités|rendre compte de|expliquer ce que l’on a fait|Le chef doit ___ ses décisions à l’équipe.|accéder à des responsabilités|obtenir un poste avec plus de responsabilités|Après sa promotion, elle va ___ importantes.
+Répondre de ses actes|assumer|accepter la responsabilité d’une action|Il doit ___ les conséquences de son choix.|réparer le préjudice|compenser un dommage causé|L’entreprise devra ___ subi par les clients.
+Un conflit familial|un désaccord|une divergence d’opinions|Le repas s’est terminé par ___ entre les deux frères.|prendre une décision|choisir après avoir réfléchi|Ils doivent ___ avant la fin de la semaine.
+Comprendre un conflit|reproche|exprimer un grief contre quelqu’un|Elle lui ___ de ne pas l’avoir prévenue.|s’entendre|parvenir à une relation ou un accord harmonieux|Malgré leurs différences, ils arrivent à ___.
+Calmons le jeu|apaiser|rendre une situation moins tendue|La médiatrice tente d’___ les esprits.|un différend|un désaccord entre des personnes|Les deux voisins cherchent à régler ___.
+Négocier un compromis|arbitrage|une décision prise par une personne neutre|Ils ont demandé l’___ pour trancher le litige.|trancher|prendre une décision définitive|Le comité doit ___ entre les deux propositions.
+Un compromis en vue|trouver une issue|découvrir une solution à une difficulté|Les collègues espèrent ___ au conflit.|empoisonner l’atmosphère|rendre une ambiance très désagréable|Les reproches répétés finissent par ___.
+Les mots du désaccord|mettre de l’eau dans son vin|atténuer ses exigences|Pour avancer, chacun devra ___.|donner raison à|reconnaître qu’une personne a raison|Le juge refuse de ___ à l’une des parties.
+Sacré Paul !|un canular|une tromperie organisée pour faire rire|L’annonce de sa promotion était en réalité ___.|plaisanter|dire quelque chose pour amuser|Il aime ___ avec ses collègues.
+Comprendre une plaisanterie|prends pas au sérieux|considérer une parole comme vraie|Ne le ___, il plaisante.|se moquer de|rire de quelqu’un ou le tourner en dérision|Il ne faut pas ___ son accent.
+Des menteurs|raconte des salades|inventer des histoires peu crédibles|Il ___ encore pour éviter d’expliquer son retard.|ment comme il respire|mentir très souvent et sans hésiter|On ne le croit plus, il ___.
+Distinguer mensonge et vérité|duperie|action de tromper quelqu’un|Les clients ont découvert une ___.|de mauvaise foi|refuser de reconnaître la vérité|Il sait qu’il a tort, mais il continue d’être ___.
+Il y a pire malheur|un sous-entendu|une idée exprimée de façon indirecte|Sa remarque contient ___ sur leur retard.|ironie|une manière de dire le contraire de ce qu’on pense|Le sourire montre qu’il s’agit d’___.
+Faire une allusion|insinuer|laisser entendre une idée sans la dire directement|Elle semble ___ qu’il a oublié le rendez-vous.|faire allusion à|évoquer indirectement une personne ou une chose|Son commentaire semble ___ un ancien conflit.
+Tu vois ce que je veux dire ?|l’antiphrase|dire le contraire de sa pensée pour ironiser|« Quelle journée merveilleuse ! » sous la pluie relève de ___.|un double sens|une expression qui peut se comprendre de deux façons|Sa formule joue sur ___.
+Reconnaître le sarcasme|sarcastique|qui exprime une moquerie mordante|Son commentaire ___ a blessé son collègue.|insinuation|une suggestion indirecte, souvent malveillante|Il a compris l’___ derrière cette remarque.
+Bilan 2 : proposer son aide|prêter main-forte|apporter une aide concrète|Les voisins sont venus ___ pour le déménagement.|un coup de main|une aide ponctuelle|Un ami m’a donné ___ pour monter l’armoire.
+Bilan 2 : gérer un désaccord|une issue|une solution à une difficulté|Ils cherchent ___ acceptable pour les deux équipes.|un compromis|un accord qui comporte des concessions|Après négociation, ils ont trouvé ___.
+Un colloque|un colloque|une rencontre consacrée à un sujet d’étude|La chercheuse présente son travail lors d’___.|souhaiter la bienvenue|accueillir chaleureusement des personnes|La présidente va ___ aux participants.
+L’infinitif passé|après avoir|construction qui marque une action antérieure|___ examiné les chiffres, le comité a voté.|avoir défendu|avoir soutenu une idée ou une personne|Il est fier d’___ son projet devant le jury.
+Une stratégie contestable|contester|exprimer un désaccord avec une décision|Plusieurs élus vont ___ la nouvelle stratégie.|un point de vue|une manière personnelle de considérer un sujet|La journaliste lui demande de préciser son ___.
+Nuancer une opinion|émettre une réserve|exprimer un doute ou une objection|La chercheuse souhaite ___ sur cette conclusion.|un argument|une raison avancée pour soutenir une idée|Il présente ___ en faveur du projet.
+Une rebelle|persuadé que|croire fermement quelque chose|Je ne suis pas ___ cette mesure soit efficace.|prêcher une convaincue|parler à une personne déjà d’accord|Inutile de ___ : elle partage déjà ton avis.
+Relier deux idées|bien que|introduire une concession suivie du subjonctif|___ le dossier soit incomplet, le débat continue.|quoique|introduire une concession, suivi du subjonctif|___ la décision soit contestée, elle est appliquée.
+Rumeur ou réalité ?|prétendre|affirmer quelque chose sans le démontrer|Il ___ avoir vu le directeur hier soir.|une rumeur|une information non vérifiée qui circule|Cette histoire n’est qu’___.
+Au conditionnel|aurait|forme qui peut marquer une information non confirmée|Le journal écrit qu’il ___ démissionné.|colporter|répandre une rumeur|Il ne faut pas ___ des informations incertaines.
+Une mise au point|sans ambages|de façon directe et franche|Elle a expliqué ___ pourquoi elle refusait.|faire une mise au point|clarifier une situation ou corriger un malentendu|Le directeur veut ___ après la réunion.
+Vocabulaire de la confidence|divulguer|révéler une information qui devait rester secrète|Il ne faut pas ___ ce détail personnel.|une confidence|une information privée confiée à quelqu’un|Elle lui a fait ___ sur sa famille.
+Des confidences|sous le sceau du secret|en demandant que l’information reste secrète|Il lui a parlé ___, sans vouloir que cela se sache.|une indiscrétion|une révélation imprudente d’un secret|Son commentaire a constitué ___.
+Garder un secret|se taire|ne pas parler d’une information|Elle a choisi de ___ pour protéger son amie.|tenu parole|faire ce qu’on a promis|Il a ___ et n’a rien répété.
+Réagir à un comportement|ça ne va pas la tête|formule familière de reproche|Tu as failli renverser ce piéton : ___ ?|manquer de courtoisie|ne pas se comporter poliment|Couper la parole à son hôte, c’est ___.
+Réprimander|s’indigner|montrer fortement son mécontentement|Les riverains vont ___ contre le bruit nocturne.|réprimander|faire un reproche à quelqu’un|La professeure a dû ___ l’élève qui interrompait.
+C’est fichu !|c’est du joli|formule ironique pour reprocher une maladresse|Tu as renversé toute la sauce : ___ !|en mille morceaux|cassé en de nombreux fragments|Le vase est tombé et s’est brisé ___.
+Réagir à un accident|quelle malchance|exclamation devant un événement fâcheux|La roue est crevée juste avant le départ : ___ !|fichu|être perdu ou ne plus pouvoir être réparé|Sans sauvegarde, le fichier est ___.
+De mauvaises nouvelles|tombé gravement malade|devenir très malade|Son collègue est ___ et doit rester à l’hôpital.|une tumeur|une masse de cellules anormales|Les examens ont révélé ___.
+Parler d’un traitement|guérir|retrouver la santé|Avec les soins, elle espère ___.|prescrire|ordonner un traitement médical|Le médecin va ___ un repos de quelques jours.
+Suivre un projet|l’état d’avancement|le degré de progression d’un projet|La directrice demande ___ des travaux.|une étape|une phase d’un processus|La validation du budget est ___ importante.
+Le vocabulaire du projet|une échéance|la date limite fixée pour une tâche|Il faut terminer le rapport avant ___.|aboutir|arriver à un résultat|Après plusieurs mois, les négociations vont ___.
+Il faut s’adapter|s’adapter à|modifier son comportement selon une situation|Les salariés doivent ___ aux nouveaux outils.|contrainte de|être obligée de faire quelque chose|L’équipe est ___ revoir son calendrier.
+Évoluer au travail|s’aligner sur|adopter les mêmes règles ou objectifs|La filiale doit ___ les normes du groupe.|une mutation|un changement profond d’une situation|La numérisation entraîne ___ du secteur.
+C’est ni fait ni à faire !|bâclé|fait trop vite et sans soin|Le dossier est incomplet et ___.|ni fait ni à faire|très mal réalisé et inutilisable|Cette installation est inutilisable : c’est ___.
+Corriger un travail|relire|lire de nouveau pour corriger|Avant de rendre le rapport, il faut le ___.|corriger|repérer et réparer les erreurs|La responsable va ___ les fautes de calcul.
+Que d’éloges !|un éloge|une appréciation très positive|La directrice a prononcé ___ du travail de l’équipe.|remarquables|qui méritent d’être remarqués ou admirés|Elle a obtenu des résultats ___.
+Améliorer un rapport|à la hâte|trop rapidement, sans prendre assez de temps|Il a terminé le tableau ___ et a laissé des erreurs.|soigné|fait avec attention et précision|Son travail est clair et ___.
+Quand partir ?|préférer que|exprimer un choix, suivi du subjonctif|Je ___ nous partions tôt le matin.|redouter|craindre qu’un événement arrive|Elle ___ les embouteillages de vendredi.
+Nuancer une préférence|avoir une prédilection pour|aimer particulièrement quelque chose|Il ___ les romans historiques.|raffoler de|aimer beaucoup, dans un registre familier|Les enfants ___ cette tarte aux pommes.
+Ça ne te manque pas ?|se passer de|vivre sans quelque chose|Depuis un an, elle ___ viande.|ne plus|marquer la fin d’une habitude|Il ___ boit de café le soir.
+Exprimer l’indifférence|ne pas déplaire|plaire assez pour être accepté|Cette idée ___, même si ce n’est pas mon premier choix.|cela m’est égal|ne pas avoir de préférence|Pour le lieu du repas, ___.
+Confusion ?|confondre|prendre une personne ou une chose pour une autre|Je ___ toujours les deux jumeaux.|se ressembler|avoir une apparence proche|Ces deux frères ___ beaucoup.
+Identifier une erreur|un quiproquo|un malentendu qui entraîne une confusion|L’invitation a créé ___ : chacun croyait parler d’une autre date.|une inversion|un échange accidentel de l’ordre de deux éléments|Une ___ des prénoms a provoqué l’erreur.
+Quelle gaffe !|une gaffe|une parole ou une action maladroite|Il a fait ___ en révélant la surprise.|une indiscrétion|une révélation imprudente|Parler de son voyage malgré sa demande était ___.
+Réparer une maladresse|commettre un faux pas|faire une erreur de comportement|Il a ___ en évoquant le sujet devant sa famille.|remédier à|corriger un problème ou une difficulté|Elle cherche à ___ cette erreur.
+Bilan 3 : malentendus|un malentendu|une interprétation erronée d’un échange|La dispute est née d’___.|donner la parole|permettre à quelqu’un de s’exprimer|La présidente va ___ au dernier intervenant.
+Bilan 3 : conséquences|se solder par|se terminer par un résultat|La négociation s’est ___ un accord.|reformuler|exprimer la même idée autrement|Pour vérifier qu’il a compris, il va ___ la demande.
+Un homme remarquable|avenant|aimable et agréable au premier contact|Le nouveau collègue est très ___.|avoir un abord facile|être facile à approcher|Malgré son poste, il ___.
+Concession et caractère|même si|introduire une concession suivie de l’indicatif|___ elle est réservée, elle prend souvent la parole.|bien que|introduire une concession suivie du subjonctif|___ il soit discret, tout le monde le connaît.
+Tracas de voisinage|avoir le culot de|oser faire quelque chose d’inconvenant|Il ___ laisser ses déchets devant notre porte.|sans gêne|qui ne respecte pas les convenances|Son comportement ___ a irrité les voisins.
+Décrire une personne|serviable|qui aime aider les autres|Notre concierge est toujours ___.|rancunier|qui garde longtemps le souvenir d’une offense|Il reste ___ après leur dispute.
+Une conduite inadmissible|effronté|qui manque de respect avec audace|L’élève a répondu d’un ton ___.|se prendre pour|se croire supérieur à ce que l’on est|Il ___ le chef et donne des ordres à tous.
+Juger un comportement|inadmissible|qui ne peut être accepté|Laisser le chien sans surveillance est ___.|être à la hauteur|avoir les capacités nécessaires|Elle a montré qu’elle ___ de la mission.
+Tu rêves, ma chérie !|se faire des illusions|croire à tort qu’un souhait va se réaliser|Il ___ en pensant devenir célèbre du jour au lendemain.|un espoir|un sentiment qu’une issue favorable est possible|La jeune artiste garde ___ de participer au festival.
+Vocabulaire de l’apparence|une illusion|une croyance trompeuse ou irréelle|Croire que tout sera facile est parfois ___.|une attente|ce qu’on espère voir se produire|Le public avait ___ de voir le film en avant-première.
+Il ne paie pas de mine|ne pas payer de mine|avoir une apparence modeste ou peu impressionnante|Cet immeuble ___, mais il abrite un atelier célèbre.|paraître|donner une certaine impression|Il ___ calme, pourtant il est très inquiet.
+Distinguer apparence et réalité|en réalité|ce qui est vrai contrairement aux apparences|Il semblait pauvre, mais ___ il possédait plusieurs maisons.|sembler|donner l’impression d’être|Ce candidat ___ peu expérimenté au premier abord.
+Retomber sur terre|revenir à la réalité|cesser de croire à une illusion|Après l’échec du projet, il a dû ___.|une désillusion|la perte d’un espoir ou d’une illusion|La fermeture du théâtre fut ___ pour les habitants.
+Corriger une idée fausse|sous-estimer|évaluer trop bas une capacité ou une difficulté|Ne ___ pas le travail nécessaire.|avoir la grosse tête|devenir prétentieux à cause de son succès|Depuis sa promotion, il ___.
+Comment s’y prendre ?|à la va-vite|trop rapidement et sans méthode|Il a réparé la chaise ___ et elle est déjà cassée.|foncer tête baissée|agir sans réfléchir aux conséquences|Avant de signer, ne va pas ___.
+Décrire une méthode|en long et en large|avec beaucoup de détails|Elle a raconté ___ les étapes de la visite.|méthodiquement|en suivant une méthode organisée|Pour éviter les oublis, classe les documents ___.
+Par quels moyens ?|par quels moyens|en utilisant quelles ressources ou méthodes|Je voudrais savoir ___ l’équipe a obtenu ce résultat.|au moyen de|en utilisant un outil ou un procédé|Le technicien a ouvert la porte ___ d’une clé spéciale.
+Vocabulaire des moyens|à l’aide de|en se servant de quelque chose|Ils ont déplacé l’armoire ___ sangles.|un intermédiaire|une personne ou un moyen qui facilite un contact|La vente s’est faite par ___.
+Je n’y arriverai jamais !|baisser les bras|abandonner face à une difficulté|Même si l’exercice est difficile, ne ___ pas.|être au bout du rouleau|être épuisé et découragé|Après des semaines sans repos, il est ___.
+Surmonter une difficulté|redoubler d’efforts|faire encore plus d’efforts|Pour réussir, elle devra ___.|se décourager|perdre son courage ou son espoir|Ne te laisse pas ___ par ce premier échec.
+Bredouille !|revenir bredouille|revenir sans avoir obtenu ce qu’on cherchait|Les enquêteurs sont ___ faute de nouveaux indices.|faire chou blanc|ne rien obtenir malgré une tentative|Après plusieurs appels, il a ___.
+Exprimer un échec|avoir beau|faire quelque chose sans obtenir le résultat voulu|Il ___ insister, personne ne répond.|en vain|sans succès|Elle a cherché ses clés ___.
+Je me fais un sang d’encre|se faire un sang d’encre|être très inquiet|Sa fille est en retard et elle ___ .|une inquiétude|un sentiment de souci ou de peur|L’annonce a provoqué ___ chez les parents.
+Nommer ses craintes|une appréhension|une crainte avant un événement|Il ressent ___ avant son entretien.|redouter|craindre fortement quelque chose|Elle ___ l’examen oral.
+Un examen redouté|avoir le trac|être très nerveux avant une épreuve|Avant de monter sur scène, il ___.|redoutable|qui inspire une grande crainte|Le jury est exigeant et l’épreuve paraît ___.
+Vocabulaire de la peur|être mort de peur|avoir extrêmement peur, familièrement|En entendant le bruit, le campeur était ___.|une crainte|un sentiment de peur ou d’inquiétude|Elle a exprimé ___ de perdre son emploi.
+Un personnage fascinant|ambivalent|qui fait naître des sentiments opposés|Son attitude ___ suscite à la fois admiration et méfiance.|ressentir|éprouver une émotion ou une sensation|Elle commence à ___ de la compassion.
+Nommer une émotion|la compassion|un sentiment de sympathie pour la souffrance d’autrui|Il a montré ___ envers les victimes.|l’admiration|un sentiment de respect et d’estime|Le public éprouve ___ pour cette artiste.
+Des liens distendus|un malaise|un sentiment de gêne ou d’inconfort|Un ___ s’est installé entre les deux amis.|des liens distendus|des relations devenues moins étroites|Après leur dispute, ils entretiennent ___.
+Réparer une relation|renouer|rétablir une relation interrompue|Après des années, elles ont décidé de ___.|couper les ponts|rompre toute relation|Après la trahison, il a voulu ___.
+Bilan 4 : les relations|tirer un trait sur|décider de ne plus penser à quelque chose|Elle veut ___ cette ancienne querelle.|décevoir|ne pas répondre aux attentes de quelqu’un|Son absence risque de ___ ses amis.
+Bilan 4 : décrire un lien|se réconcilier|rétablir de bonnes relations après un conflit|Après s’être expliqués, ils ont pu ___.|un grief|un motif de plainte ou de ressentiment|Il a exposé ses ___ devant le médiateur.
+Nuancer une réaction|quelque peu|dans une certaine mesure, légèrement|Le professeur a été ___ surpris par la réponse.|atténuer|rendre moins intense|Cette précision permet d’___ la critique.
+Vocabulaire de la nuance|légèrement|de façon faible ou modérée|La pièce est ___ plus claire après les travaux.|plutôt|assez, dans une certaine mesure|Le résultat est ___ satisfaisant.
+Minutieux ou tatillon ?|tatillon|excessivement attaché aux détails|Le contrôleur est si ___ qu’il vérifie chaque virgule.|minutieux|très attentif aux détails|Son rapport ___ ne laisse rien au hasard.
+Préciser un degré|subtilement|de manière fine et peu évidente|Elle a ___ modifié le ton de sa remarque.|pas du tout|absolument pas|Ce reproche ne l’a ___ surprise.
+Pourquoi ces messages ?|déconcerté|surpris et troublé par une situation|Le message anonyme l’a beaucoup ___.|éclaircir|rendre une situation plus compréhensible|La responsable va ___ les raisons du retard.
+Demander une explication|tirer les vers du nez|obtenir des informations avec insistance|Le journaliste a dû lui ___ pour connaître les détails.|clarifier|rendre une idée ou une situation plus claire|Il faut ___ le sens de cette consigne.
+Faire une mise au point|remonter les bretelles|réprimander familièrement quelqu’un|Le chef a dû ___ au stagiaire après l’erreur.|une mise au point|une explication qui clarifie les faits|Elle souhaite faire ___ avant la réunion.
+Activités : clarifier un malentendu|une explication franche|une présentation directe des faits|Après l’entretien, le stagiaire a donné ___ à son responsable.|démentir|affirmer qu’une information est fausse|Elle a dû ___ la rumeur qui circulait.
+L’enquête de Duflair|avoir une anguille sous roche|cacher une intention ou une vérité|Il refuse de répondre : il y a peut-être ___.|fine mouche|personne habile et perspicace|La détective est une ___ qui repère les détails.
+Repérer un indice|le flair|l’intuition qui aide à découvrir quelque chose|Grâce à son ___, l’enquêtrice a trouvé la piste.|dissimuler|cacher volontairement quelque chose|Il a tenté de ___ les preuves.
+Une enquête délicate|l’ampleur|l’importance ou l’étendue d’une situation|Les enquêteurs mesurent ___ du scandale.|éventuel|possible, mais pas certain|Ils se préparent à un risque ___.
+Formuler une question|à quoi|demander la fonction ou le but|___ sert ce nouvel outil ?|pourquoi|demander la cause ou la raison|___ le témoin a-t-il quitté la salle ?
+Travaux de rénovation|cogiter|réfléchir longuement, familièrement|Il est en train de ___ à une nouvelle organisation.|envisager|considérer une possibilité|La copropriété va ___ la rénovation du toit.
+Vocabulaire de l’argumentation|mener une réflexion|examiner une question avec attention|Le groupe doit ___ avant de voter.|aboutir à|arriver à un résultat ou à une conclusion|Les négociations pourraient ___ un accord.
+Parentés entre artistes|s’apparenter à|présenter des ressemblances avec|Le style du peintre ___ celui de ses contemporains.|un modèle|un exemple qui sert de référence|Cette sculpture reprend ___ antique.
+Comparer deux œuvres|confronter|mettre deux éléments en comparaison|L’exposition va ___ les œuvres des deux artistes.|une copie|une reproduction d’un modèle|Le tableau vendu était en fait ___.
+Une caricature ?|singer|imiter de façon moqueuse|Le dessin semble ___ les gestes du ministre.|manquer de finesse|être peu subtil ou trop grossier|Cette satire ___.
+Vocabulaire des ressemblances|être dissemblable|présenter des différences importantes|Leurs méthodes sont très ___.|être au même niveau|avoir une valeur ou une qualité comparable|Les deux équipes semblent ___.
+Contradictions|se démarquer de|être différent ou se distinguer de|La nouvelle directrice cherche à ___ son prédécesseur.|quant à|en ce qui concerne|___ leur organisation, les deux services diffèrent.
+Exprimer une opposition|aller à l’encontre de|être contraire à une idée ou une règle|Cette décision ___ nos engagements.|à l’opposé de|dans une direction ou un sens contraire|Son avis est ___ celui de son collègue.
+Stupéfaction|délocaliser|transférer une activité vers un autre lieu|La direction prévoit de ___ l’usine.|être stupéfait|être très surpris|Les salariés sont ___ par cette annonce.
+Certitude et doute|incroyable|qui semble difficile à croire|Cette nouvelle paraît ___.|douter de|ne pas être certain de quelque chose|Les enquêteurs commencent à ___ son témoignage.
+L’enquête piétine|piétiner|ne pas progresser|Malgré les recherches, l’enquête semble ___.|être mis en cause|être soupçonné ou accusé|Le directeur a été ___ dans cette affaire.
+Le vocabulaire de l’enquête|avoir trempé dans|avoir participé à une affaire, souvent malhonnête|On soupçonne plusieurs personnes d’___ le vol.|un indice|un élément qui aide à découvrir la vérité|La caméra a fourni ___ décisif.
+Un élément déclencheur|un élément déclencheur|un fait qui provoque une réaction|La hausse des prix a été ___ de la grève.|une étincelle|un petit événement qui déclenche une situation|Cette remarque a mis le feu aux poudres comme ___.
+Comprendre une conséquence|entraîner|provoquer un résultat|Le retard peut ___ l’annulation du rendez-vous.|la conséquence|le résultat d’une action ou d’un fait|Le licenciement est ___ de la fermeture.
+Un faux pas du ministre|se solder par|aboutir à un résultat final|La visite risque de ___ un désaveu public.|un désaveu|une marque de refus ou de désapprobation|Le vote négatif constitue ___ de sa politique.
+Vocabulaire des conséquences|des retombées|les effets produits par un événement|La réforme aura ___ importantes sur les petites entreprises.|déclencher|provoquer le début d’un événement|La décision risque de ___ une protestation.
+Pour un peu…|pour un peu|introduire une hypothèse proche de se réaliser|___, j’aurais oublié les clés en partant.|j’aurais oublié|forme du conditionnel passé pour une action qui a failli arriver|Sans ton appel, ___ le rendez-vous.
+Formuler une condition|à condition que|introduire une condition suivie du subjonctif|Le projet sera accepté ___ le budget soit réduit.|au cas où|introduire une éventualité|Prends un parapluie ___ il pleuvrait.
+Les enjeux sont de taille|si tant est que|introduire une réserve ou une condition|La réunion aura lieu, ___ le directeur soit disponible.|dans la mesure où|introduire une condition ou une justification|Le plan est réaliste ___ chacun y participe.
+Compléter une hypothèse|à moins que|introduire une exception suivie du subjonctif|La décision ne changera pas, ___ le comité s’y oppose.|sous réserve que|à condition que, avec une réserve|Le dossier sera publié ___ les données soient vérifiées.
+Bilan 5 : raisonner|le discernement|la capacité de juger avec justesse|Son ___ lui a permis d’éviter une décision précipitée.|la clairvoyance|la capacité à comprendre une situation avec lucidité|La ministre a fait preuve de ___ en anticipant le risque.
+Bilan 5 : reformuler|tenir compte de|prendre en considération|Il faut ___ l’avis des habitants.|une hypothèse|une proposition à vérifier|Les chercheurs testent ___ avant de conclure.
+Un projet périlleux|périlleux|qui comporte des risques importants|L’expédition s’annonce ___ en montagne.|se lancer dans|commencer une activité avec détermination|Ils veulent ___ un nouveau projet.
+Évaluer un risque|une menace|un danger qui peut se réaliser|La fuite de gaz représente ___ pour les habitants.|prévenir|empêcher qu’un danger survienne|Une inspection régulière permet de ___ les accidents.
+Une épreuve de force|ne pas faire l’économie de|ne pas pouvoir éviter ou se dispenser de|La société ne fera pas ___ une réorganisation.|une épreuve de force|une confrontation difficile entre parties|Les négociations risquent de devenir ___.
+Comprendre la nécessité|être indispensable|être absolument nécessaire|Une vérification est ___ avant le lancement.|ont besoin de|nécessiter quelque chose|Pour réparer le toit, ils ___ matériel spécialisé.
+Ouf !|déposer le bilan|déclarer officiellement qu’une entreprise ne peut plus payer ses dettes|Après plusieurs mois sans ventes, l’entreprise a dû ___.|renflouer|apporter de l’argent pour éviter la faillite|Les actionnaires ont décidé de ___ la société.
+Exprimer une obligation|contraint de|être obligé de faire quelque chose|Le service est ___ réduire ses dépenses.|n’avons pas d’autre choix|être obligé d’agir d’une seule manière|Face à la panne, nous ___ : il faut appeler un spécialiste.
+Une lubie ?|mis en tête de|décider avec obstination de faire quelque chose|Il s’est ___ traverser le pays à vélo.|une lubie|une idée soudaine et parfois déraisonnable|Acheter un bateau sur un coup de tête est peut-être ___.
+Passer à l’action|s’atteler à|commencer sérieusement une tâche|L’équipe va ___ la rédaction du rapport.|remettre à plus tard|reporter à un moment ultérieur|Ne ___ pas la réparation du toit.
+Un rapport bâclé|pas foulé|ne pas faire beaucoup d’efforts, familièrement|Pour ce rapport, l’auteur ne s’est vraiment ___.|bâcler|faire trop vite et sans soin|Il ne faut pas ___ la dernière étape.
+Évaluer un travail|à la va-vite|trop rapidement et sans soin|Le tableau a été rempli ___, il comporte des erreurs.|faire attention|agir avec soin|Pour éviter l’erreur, il faut ___ aux détails.
+Un ballet hors du commun|hors du commun|exceptionnel ou très remarquable|La troupe a donné un spectacle ___.|un enjeu de taille|un résultat important à obtenir|La finale représentait ___ pour les danseurs.
+Nommer une réussite|un triomphe|un succès éclatant|La représentation a été ___ auprès du public.|remarquable|qui mérite d’être remarqué|L’équipe a accompli un travail ___.
+Collé à l’examen|planté|échouer, familièrement|Il s’est ___ à l’épreuve orale.|être collé à|échouer à un examen, familièrement|Sans réviser, il risque d’___ l’examen.
+Comprendre un échec|rater|ne pas réussir une épreuve ou une occasion|Elle a ___ son examen de conduite.|se rattraper|compenser une erreur ou un échec|Après un premier échec, il espère ___ à l’oral.
+Un cadre polyvalent|polyvalent|capable d’assumer plusieurs fonctions|Le responsable ___ peut remplacer ses collègues.|une compétence|une capacité à accomplir une tâche|La négociation est ___ essentielle pour ce poste.
+Vocabulaire professionnel|un savoir-faire|une compétence pratique acquise|Son ___ en gestion est très recherché.|connaissances|des informations ou savoirs possédés|Elle a de bonnes ___ en histoire de l’art.
+Je n’y connais rien|inculte|qui a peu de connaissances dans un domaine|Il se croit ___ en histoire.|de vagues notions|des connaissances peu précises|Elle a ___ de géographie.
+Évaluer ses connaissances|une lacune|une connaissance qui manque|Il doit combler ___ en grammaire.|maîtrise|connaître ou savoir utiliser très bien|Elle ___ plusieurs langues étrangères.
+Un premier emploi|gagner sa vie|obtenir l’argent nécessaire pour vivre|Il cherche un travail pour ___.|décrocher un emploi|obtenir un poste|Après son diplôme, elle espère ___ rapidement.
+Vocabulaire de l’emploi|une période d’essai|une première période où l’emploi est évalué|Le contrat commence par ___.|embaucher|recruter une personne pour un poste|L’entreprise souhaite ___ deux techniciens.
+Rumeurs dans l’entreprise|être embauché|être recruté par un employeur|Après son entretien, il a appris qu’il allait ___.|sa période d’essai|la phase initiale d’un emploi|La nouvelle recrue commence ___ lundi.
+Préparer une candidature|une candidature|un dossier présenté pour obtenir un poste|Elle a envoyé ___ pour le poste d’assistante.|un poste|un emploi occupé dans une organisation|L’offre décrit ___ à pourvoir.
+Des contrastes de prix|coûte les yeux de la tête|coûter extrêmement cher|Ce restaurant ___, nous ne pouvons pas y dîner souvent.|exorbitant|d’un prix beaucoup trop élevé|Le prix de cette montre est ___.
+Parler d’argent|une dépense|une somme d’argent utilisée pour un achat|Le loyer représente la plus grosse ___ du mois.|économiser|mettre de l’argent de côté ou réduire les dépenses|Ils essaient d’___ pour acheter une voiture.
+Une héritière|hériter de|recevoir un bien après le décès d’une personne|Elle va ___ la maison de sa tante.|léguer|transmettre un bien par testament|Son oncle souhaite lui ___ sa bibliothèque.
+Héritage et patrimoine|héritage|les biens reçus après un décès|La maison familiale fait partie de son ___.|patrimoine|l’ensemble des biens possédés|Le château appartient au ___ communal.
+Un niveau de vie modeste|être endetté|devoir de l’argent à un créancier|Après plusieurs emprunts, le ménage est ___.|rapporter|produire un revenu|Cette activité ne lui ___ presque rien.
+Décrire les ressources|revenu|l’argent reçu régulièrement|Son ___ mensuel ne suffit pas à couvrir le loyer.|à découvert|avoir un solde bancaire négatif|À la fin du mois, son compte est ___.
+Bilan 6 : savoir et argent|des rudiments|des connaissances élémentaires|Il possède ___ de grec, mais ne le parle pas couramment.|se serrer la ceinture|réduire ses dépenses|Pour financer le voyage, ils devront ___.
+Bilan 6 : reformuler une situation financière|joindre les deux bouts|réussir à équilibrer son budget|Avec ce salaire, ils ont du mal à ___.|une somme rondelette|une somme d’argent importante|La vente de la maison lui a rapporté ___.
+Gérer son temps|gérer son emploi du temps|organiser ses activités dans le temps|Elle apprend à ___ pour éviter le stress.|une échéance|la date limite d’une tâche|Le rapport doit être remis avant ___.
+Vocabulaire du temps|un contretemps|un imprévu qui retarde une action|Un ___ a retardé le début de la réunion.|à tout bout de champ|très souvent, à répétition|Il consulte son téléphone ___.
+Plaintes|interrompre|couper la parole ou arrêter une action|Il ne cesse d’___ ses collègues.|pour un oui ou pour un non|pour une raison insignifiante|Elle se fâche ___.
+Exprimer l’agacement|déranger|interrompre ou gêner quelqu’un|Je ne veux pas te ___ pendant ton travail.|sans arrêt|continuellement|Le téléphone sonne ___ depuis ce matin.
+Les aléas de la mémoire|échappe|ne plus être présent à la mémoire|Le nom de l’acteur m’___.|retrouver|se souvenir de nouveau ou localiser|Je n’arrive pas à ___ le titre du roman.
+Parler d’un oubli|un trou de mémoire|une incapacité momentanée à se souvenir|J’ai eu ___ pendant l’exposé.|se rappeler|faire revenir un souvenir à l’esprit|Elle ne peut pas ___ où elle a posé ses lunettes.
+Je m’en veux|s’en veut|regretter sa propre action|Il ___ d’avoir parlé trop vite.|j’aurais dû|forme qui exprime un regret sur une action passée|___ prévenir mes collègues avant de partir.
+Exprimer un regret|si seulement|introduire un souhait ou un regret|___ j’avais noté son numéro !|regretter|être mécontent d’une action passée|Elle va ___ sa décision précipitée.
+Rancune tenace|ressasser|repenser sans cesse à un événement pénible|Il ne cesse de ___ les mêmes reproches.|une rancune|un ressentiment durable|Après des années, elle garde ___ contre lui.
+Vocabulaire du ressentiment|griefs|des motifs de plainte ou de reproche|Il a exposé ses ___ pendant la médiation.|passer à autre chose|cesser de penser à un problème passé|Après leur discussion, ils essaient de ___.
+Heureux hasards|il se trouve que|introduire un fait qui arrive par hasard|___ nous avons pris le même train.|un hasard heureux|une coïncidence favorable|Leur rencontre dans le train est ___.
+Chance et occasion|saisir une occasion|profiter d’une situation favorable|Elle a décidé de ___ pour changer de métier.|une aubaine|une occasion très avantageuse|La réduction de dernière minute est ___.
+Une superstition ?|un porte-bonheur|un objet censé attirer la chance|Elle garde ce pendentif comme ___.|croire au destin|penser que les événements sont déterminés|Il affirme ___ et ne s’inquiète pas de l’avenir.
+Parler de superstition|superstitieux|qui croit à des signes de chance ou de malchance|Son grand-père est très ___.|une coïncidence|deux événements qui se produisent par hasard|Leur rencontre semble être ___.
+La langue de bois|la langue de bois|un discours vague qui évite de répondre clairement|Le ministre a répondu par ___ à la question.|éluder|éviter de répondre directement|La porte-parole a préféré ___ le sujet.
+Choisir ses mots|opportun|qui convient au moment ou à la situation|Le porte-parole doit choisir un moment ___.|une esquive|une manière d’éviter une question|Sa réponse était une ___ plutôt qu’une explication.
+Très tendance|à la dernière mode|conforme à la mode la plus récente|Elle porte un manteau ___.|tendance|qui suit les goûts du moment|Les couleurs pastel sont très ___ cette saison.
+Vérifier une mode|être en vogue|être populaire à une époque donnée|Les chaussures larges semblent ___ cette année.|un accessoire|un objet qui complète une tenue|Le foulard est ___ assorti au manteau.
+Dépassé ?|n’est plus dans le coup|ne plus être au courant des tendances|Il pense que son grand-père ___, mais il se trompe.|démodé|qui n’est plus à la mode|Cette coupe est devenue ___.
+Le vocabulaire de la mode|obsolète|qui n’est plus adapté ou utilisé|Le vieux logiciel est devenu ___.|désuète|ancienne et peu employée|Cette expression semble ___ aujourd’hui.
+Un lancement imminent|imminent|qui va se produire très bientôt|Le lancement du produit est ___.|sur le point de|être près de commencer|Le train ___ partir.
+Parler d’un avenir proche|devancé|arriver ou agir avant quelqu’un|L’équipe a ___ le calendrier prévu.|prochainement|dans un avenir proche|Les résultats seront annoncés ___.
+Des résultats prometteurs|ouvrir la voie à|rendre possible une nouvelle évolution|Cette découverte pourrait ___ un traitement inédit.|prometteur|qui donne de bonnes raisons d’espérer|Les premiers résultats sont ___.
+Évaluer une perspective|une perspective|une possibilité envisagée pour l’avenir|Cette formation offre ___ d’emploi intéressante.|aboutir à|arriver à un résultat|Les essais pourraient ___ une nouvelle méthode.
+Bilan 7 : rendre hommage|rendre hommage à|exprimer son admiration ou son respect|Les collègues vont ___ leur directrice.|une époque|une période historique ou personnelle|Ce film décrit ___ de grands changements.
+Bilan 7 : retrouver un souvenir|échappe|ne plus me revenir à la mémoire|Le nom de cet artiste m’___.|se souvenir de|garder en mémoire|Elle essaie de ___ son premier voyage.
+`.trim().split('\n').map((line) => {
+  const [focus, firstTerm, firstMeaning, firstExample, secondTerm, secondMeaning, secondExample] = line.split('|');
+  return {
+    focus,
+    items: [
+      { term: firstTerm, meaning: firstMeaning, example: firstExample },
+      { term: secondTerm, meaning: secondMeaning, example: secondExample }
+    ]
+  };
+});
+
 window.eduardingoCourses.push({
   bookId: 'b1-communication',
   level: 'B1-B2',
@@ -912,7 +1257,7 @@ window.eduardingoCourses.push({
       choice('Quelle expression décrit un événement imprévu qui retarde un projet ?', ['Un contretemps', 'Un éloge', 'Une copie'], 'Un contretemps', 'Un contretemps est un imprévu qui perturbe le déroulement prévu.'),
       text('Complétez : Un résultat qui laisse espérer une suite favorable est ______.', 'prometteur', 'Prometteur qualifie un résultat qui laisse espérer une évolution favorable.')
     ])
-  ],
+  ].flat().concat(evaluationLessons),
   finalTest: [
     choice('Quelle expression signifie « une très grande quantité de personnes » ?', ['Une foule de personnes', 'Un peu de personnes', 'À peine des personnes'], 'Une foule de personnes', 'Une foule désigne un grand nombre de personnes.'),
     choice('Quelle phrase exprime une demande polie ?', ['Pourriez-vous déplacer la réunion ?', 'Déplacez la réunion immédiatement.', 'Vous déplacez la réunion.'], 'Pourriez-vous déplacer la réunion ?', 'Le conditionnel rend la demande plus courtoise.'),

@@ -1,583 +1,136 @@
 window.eduardingoCourses = window.eduardingoCourses || [];
 
-const a1GrammarLessonData = [
-  ['presentation', 'Vous êtes japonais ? Oui, je suis japonais.', '8–9', 'Se présenter et indiquer sa nationalité ou sa profession.', 'Pour se présenter, on emploie je suis + nom ou adjectif : Je suis chimiste. Je suis japonais.', 'je suis', 'Complétez : Je ___ Kenji Takashi. Je suis japonais.', 'suis', 'Le corrigé donne « Je suis Kenji Takashi » et « Je suis japonais ».'],
-  ['description-feminin', 'Il est grand. Elle est grande.', '10–13', 'Décrire une personne et accorder adjectifs et professions au féminin.', 'Souvent, on ajoute -e au masculin : grand devient grande. Les finales varient aussi dans les professions : infirmier → infirmière, serveur → serveuse, acteur → actrice.', 'grand → grande · infirmier → infirmière', 'Complétez avec le féminin de « infirmier » : une ___.', 'infirmière', 'Le corrigé donne « infirmière ».'],
-  ['description-pluriel', 'Ils sont grands. Elles sont grandes.', '14–15', 'Accorder les adjectifs au pluriel.', 'Au pluriel, on ajoute généralement -s à l’adjectif. Au féminin pluriel, on combine l’accord du féminin et du pluriel : grandes.', 'grand → grands', 'Complétez : Max et Léo sont ___.', 'grands', 'Le corrigé confirme « Ils sont grands ».'],
-  ['etre-present', 'Je suis, tu es, il est…', '16–17', 'Conjuguer être au présent et distinguer tu, vous, nous et on.', 'Être au présent : je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont. On se conjugue comme il/elle.', 'nous sommes', 'Complétez : Nous ___ en vacances.', 'sommes', 'Le corrigé propose « Nous sommes en vacances ».'],
-  ['questions-negation', 'Est-ce que vous êtes japonais ? Non, je ne suis pas japonais.', '18–19', 'Poser une question simple et nier au présent.', 'Une question se forme par l’intonation ou avec est-ce que. La négation encadre le verbe : ne… pas ; ne devient n’ devant une voyelle.', 'ne… pas', 'Complétez : Elle ___ célibataire. (forme négative)', "n'est pas", 'Le corrigé donne « elle n’est pas célibataire ».'],
-  ['er-premiers-verbes', 'Je parle, je regarde, j’aime…', '20–21', 'Employer des verbes réguliers en -er au présent.', 'Au présent, les terminaisons de la plupart des verbes en -er sont -e, -es, -e, -ons, -ez, -ent. Aimer se construit directement avec un nom.', 'parler → je parle', 'Complétez : je ___ dans une banque. (travailler)', 'travaille', 'Le corrigé donne « je travaille ».'],
-  ['er-conjugaison', 'Je parle, tu parles, il parle…', '22–23', 'Conjuguer les verbes en -er avec différents sujets.', 'Le radical reste généralement stable ; la terminaison s’accorde avec le sujet : vous travaillez, nous travaillons, ils travaillent.', 'vous travaillez', 'Complétez : Vous ___ dans une librairie. (travailler)', 'travaillez', 'Le corrigé confirme « Vous travaillez ».'],
-  ['er-particularites', 'J’achète, vous achetez. Je préfère, vous préférez.', '24–25', 'Repérer les changements d’orthographe de certains verbes en -er.', 'Certains verbes changent leur radical à certaines personnes : acheter → j’achète, préférer → je préfère. D’autres doublent une consonne.', 'acheter → j’achète', 'Complétez : Nous ___ à Lyon. (voyager)', 'voyageons', 'Le corrigé donne « nous voyageons ».'],
-  ['verbes-pronominaux', 'Je me lave. Je me regarde.', '26–27', 'Utiliser un verbe pronominal dans une action quotidienne.', 'Un verbe pronominal s’emploie avec me, te, se, nous ou vous : je me lave, tu te laves, elle se lave. Devant une voyelle, me devient m’.', 'se lever → je me lève', 'Complétez : Le lundi, je ___ à huit heures. (se lever)', 'me lève', 'Le corrigé donne « je me lève à huit heures ».'],
-  ['noms-articles', 'Un homme, une femme ; un arbre, une route', '30–33', 'Reconnaître le genre des noms et former quelques féminins.', 'Un nom commun a un genre grammatical : un homme, une femme. Le féminin de certains noms se forme avec -e ou une modification de finale : un étudiant / une étudiante, un musicien / une musicienne.', 'un homme · une femme · un musicien · une musicienne', 'Choisissez l’article : ___ homme.', 'un', 'Le corrigé associe « un homme » à un nom masculin.'],
-  ['pluriel-noms', 'Des arbres, des fleurs, des oiseaux', '34–35', 'Former le pluriel régulier des noms.', 'Le pluriel prend généralement -s, qui ne se prononce pas : une voiture / des voitures. Les noms déjà terminés par -s, -x ou -z ne changent souvent pas.', 'une voiture → des voitures', 'Mettez au pluriel : une voiture → des ___.', 'voitures', 'Le corrigé donne « des voitures ».'],
-  ['articles-definis-indefinis', 'Une tour, un pont, des bateaux ; la tour, le pont, les bateaux', '36–37', 'Choisir entre les articles définis et indéfinis.', 'Un, une et des introduisent une chose non identifiée. Le, la, l’ et les désignent une chose connue ou une catégorie générale.', 'un pont · le pont', 'Complétez : ___ pont des Arts.', 'le', 'Le corrigé nomme « le pont des Arts ».'],
-  ['articles-contractes', 'Je visite le Louvre. Je suis au Louvre.', '38–39', 'Contracter à ou de avec les articles définis.', 'À + le devient au et à + les devient aux. De + le devient du et de + les devient des ; devant la et l’, il n’y a pas de contraction.', 'à + le = au', 'Complétez : Je suis ___ restaurant. (à + le)', 'au', 'Le corrigé emploie « au restaurant ».'],
-  ['possessifs', 'Mon père, ton père, son père ; ma mère, ta mère, sa mère', '40–41', 'Employer les adjectifs possessifs selon le possesseur et le nom.', 'Mon, ton, son s’emploient avec un nom masculin ; ma, ta, sa avec un nom féminin ; mes, tes, ses au pluriel. Devant une voyelle, on dit mon amie.', 'son · sa · ses', 'Complétez : Elle a ___ voiture. (à elle)', 'sa', 'Le corrigé donne notamment « sa voiture ».'],
-  ['demonstratifs', 'Ce chat, cette voiture, ces arbres', '42–43', 'Désigner un nom avec ce, cet, cette ou ces.', 'Ce accompagne un nom masculin singulier, cet un masculin devant une voyelle ou un h muet, cette un féminin singulier et ces un pluriel.', 'ce · cet · cette · ces', 'Complétez : ___ maison. (démonstratif)', 'cette', 'Le corrigé donne « cette maison ».'],
-  ['avoir-possession', 'J’ai une voiture. Vous avez une belle voiture.', '44–45', 'Exprimer la possession avec avoir et placer un adjectif simple.', 'Avoir au présent : j’ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont. L’adjectif se place souvent après le nom, mais quelques adjectifs fréquents le précèdent.', 'j’ai · vous avez', 'Complétez : J’___ un garçon.', 'ai', 'Le corrigé donne « J’ai un garçon ».'],
-  ['physique-age', 'Ma fille a les yeux noirs. Mon fils a trois ans.', '46–47', 'Décrire l’apparence et indiquer l’âge avec avoir.', 'Pour l’âge, on emploie avoir + nombre + ans. Pour l’apparence : avoir les cheveux bruns, les yeux verts ; être grand, petite ou blond.', 'avoir vingt ans', 'Complétez : Elle ___ vingt ans.', 'a', 'Le corrigé donne « Elle a vingt ans ».'],
-  ['sensations', 'Il a mal à la tête. Ils ont faim. Ils ont froid.', '48–49', 'Exprimer douleur, faim, soif et autres sensations avec avoir.', 'Plusieurs sensations se construisent avec avoir : avoir mal à la tête, avoir faim, avoir soif, avoir froid ou avoir sommeil.', 'avoir mal à…', 'Complétez : Il ___ mal à l’estomac.', 'a', 'Le corrigé donne « Il a mal à l’estomac ».'],
-  ['avoir-present', 'J’ai, tu as, il a…', '50–51', 'Conjuguer avoir au présent dans une phrase.', 'Avoir se conjugue ainsi : j’ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont. Il sert aussi à parler de l’âge et des sensations.', 'nous avons', 'Complétez : Nous ___ les mêmes goûts.', 'avons', 'Le corrigé confirme « nous avons ».'],
-  ['articles-negation', 'Je n’ai pas la télévision. Je n’ai pas de chat.', '52–53', 'Choisir l’article après une négation.', 'Après ne… pas, un, une et des deviennent généralement de ou d’. Avec un article défini, on le conserve : Je n’aime pas le bruit.', 'pas de · pas d’', 'Mettez à la forme négative : Il a une veste → Il n’a pas ___ veste.', 'de', 'Le corrigé donne « Il n’a pas de veste ».'],
-  ['localisation', 'Dino est de Rome. Il est à Paris.', '56–57', 'Situer une personne avec à, de, près de et loin de.', 'À indique souvent le lieu où l’on se trouve ; de marque une origine. Près de et loin de précisent la distance : près de Versailles, loin de Nice.', 'près de · loin de', 'Complétez : Il est ___ Versailles. (à proximité)', 'près de', 'Le corrigé donne l’expression « près de Versailles ».'],
-  ['villes-pays', 'En France, à Paris ; au Japon, à Tokyo', '58–59', 'Employer à, en ou au devant un nom de ville ou de pays.', 'Devant une ville, on emploie à. Pour un pays, on utilise souvent en au féminin, au au masculin et aux au pluriel : en France, au Japon, aux États-Unis.', 'à Paris · en France', 'Complétez : Elle habite ___ France.', 'en', 'Le corrigé oppose la forme « en France » à « à Paris ».'],
-  ['prepositions-lieu', 'Dans la voiture, sur la voiture, sous la voiture…', '60–61', 'Préciser la position avec des prépositions de lieu.', 'Dans indique l’intérieur ; sur, une position au-dessus ou en contact ; sous, en dessous. Devant, derrière et à côté de indiquent aussi une position.', 'dans · sur · sous', 'Le chat est ___ la table. Il est en dessous.', 'sous', 'Le corrigé de cette leçon distingue notamment sur et sous.'],
-  ['il-y-a', 'Au bord de l’eau, il y a un éléphant.', '62–63', 'Présenter l’existence d’une personne ou d’une chose.', 'Il y a est invariable au présent et s’emploie devant un nom : il y a un livre, il y a des fleurs. À la forme négative : il n’y a pas de…', 'il y a + nom', 'Complétez : Dans le salon, ___ un canapé.', 'il y a', 'Le corrigé demande de répondre avec « il y a ».'],
-  ['identification-qui-quoi', 'Qui est-ce ? Qu’est-ce que c’est ?', '64–65', 'Demander et donner l’identité d’une personne ou d’une chose.', 'Qui est-ce ? porte sur une personne ; Qu’est-ce que c’est ? porte sur une chose. La réponse courante commence par c’est : C’est un vase.', 'Qui est-ce ? · Qu’est-ce que c’est ?', 'Répondez : Qu’est-ce que c’est ? — ___ un vase.', "C'est", 'Le corrigé donne « C’est un vase ».'],
-  ['cest-il-est', 'C’est un homme. Il est grand.', '66–67', 'Distinguer c’est pour identifier et il/elle est pour décrire.', 'C’est + déterminant + nom identifie : C’est un sac. Il est + adjectif décrit : Il est grand. Pour une profession sans article, on dit aussi Il est professeur.', 'C’est un sac. Il est grand.', 'Complétez : ___ un étudiant. (identifier)', "C'est", 'Le corrigé oppose « C’est un étudiant » à « Il est étudiant ».'],
-  ['commentaire-cest', 'C’est beau ! C’est cher !', '68–69', 'Commenter globalement une chose avec c’est et un adjectif.', 'C’est + adjectif exprime un commentaire général : C’est beau, c’est intéressant, c’est cher. L’adjectif reste au masculin singulier dans cette construction.', 'C’est + adjectif', 'Complétez : Ce tableau est magnifique : ___ beau !', "C'est", 'Le corrigé illustre le commentaire avec « C’est cher ! ».'],
-  ['nombres-cardinaux', 'Un, deux, trois… dix, vingt, cent', '72–73', 'Lire et employer les nombres pour compter.', 'Les nombres cardinaux indiquent une quantité. On les utilise pour compter des objets, des personnes ou des unités.', 'un · deux · trois', 'Écrivez le premier nombre après un : ___.', 'deux', 'Le corrigé de la leçon fait compter les nombres dans l’ordre.'],
-  ['nombres-ordinaux', 'Les nombres pour classer', '74–75', 'Employer les nombres ordinaux pour indiquer un rang.', 'On forme souvent un ordinal avec -ième : deux → deuxième, dix → dixième. Premier et première sont des formes particulières.', 'premier · première · deuxième', 'Quel ordinal désigne le rang numéro un ?', 'premier', 'Le corrigé rappelle l’exception « premier ».'],
-  ['heure', 'Il est cinq heures.', '76–77', 'Demander et dire l’heure.', 'Pour indiquer l’heure, on emploie il est + heure : Il est sept heures. On ajoute les minutes, et l’on peut dire et demie ou et quart.', 'Il est… heures.', 'Écrivez l’heure : 7 h 30.', 'sept heures et demie', 'Le corrigé donne « Il est sept heures et demie ».'],
-  ['meteo', 'Il fait froid en hiver. Il fait beau en juillet.', '78–79', 'Décrire le temps et nommer les saisons ou les mois.', 'Pour la météo, on emploie il fait : il fait froid, il fait beau, il fait chaud. Les saisons et les mois s’emploient avec des prépositions comme en hiver, en juillet.', 'il fait froid · il fait beau', 'Complétez : En hiver, il ___ froid.', 'fait', 'Le corrigé emploie « il fait froid » pour décrire le temps.'],
-  ['partitifs', 'Je mange de la salade, du poisson et des fruits.', '80–81', 'Exprimer une quantité non précisée avec les articles partitifs.', 'Du, de la, de l’ et des accompagnent souvent un nom non comptable ou une quantité indéterminée : du poisson, de la salade, de l’eau.', 'du · de la · de l’ · des', 'Complétez : Elle mange ___ poisson.', 'du', 'Le corrigé reprend l’exemple « du poisson ».'],
-  ['quantites', 'Un litre de lait. Beaucoup de beurre. Pas de farine.', '82–83', 'Exprimer une quantité avec un nom ou un adverbe de quantité.', 'Après une quantité, on emploie généralement de ou d’ : un kilo de farine, beaucoup de beurre, un verre d’eau, pas de farine.', 'beaucoup de + nom', 'Complétez : un peu ___ beurre.', 'de', 'Le corrigé donne le complément « de beurre ».'],
-  ['comparaison', 'Plus grand que… Plus de… Le superlatif', '84–87', 'Comparer des qualités et des quantités, puis exprimer un degré maximal.', 'Avec un adjectif, on dit plus… que, moins… que ou aussi… que. Avec un nom, on emploie plus de, moins de ou autant de ; le superlatif utilise le/la/les plus ou le/la/les moins.', 'plus grand que · plus de · le plus', 'Complétez : La voiture est ___ . (silence supérieur)', 'plus silencieuse', 'Le corrigé décrit la voiture comme « plus silencieuse ».'],
-  ['verbes-ir-iss', 'Je grandis, vous grandissez…', '90–91', 'Conjuguer les verbes en -ir dont le pluriel contient -iss-.', 'Au présent, grandir suit : je grandis, tu grandis, il grandit, nous grandissons, vous grandissez, ils grandissent.', 'grandir → nous grandissons', 'Complétez : Je ___ vite. (maigrir)', 'maigris', 'Le corrigé donne les formes maigris et maigrissons.'],
-  ['verbes-partir', 'Je pars, vous partez…', '92–93', 'Conjuguer partir et des verbes similaires au présent.', 'Partir a un radical court au singulier et un radical plus long au pluriel : je pars, tu pars, il part ; nous partons, vous partez, ils partent.', 'partir → vous partez', 'Complétez : Vous ___ demain. (partir)', 'partez', 'Le corrigé regroupe les verbes du type partir.'],
-  ['verbes-ecrire', 'J’écris, vous écrivez.', '94–95', 'Conjuguer écrire et reconnaître son modèle en -re.', 'Écrire se conjugue : j’écris, tu écris, il écrit, nous écrivons, vous écrivez, ils écrivent. Les finales varient selon le sujet.', 'écrire → vous écrivez', 'Complétez : J’___ avec un stylo.', 'écris', 'Le corrigé donne « J’écris avec un stylo ».'],
-  ['verbes-savoir-connaitre', 'Je sais. Je connais. Je crois. Je vois.', '96–97', 'Distinguer et conjuguer quelques verbes fréquents irréguliers.', 'Savoir porte sur une information ou une compétence ; connaître sur une personne ou une chose familière. Croire et voir ont aussi des formes irrégulières à mémoriser.', 'je sais · je connais', 'Complétez : Je ___ la réponse. (savoir)', 'sais', 'Le corrigé rassemble ces verbes parmi les conjugaisons particulières.'],
-  ['verbe-boire', 'Je bois, vous buvez, ils boivent.', '98–99', 'Conjuguer boire au présent.', 'Boire change de radical : je bois, tu bois, il boit ; nous buvons, vous buvez, ils boivent. Le verbe est suivi directement du nom de la boisson.', 'boire → vous buvez', 'Complétez : Vous ___ de l’eau. (boire)', 'buvez', 'Le corrigé reprend les formes « je bois, vous buvez, ils boivent ».'],
-  ['vouloir-pouvoir-devoir', 'Je veux partir ! Je peux partir ? Je dois partir.', '100–101', 'Employer vouloir, pouvoir et devoir devant un infinitif.', 'Ces verbes sont suivis d’un infinitif : vouloir partir exprime un souhait, pouvoir partir une possibilité et devoir partir une obligation.', 'vouloir + infinitif', 'Complétez : Je ___ partir. (souhait)', 'veux', 'Le corrigé fait pratiquer vouloir avec un infinitif.'],
-  ['faire-dire', 'Je fais du tennis. Tu fais la cuisine.', '102–103', 'Conjuguer faire et dire et parler d’activités.', 'Faire au présent : je fais, tu fais, il fait, nous faisons, vous faites, ils font. On dit faire du tennis, faire la cuisine ; dire suit une conjugaison irrégulière.', 'faire du tennis', 'Complétez : Je ___ du tennis.', 'fais', 'Le corrigé donne des activités avec « faire ».'],
-  ['aller-present', 'Je vais à Rome, tu vas à Londres…', '104–105', 'Conjuguer aller et l’utiliser pour indiquer une destination.', 'Aller au présent : je vais, tu vas, il va, nous allons, vous allez, ils vont. Devant une ville, on emploie à : aller à Rome.', 'aller → je vais', 'Complétez : Je ___ à Rome.', 'vais', 'Le corrigé travaille aller avec une destination.'],
-  ['futur-proche', 'Je vais manger, tu vas manger…', '108–109', 'Annoncer un projet proche avec le futur proche.', 'Le futur proche se forme avec aller au présent + infinitif : je vais manger, nous allons partir. L’infinitif reste inchangé.', 'aller + infinitif', 'Complétez : Je ___ manger. (futur proche)', 'vais', 'Le corrigé forme le futur proche avec aller et l’infinitif.'],
-  ['passe-compose-er', 'J’ai mangé, tu as mangé…', '110–111', 'Raconter une action passée avec avoir et un participe en -é.', 'Le passé composé courant se forme avec avoir au présent + participe passé. Pour les verbes en -er, le participe se termine généralement par -é : j’ai mangé.', 'avoir + participe passé', 'Complétez : Hier, j’___ mangé.', 'ai', 'Le corrigé confirme le modèle « j’ai mangé ».'],
-  ['passe-compose-avoir', 'J’ai vu, j’ai mis, j’ai fait…', '112–113', 'Former le passé composé de verbes fréquents avec avoir.', 'Avec avoir, le participe passé varie selon le verbe : voir → vu, mettre → mis, faire → fait, boire → bu. On conjugue avoir au présent.', 'voir → j’ai vu', 'Complétez : Hier, j’___ vu un film.', 'ai', 'Le corrigé reprend les formes « j’ai vu, j’ai mis, j’ai fait ».'],
-  ['passe-compose-etre', 'Il est arrivé, elle est partie.', '114–117', 'Former le passé composé de quelques verbes de déplacement avec être.', 'Certains verbes de déplacement se conjuguent avec être. Le participe passé s’accorde alors avec le sujet : il est arrivé, elle est partie, ils sont partis.', 'être + participe passé', 'Complétez : Elle ___ partie hier.', 'est', 'Le corrigé distingue le passé composé avec être et donne des exemples d’accord.'],
-  ['imparfait', 'Quand j’étais petit, j’avais un chien.', '118–119', 'Décrire une habitude ou une situation passée à l’imparfait.', 'L’imparfait décrit une situation, une habitude ou un cadre passé. Ses terminaisons sont -ais, -ais, -ait, -ions, -iez, -aient.', 'j’étais · j’avais', 'Complétez : Quand j’étais petit, j’___ un chien.', 'avais', 'Le corrigé reprend l’exemple « j’avais un chien ».'],
-  ['futur-simple', 'Quand je serai grand, je serai président.', '120–121', 'Annoncer un fait futur avec le futur simple.', 'Le futur simple exprime un événement à venir. Pour être, on dit je serai, tu seras, il sera, nous serons, vous serez, ils seront.', 'être → je serai', 'Complétez : Quand je serai grand, je ___ président.', 'serai', 'Le corrigé donne « je serai président ».'],
-  ['temps-resume', 'Je mange, j’ai mangé, je vais manger…', '122–123', 'Distinguer présent, passé composé, futur proche, imparfait et futur simple.', 'Le présent situe une action maintenant ou habituellement ; les temps composés racontent le passé ; aller + infinitif annonce souvent le futur proche.', 'présent · passé · futur', 'Complétez : Hier, je ___ mangé. (passé composé)', 'ai', 'Le corrigé récapitule les formes de manger aux différents temps.'],
-  ['temps-il-y-a-depuis', 'Il y a deux ans, pendant deux ans, depuis deux ans, dans deux ans', '126–127', 'Situer une durée ou un événement dans le temps.', 'Il y a situe un événement passé ; pendant exprime une durée ; depuis indique une durée qui continue ; dans annonce un délai futur.', 'depuis + durée', 'Complétez : Je suis professeur ___ 1985.', 'depuis', 'Le corrigé donne « Je suis professeur depuis 1985 ».'],
-  ['interrogation-lieu-temps', 'Où ? Quand ? Comment ? Combien ? Pourquoi ?', '128–129', 'Poser une question sur le lieu, le temps, la manière, la quantité ou la cause.', 'Le mot interrogatif dépend de l’information recherchée : où (lieu), quand (temps), comment (manière), combien (quantité), pourquoi (cause).', 'où · quand · comment', 'Demandez le moment d’un départ : ___ partez-vous ?', 'Quand', 'Le corrigé transforme les questions avec où, quand et comment.'],
-  ['interrogation-personne-chose', 'Qui habite ici ? Qu’est-ce qu’il fait ?', '130–131', 'Interroger sur l’identité, l’activité ou la profession.', 'Qui porte sur une personne ; qu’est-ce que porte sur une chose ou une action. Quelle est sa profession ? demande un métier.', 'Qui ? · Qu’est-ce que… ?', 'Pour demander le métier, dites : Quelle est sa ___ ?', 'profession', 'Le corrigé reprend la question « Quelle est sa profession ? ».'],
-  ['negation-rien-jamais', 'Il ne dit rien. Il ne sort jamais. Il ne rit plus.', '132–133', 'Exprimer différentes négations avec rien, jamais, plus ou personne.', 'Ne… rien signifie aucune chose ; ne… jamais, à aucun moment ; ne… plus, l’arrêt d’une action ; ne… personne, aucune personne.', 'ne… rien · jamais · plus', 'Complétez : Il ne dit ___.', 'rien', 'Le corrigé illustre la négation avec « Il ne dit rien ».'],
-  ['negation-passe-compose', 'Il n’a pas mangé. Il n’est pas sorti.', '134–137', 'Nier ou interroger au passé composé.', 'Au passé composé, ne… pas encadre l’auxiliaire : il n’a pas mangé, elle n’est pas sortie. Le participe passé reste après l’auxiliaire.', 'ne + auxiliaire + pas', 'Complétez : Il ___ pas mangé.', "n'a", 'Le corrigé donne « Il n’a pas mangé ».'],
-  ['pronom-en', 'Elle mange du poisson ? Oui, elle en mange.', '138–139', 'Remplacer un complément introduit par une quantité avec en.', 'En remplace souvent un groupe introduit par du, de la, de l’, des ou une quantité : Elle mange du poisson → Elle en mange.', 'en + verbe', 'Remplacez « du poisson » : Elle ___ mange.', 'en', 'Le corrigé propose « Oui, elle en mange ».'],
-  ['pronom-y', 'Je vais au cinéma. J’y vais à six heures.', '140–141', 'Remplacer un lieu introduit par à avec y.', 'Y remplace souvent un complément de lieu introduit par à, au, aux ou dans : Je vais au cinéma → J’y vais.', 'y + verbe', 'Remplacez « au cinéma » : J’___ vais à six heures.', 'y', 'Le corrigé donne « J’y vais à six heures ».'],
-  ['pronoms-directs', 'Il le regarde, il la regarde, il les regarde.', '142–143', 'Remplacer un complément direct par le, la ou les.', 'Le, la et les remplacent un nom complément direct. Le pronom se place avant le verbe : Je lis le journal → Je le lis.', 'le · la · les', 'Remplacez « le journal » : Je ___ lis.', 'le', 'Le corrigé donne « Oui, je le lis ».'],
-  ['pronoms-indirects', 'Il lui parle, il leur parle.', '144–145', 'Remplacer un complément introduit par à avec lui ou leur.', 'Lui remplace un complément indirect singulier et leur un pluriel : parler à Paul → lui parler ; parler aux enfants → leur parler.', 'lui · leur', 'Remplacez « à Paul » : Je ___ téléphone.', 'lui', 'Le corrigé valide la reprise du complément avec lui.'],
-  ['pronoms-toniques', 'Moi, toi, lui…', '146–147', 'Employer un pronom tonique après une préposition ou pour insister.', 'Les pronoms toniques sont moi, toi, lui, elle, nous, vous, eux et elles. Ils s’emploient seuls ou après une préposition : avec moi, chez eux.', 'moi · toi · lui', 'Complétez : C’est ___ ! (je)', 'moi', 'Le corrigé emploie les pronoms toniques pour identifier une personne.'],
-  ['relatifs-qui-que', 'L’homme qui passe… L’homme que je regarde…', '148–149', 'Relier deux informations avec qui ou que.', 'Qui remplace le sujet du verbe qui suit : l’homme qui passe. Que remplace un complément direct : l’homme que je regarde.', 'qui = sujet · que = complément', 'Complétez : L’homme ___ passe.', 'qui', 'Le corrigé oppose « qui » sujet à « que » complément.'],
+const a1GrammarTopicTable = [
+  { start: 8, end: 9, id: 'presentation', title: 'Vous êtes japonais ? Oui, je suis japonais.', goal: 'Se présenter avec une identité, une nationalité ou une profession.', rule: 'On présente une personne avec « je suis » + nom ou adjectif : Je suis Kenji. Je suis japonais.', cards: [['Point central', 'je suis + identité', 'lilac'], ['Application', 'Je suis professeur.', 'peach']], examples: [['Complétez : Je ___ Kenji.', 'suis', 'Je suis Kenji.'], ['Quelle profession convient : Je suis ___.', 'chimiste', 'Kenji est chimiste.']], distractors: ['sont', 'étudiant', 'médecin'], concept: 'La présentation' },
+  { start: 10, end: 13, id: 'description-feminin', title: 'Il est grand. Elle est grande.', goal: 'Accorder adjectifs et professions au féminin.', rule: 'Le féminin ajoute souvent -e : grand → grande. Les professions peuvent changer davantage : infirmier → infirmière.', cards: [['Accord', 'grand → grande', 'lilac'], ['Profession', 'infirmier → infirmière', 'mint']], examples: [['Complétez : elle est ___.', 'blonde', 'Blond devient blonde au féminin.'], ['Écrivez le féminin : une ___.', 'infirmière', 'Infirmier devient infirmière.']], distractors: ['grand', 'blond', 'professeur'], concept: 'Le féminin des adjectifs' },
+  { start: 14, end: 15, id: 'description-pluriel', title: 'Ils sont grands. Elles sont grandes.', goal: 'Accorder des adjectifs au masculin ou féminin pluriel.', rule: 'Au pluriel, on ajoute généralement -s : grands, grandes. Le féminin garde son -e.', cards: [['Masculin', 'grands', 'lilac'], ['Féminin', 'grandes', 'peach']], examples: [['Complétez : Ils sont ___.', 'grands', 'Ils appelle le masculin pluriel.'], ['Complétez : Elles sont ___.', 'grandes', 'Elles appelle le féminin pluriel.']], distractors: ['grand', 'grande', 'grandeurs'], concept: 'Le pluriel des adjectifs' },
+  { start: 16, end: 17, id: 'etre-present', title: 'Je suis, tu es, il est…', goal: 'Conjuguer être au présent.', rule: 'Être : je suis, tu es, il/elle/on est, nous sommes, vous êtes, ils/elles sont.', cards: [['Singulier', 'je suis · tu es · il est', 'lilac'], ['Pluriel', 'nous sommes · ils sont', 'mint']], examples: [['Complétez : Nous ___ en vacances.', 'sommes', 'Avec nous, être donne sommes.'], ['Complétez : Vous ___ prêts ?', 'êtes', 'Avec vous, être donne êtes.']], distractors: ['suis', 'es', 'sont'], concept: 'Conjuguer être' },
+  { start: 18, end: 19, id: 'questions-negation', title: 'Est-ce que vous êtes japonais ? Non, je ne suis pas japonais.', goal: 'Poser une question simple et nier.', rule: 'On interroge par l’intonation ou « est-ce que ». La négation encadre le verbe : ne… pas.', cards: [['Question', 'est-ce que… ?', 'lilac'], ['Négation', 'ne… pas', 'peach']], examples: [['Complétez : Elle ___ pas japonaise.', 'n’est', 'Ne devient n’ devant voyelle.'], ['Complétez : Vous ___ marié ?', 'êtes', 'Avec vous, être donne êtes.']], distractors: ['est', 'non', 'jamais'], concept: 'Interrogation et négation' },
+  { start: 20, end: 21, id: 'er-premiers-verbes', title: 'Je parle, je regarde, j’aime…', goal: 'Employer les premiers verbes en -er.', rule: 'Les verbes réguliers en -er prennent -e, -es, -e, -ons, -ez, -ent au présent.', cards: [['Je', 'je parle', 'lilac'], ['Nous', 'nous parlons', 'mint']], examples: [['Complétez : Je ___ français.', 'parle', 'Avec je, parler donne parle.'], ['Complétez : Nous ___ les films.', 'aimons', 'Avec nous, aimer donne aimons.']], distractors: ['parles', 'parlons', 'aimes'], concept: 'Les verbes en -er' },
+  { start: 22, end: 23, id: 'er-conjugaison', title: 'Je parle, tu parles, il parle…', goal: 'Conjuguer les verbes en -er avec tous les sujets.', rule: 'Le radical reste stable : je travaille, nous travaillons, vous travaillez, ils travaillent.', cards: [['Radical', 'travaill-', 'lilac'], ['Terminaisons', '-e · -ons · -ez · -ent', 'peach']], examples: [['Complétez : Tu ___ dans un café.', 'travailles', 'Avec tu, travailler donne travailles.'], ['Complétez : Elles ___ à Paris.', 'travaillent', 'Avec elles, travailler donne travaillent.']], distractors: ['travaille', 'travaillez', 'travaillons'], concept: 'Conjuguer un verbe en -er' },
+  { start: 24, end: 25, id: 'er-particularites', title: 'J’achète, vous achetez. Je préfère, vous préférez.', goal: 'Repérer les changements orthographiques des verbes en -er.', rule: 'Acheter prend un accent grave devant une syllabe muette : j’achète. Préférer garde ses accents : je préfère.', cards: [['Acheter', 'j’achète', 'lilac'], ['Préférer', 'je préfère', 'mint']], examples: [['Complétez : Nous ___ du pain.', 'achetons', 'Acheter garde le radical au présent avec nous.'], ['Complétez : Vous ___ le bus ?', 'préférez', 'Avec vous, préférer donne préférez.']], distractors: ['achete', 'preferez', 'achetons'], concept: 'Les particularités en -er' },
+  { start: 26, end: 27, id: 'verbes-pronominaux', title: 'Je me lave. Je me regarde.', goal: 'Employer les verbes pronominaux dans les routines.', rule: 'Le pronom précède le verbe : je me lave, tu te lèves, elle se regarde, nous nous levons.', cards: [['Pronom', 'me · te · se', 'lilac'], ['Routine', 'je me lave', 'peach']], examples: [['Complétez : Je ___ lève à huit heures.', 'me', 'Avec je, se lever devient me lever.'], ['Complétez : Elle ___ regarde dans le miroir.', 'se', 'Avec elle, regarder devient se regarde.']], distractors: ['te', 'nous', 'vous'], concept: 'Les verbes pronominaux' },
+  { start: 28, end: 29, id: 'bilan-1', title: 'Bilan 1 · Présentations et actions', goal: 'Réviser être, les verbes en -er, le féminin, le pluriel et la négation.', rule: 'Réemployez les formes du présent dans des présentations, descriptions, goûts et habitudes.', cards: [['Révision', 'être · adjectifs · -er', 'lilac'], ['Application', 'phrases complètes', 'mint']], examples: [['Complétez : Elle ___ française.', 'est', 'Avec elle, être donne est.'], ['Complétez : Nous ne ___ pas tard.', 'sommes', 'Ne… pas encadre sommes.']], distractors: ['suis', 'êtes', 'est'], concept: 'Bilan du présent' },
+  { start: 30, end: 33, id: 'noms-articles', title: 'Un homme, une femme ; un arbre, une route', goal: 'Reconnaître le genre des noms et les articles.', rule: 'Un nom a un genre : un homme est masculin, une femme est féminin. L’article varie avec le genre.', cards: [['Masculin', 'un homme', 'lilac'], ['Féminin', 'une femme', 'peach']], examples: [['Choisissez : ___ homme.', 'un', 'Homme est masculin.'], ['Choisissez : ___ route.', 'une', 'Route est féminine.']], distractors: ['des', 'le', 'la'], concept: 'Le nom et l’article' },
+  { start: 34, end: 35, id: 'pluriel-noms', title: 'Des arbres, des fleurs, des oiseaux', goal: 'Former le pluriel des noms.', rule: 'Le pluriel ajoute souvent -s : une voiture, des voitures. Certains noms invariables gardent -s, -x ou -z.', cards: [['Régulier', 'voiture → voitures', 'lilac'], ['Article', 'une → des', 'mint']], examples: [['Mettez au pluriel : une fleur → des ___.', 'fleurs', 'Fleur prend un -s au pluriel.'], ['Mettez au pluriel : un arbre → des ___.', 'arbres', 'Arbre prend un -s au pluriel.']], distractors: ['fleur', 'arbre', 'des'], concept: 'Le pluriel des noms' },
+  { start: 36, end: 37, id: 'articles-definis-indefinis', title: 'Une tour, un pont, des bateaux ; la tour, le pont, les bateaux', goal: 'Distinguer articles définis et indéfinis.', rule: 'Un, une, des présentent; le, la, les désignent quelque chose déjà identifié ou une catégorie connue.', cards: [['Indéfini', 'un · une · des', 'lilac'], ['Défini', 'le · la · les', 'peach']], examples: [['Complétez : ___ pont des Arts.', 'le', 'On désigne un pont connu.'], ['Complétez : J’ai acheté ___ livre.', 'un', 'Le livre n’est pas encore identifié.']], distractors: ['une', 'des', 'la'], concept: 'Articles définis et indéfinis' },
+  { start: 38, end: 39, id: 'articles-contractes', title: 'Je visite le Louvre. Je suis au Louvre.', goal: 'Contracter à et de avec les articles définis.', rule: 'À + le = au ; à + les = aux ; de + le = du ; de + les = des.', cards: [['À', 'au · aux', 'lilac'], ['De', 'du · des', 'mint']], examples: [['Complétez : Je suis ___ cinéma.', 'au', 'À + le devient au.'], ['Complétez : Je viens ___ marché.', 'du', 'De + le devient du.']], distractors: ['à le', 'de la', 'en'], concept: 'Les articles contractés' },
+  { start: 40, end: 41, id: 'possessifs', title: 'Mon père, ton père, son père ; ma mère, ta mère, sa mère', goal: 'Employer les adjectifs possessifs.', rule: 'Le possessif s’accorde avec le nom possédé : mon père, ma mère, mes parents; son/sa/ses selon le possesseur.', cards: [['Masculin', 'mon · ton · son', 'lilac'], ['Féminin', 'ma · ta · sa', 'peach']], examples: [['Complétez : Elle prend ___ sac.', 'son', 'À elle, le possessif est son.'], ['Complétez : Je prends ___ clés.', 'mes', 'À je, le pluriel est mes.']], distractors: ['sa', 'ma', 'ta'], concept: 'Les adjectifs possessifs' },
+  { start: 42, end: 43, id: 'demonstratifs', title: 'Ce chat, cette voiture, ces arbres', goal: 'Désigner avec ce, cet, cette ou ces.', rule: 'Ce précède un masculin, cet un masculin devant voyelle, cette un féminin, ces un pluriel.', cards: [['Masculin', 'ce · cet', 'lilac'], ['Féminin/pluriel', 'cette · ces', 'mint']], examples: [['Complétez : ___ maison.', 'cette', 'Maison est féminin singulier.'], ['Complétez : ___ homme.', 'cet', 'Devant une voyelle, cet précède homme.']], distractors: ['ce', 'ces', 'cette'], concept: 'Les démonstratifs' },
+  { start: 44, end: 45, id: 'avoir-possession', title: 'J’ai une voiture. Vous avez une belle voiture.', goal: 'Exprimer la possession avec avoir.', rule: 'Avoir : j’ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont. L’adjectif suit souvent le nom.', cards: [['Singulier', 'j’ai · tu as · il a', 'lilac'], ['Pluriel', 'nous avons · ils ont', 'peach']], examples: [['Complétez : J’___ une voiture.', 'ai', 'Avec je, avoir donne ai.'], ['Complétez : Vous ___ une belle maison.', 'avez', 'Avec vous, avoir donne avez.']], distractors: ['as', 'ont', 'avons'], concept: 'La possession avec avoir' },
+  { start: 46, end: 47, id: 'physique-age', title: 'Ma fille a les yeux noirs. Mon fils a trois ans.', goal: 'Décrire une apparence et indiquer l’âge.', rule: 'On dit avoir les yeux noirs ou avoir trois ans. Les adjectifs peuvent aussi décrire avec être.', cards: [['Âge', 'avoir vingt ans', 'lilac'], ['Physique', 'avoir les yeux noirs', 'mint']], examples: [['Complétez : Elle ___ vingt ans.', 'a', 'Avec elle, avoir donne a.'], ['Complétez : Il ___ les yeux bleus.', 'a', 'Pour le regard, on emploie avoir.']], distractors: ['est', 'sont', 'as'], concept: 'Âge et apparence' },
+  { start: 48, end: 49, id: 'sensations', title: 'Il a mal à la tête. Ils ont faim. Ils ont froid.', goal: 'Exprimer douleur, faim, froid et sommeil.', rule: 'Ces sensations utilisent avoir : avoir mal à…, avoir faim, avoir soif, avoir froid, avoir sommeil.', cards: [['Douleur', 'avoir mal à la tête', 'lilac'], ['Manque', 'avoir faim · avoir froid', 'peach']], examples: [['Complétez : Il ___ mal au dos.', 'a', 'Avec il, avoir donne a.'], ['Complétez : Nous ___ froid.', 'avons', 'Avec nous, avoir donne avons.']], distractors: ['est', 'êtes', 'ont'], concept: 'Les sensations avec avoir' },
+  { start: 50, end: 51, id: 'avoir-present', title: 'J’ai, tu as, il a…', goal: 'Conjuguer avoir au présent.', rule: 'Avoir : j’ai, tu as, il/elle/on a, nous avons, vous avez, ils/elles ont.', cards: [['Singulier', 'j’ai · tu as · il a', 'lilac'], ['Pluriel', 'nous avons · vous avez · ils ont', 'mint']], examples: [['Complétez : Nous ___ une maison.', 'avons', 'Avec nous, avoir donne avons.'], ['Complétez : Ils ___ des enfants.', 'ont', 'Avec ils, avoir donne ont.']], distractors: ['avez', 'a', 'as'], concept: 'Conjuguer avoir' },
+  { start: 52, end: 53, id: 'articles-negation', title: 'Je n’ai pas la télévision. Je n’ai pas de chat.', goal: 'Choisir l’article à la négation.', rule: 'Les articles indéfinis deviennent généralement de/d’ après ne… pas : pas de chat. Les articles définis restent : pas la télévision.', cards: [['Indéfini', 'pas de', 'lilac'], ['Défini', 'pas le/la/les', 'peach']], examples: [['Complétez : Il n’a pas ___ chat.', 'de', 'Le chat est indéfini.'], ['Complétez : Je n’aime pas ___ bruit.', 'le', 'Bruit est repris avec l’article défini.']], distractors: ['un', 'la', 'des'], concept: 'La négation des articles' },
+  { start: 54, end: 55, id: 'bilan-2', title: 'Bilan 2 · Noms, articles et possession', goal: 'Réviser le genre, les articles, les possessifs, avoir et les sensations.', rule: 'Choisissez chaque article ou possessif selon le nom, puis accordez la phrase.', cards: [['Noms', 'genre · nombre', 'lilac'], ['Possession', 'avoir · déterminants', 'mint']], examples: [['Complétez : C’est ___ voiture de Léa.', 'sa', 'À Léa, la voiture est sa voiture.'], ['Complétez : Je n’ai pas ___ jardin.', 'de', 'À la négation, un jardin devient de jardin.']], distractors: ['son', 'un', 'la'], concept: 'Bilan noms et possession' },
+  { start: 56, end: 57, id: 'localisation', title: 'Dino est de Rome. Il est à Paris.', goal: 'Situer une personne avec à, de, près de et loin de.', rule: 'À indique souvent un lieu, de une origine, près de une proximité, loin de une distance.', cards: [['Lieu', 'à Paris', 'lilac'], ['Distance', 'près de · loin de', 'peach']], examples: [['Complétez : Il est ___ Versailles.', 'près de', 'Cette expression indique la proximité.'], ['Complétez : Elle vient ___ Rome.', 'de', 'De marque l’origine.']], distractors: ['à', 'sur', 'dans'], concept: 'La localisation' },
+  { start: 58, end: 59, id: 'villes-pays', title: 'En France, à Paris ; au Japon, à Tokyo', goal: 'Employer à, en, au ou aux avec villes et pays.', rule: 'Une ville utilise à : à Paris. Un pays utilise en au féminin, au au masculin, aux au pluriel.', cards: [['Ville', 'à Paris', 'lilac'], ['Pays', 'en France · au Japon', 'mint']], examples: [['Complétez : Elle habite ___ France.', 'en', 'France est féminin.'], ['Complétez : Elle habite ___ Japon.', 'au', 'Japon est masculin.']], distractors: ['à', 'aux', 'dans'], concept: 'Villes et pays' },
+  { start: 60, end: 61, id: 'prepositions-lieu', title: 'Dans la voiture, sur la voiture, sous la voiture…', goal: 'Situer précisément un objet.', rule: 'Dans = intérieur, sur = au-dessus ou sur la surface, sous = dessous, devant/derrière = position relative.', cards: [['Intérieur', 'dans', 'lilac'], ['Surface', 'sur · sous', 'peach']], examples: [['Complétez : Le chat est ___ la table.', 'sous', 'Sous indique une position en dessous.'], ['Complétez : Les clés sont ___ la voiture.', 'dans', 'Dans indique l’intérieur.']], distractors: ['sur', 'devant', 'derrière'], concept: 'Les prépositions de lieu' },
+  { start: 62, end: 63, id: 'il-y-a', title: 'Au bord de l’eau, il y a un éléphant.', goal: 'Présenter l’existence d’une personne ou d’une chose.', rule: 'Il y a introduit une chose existante : il y a un livre. À la négation : il n’y a pas de livre.', cards: [['Exister', 'il y a', 'lilac'], ['Négation', 'il n’y a pas de', 'peach']], examples: [['Complétez : Dans le salon, ___ un canapé.', 'il y a', 'Cette tournure présente l’objet.'], ['Complétez : ___ pas de train aujourd’hui.', 'Il n’y a', 'La forme négative commence ainsi.']], distractors: ['il est', 'il a', 'c’est'], concept: 'Il y a / il n’y a pas' },
+  { start: 64, end: 65, id: 'identification-qui-quoi', title: 'Qui est-ce ? Qu’est-ce que c’est ?', goal: 'Identifier une personne ou une chose.', rule: 'Qui est-ce ? porte sur une personne. Qu’est-ce que c’est ? porte sur une chose.', cards: [['Personne', 'Qui est-ce ?', 'lilac'], ['Chose', 'Qu’est-ce que c’est ?', 'mint']], examples: [['Complétez : ___ est-ce ? C’est Paul.', 'Qui', 'La question porte sur une personne.'], ['Complétez : ___ est-ce ? C’est un vase.', 'Qu’est-ce que c’est', 'La question porte sur une chose.']], distractors: ['Que', 'Où', 'Quand'], concept: 'Identifier une personne ou une chose' },
+  { start: 66, end: 67, id: 'cest-il-est', title: 'C’est un homme. Il est grand.', goal: 'Distinguer identification et description.', rule: 'C’est introduit une identité : C’est un médecin. Il est/elle est décrit une qualité : Il est grand.', cards: [['Identifier', 'C’est + nom', 'lilac'], ['Décrire', 'Il est + adjectif', 'peach']], examples: [['Complétez : ___ un étudiant.', 'C’est', 'Cette tournure identifie.'], ['Complétez : Il ___ grand.', 'est', 'Cette tournure décrit.']], distractors: ['Il', 'Elle', 'a'], concept: 'C’est / il est' },
+  { start: 68, end: 69, id: 'commentaire-cest', title: 'C’est beau ! C’est cher !', goal: 'Commenter une situation ou une chose.', rule: 'C’est + adjectif exprime une appréciation générale : C’est beau, c’est intéressant, c’est cher.', cards: [['Appréciation', 'C’est beau', 'lilac'], ['Prix', 'C’est cher', 'peach']], examples: [['Complétez : Ce tableau est magnifique : ___ beau !', 'C’est', 'C’est introduit le commentaire.'], ['Complétez : Cet appartement ___ cher.', 'est', 'L’adjectif décrit l’appartement.']], distractors: ['Il', 'C’estes', 'a'], concept: 'Le commentaire avec c’est' },
+  { start: 70, end: 71, id: 'bilan-3', title: 'Bilan 3 · Lieux et descriptions', goal: 'Réviser les pays, lieux, l’existence, l’identification et la description.', rule: 'Croisez les prépositions de lieu avec c’est/il est et les négations pour décrire une situation complète.', cards: [['Lieu', 'à · en · au', 'lilac'], ['Identification', 'c’est · il est', 'mint']], examples: [['Complétez : John habite ___ Inde.', 'en', 'Inde est féminin.'], ['Complétez : ___ un ordinateur portable.', 'C’est', 'C’est identifie l’objet.']], distractors: ['à', 'Il est', 'au'], concept: 'Bilan des lieux et descriptions' },
+  { start: 72, end: 73, id: 'nombres-cardinaux', title: 'Un, deux, trois… dix, vingt, cent', goal: 'Employer les nombres pour compter.', rule: 'Les nombres cardinaux indiquent une quantité : un billet, deux livres, dix personnes.', cards: [['Quantité', 'un · deux · trois', 'lilac'], ['Compter', 'vingt · cent', 'mint']], examples: [['Écrivez le nombre après un : ___.', 'deux', 'Deux suit un dans la suite.'], ['Écrivez le nombre après dix : ___.', 'onze', 'Onze suit dix.']], distractors: ['premier', 'trois', 'vingt'], concept: 'Les nombres cardinaux' },
+  { start: 74, end: 75, id: 'nombres-ordinaux', title: 'Premier, deuxième, troisième…', goal: 'Employer les nombres ordinaux pour un rang.', rule: 'Premier/première sont particuliers. Les autres ordinaux ajoutent généralement -ième : deuxième, troisième.', cards: [['Rang', 'premier', 'lilac'], ['Suite', 'deuxième · troisième', 'peach']], examples: [['Quel rang vient après premier ?', 'deuxième', 'Deuxième est le rang suivant.'], ['Quel ordinal correspond à trois ?', 'troisième', 'Troisième indique le rang 3.']], distractors: ['trois', 'trente', 'premiers'], concept: 'Les nombres ordinaux' },
+  { start: 76, end: 77, id: 'heure', title: 'Il est cinq heures.', goal: 'Lire et dire l’heure.', rule: 'On dit il est + heure : il est cinq heures. Pour les minutes, on ajoute le nombre : il est cinq heures dix.', cards: [['Base', 'Il est… heures', 'lilac'], ['Minutes', '… heures dix', 'mint']], examples: [['Écrivez 7 h 30 : Il est ___.', 'sept heures et demie', 'On emploie cette expression courante.'], ['Écrivez 8 h 15 : Il est ___.', 'huit heures et quart', 'Quinze minutes font un quart.']], distractors: ['sept heures', 'huit heures', 'onze heures'], concept: 'Dire l’heure' },
+  { start: 78, end: 79, id: 'meteo', title: 'Il fait froid en hiver. Il fait beau en juillet.', goal: 'Décrire la météo, les mois et les saisons.', rule: 'La météo se construit souvent avec il fait : il fait froid, il fait beau, il fait chaud.', cards: [['Temps', 'il fait beau', 'lilac'], ['Saisons', 'en hiver · en été', 'peach']], examples: [['Complétez : En hiver, il ___ froid.', 'fait', 'On dit il fait froid.'], ['Complétez : En été, il ___ beau.', 'fait', 'On dit il fait beau.']], distractors: ['a', 'est', 'faites'], concept: 'La météo' },
+  { start: 80, end: 81, id: 'partitifs', title: 'Je mange de la salade, du poisson et des fruits.', goal: 'Employer du, de la, de l’ et des.', rule: 'Les partitifs présentent une quantité non comptée : du lait, de la salade, de l’eau, des fruits.', cards: [['Masculin', 'du', 'lilac'], ['Féminin/voyelle', 'de la · de l’', 'peach']], examples: [['Complétez : Elle mange ___ poisson.', 'du', 'Poisson est masculin non compté.'], ['Complétez : Elle boit ___ eau.', 'de l’', 'Eau commence par une voyelle.']], distractors: ['le', 'la', 'des'], concept: 'Les articles partitifs' },
+  { start: 82, end: 83, id: 'quantites', title: 'Un litre de lait. Beaucoup de beurre. Pas de farine.', goal: 'Exprimer une quantité précise ou indéterminée.', rule: 'Une mesure ou un adverbe de quantité est suivi de de/d’ : un kilo de, beaucoup de, pas de.', cards: [['Mesure', 'un litre de', 'lilac'], ['Quantité', 'beaucoup de · pas de', 'mint']], examples: [['Complétez : Un kilo ___ farine.', 'de', 'Après kilo, on emploie de.'], ['Complétez : Beaucoup ___ amis.', 'd’', 'Devant voyelle, de devient d’.']], distractors: ['du', 'des', 'à'], concept: 'Exprimer une quantité' },
+  { start: 84, end: 87, id: 'comparaison', title: 'Plus grand que… moins grand que… aussi grand que…', goal: 'Comparer des qualités et des quantités.', rule: 'Avec un adjectif : plus/moins/aussi… que. Avec un nom : plus/moins/autant de… que.', cards: [['Qualité', 'plus · moins · aussi', 'lilac'], ['Quantité', 'plus de · moins de', 'peach']], examples: [['Complétez : Paul est ___ grand que Max.', 'plus', 'On exprime une supériorité.'], ['Complétez : Elle a ___ livres que lui.', 'autant de', 'On exprime une égalité de quantité.']], distractors: ['autant', 'plusieurs', 'très'], concept: 'La comparaison' },
+  { start: 88, end: 89, id: 'bilan-4', title: 'Bilan 4 · Quantités et comparaisons', goal: 'Réviser les partitifs, quantités, comparatifs et superlatifs.', rule: 'Pour comparer, choisissez une marque de supériorité, égalité ou infériorité adaptée au nom ou à l’adjectif.', cards: [['Comparer', 'plus · moins · autant', 'lilac'], ['Superlatif', 'le plus · le moins', 'mint']], examples: [['Complétez : Elle est ___ grande que Paul.', 'aussi', 'Aussi… que exprime l’égalité.'], ['Complétez : C’est ___ ville du pays.', 'la plus', 'Le superlatif utilise le/la/les plus.']], distractors: ['plus', 'moins', 'autant'], concept: 'Bilan des quantités et comparaisons' },
+  { start: 90, end: 91, id: 'verbes-ir-iss', title: 'Je grandis, vous grandissez…', goal: 'Conjuguer les verbes en -ir avec -iss au pluriel.', rule: 'Grandir : je grandis, tu grandis, il grandit, nous grandissons, vous grandissez, ils grandissent.', cards: [['Singulier', '-is · -is · -it', 'lilac'], ['Pluriel', '-issons · -issez · -issent', 'mint']], examples: [['Complétez : Je ___ vite.', 'grandis', 'Avec je, grandir donne grandis.'], ['Complétez : Vous ___ rapidement.', 'grandissez', 'Avec vous, grandir donne grandissez.']], distractors: ['grandissons', 'grandit', 'grandissent'], concept: 'Les verbes en -ir à deux formes' },
+  { start: 92, end: 93, id: 'verbes-partir', title: 'Je pars, vous partez…', goal: 'Conjuguer partir et les verbes similaires.', rule: 'Partir garde un radical court au singulier : je pars, tu pars, il part; il s’allonge au pluriel : nous partons, vous partez.', cards: [['Singulier', 'je pars', 'lilac'], ['Pluriel', 'nous partons', 'peach']], examples: [['Complétez : Vous ___ demain.', 'partez', 'Avec vous, partir donne partez.'], ['Complétez : Elle ___ ce soir.', 'part', 'Avec elle, partir donne part.']], distractors: ['pars', 'partons', 'partent'], concept: 'Le modèle partir' },
+  { start: 94, end: 95, id: 'verbes-ecrire', title: 'J’écris, vous écrivez.', goal: 'Conjuguer écrire et ses formes irrégulières.', rule: 'Écrire : j’écris, tu écris, il écrit, nous écrivons, vous écrivez, ils écrivent.', cards: [['Je', 'j’écris', 'lilac'], ['Nous/vous', 'nous écrivons · vous écrivez', 'mint']], examples: [['Complétez : J’___ une lettre.', 'écris', 'Avec je, écrire donne écris.'], ['Complétez : Vous ___ vite.', 'écrivez', 'Avec vous, écrire donne écrivez.']], distractors: ['écrit', 'écrivons', 'écrivent'], concept: 'Conjuguer écrire' },
+  { start: 96, end: 97, id: 'verbes-savoir-connaitre', title: 'Je sais. Je connais. Je crois. Je vois.', goal: 'Distinguer savoir, connaître, croire et voir.', rule: 'Savoir porte sur une information ou compétence; connaître sur une personne ou chose connue; croire exprime une opinion; voir une perception.', cards: [['Savoir', 'je sais', 'lilac'], ['Connaître', 'je connais', 'peach']], examples: [['Complétez : Je ___ la réponse.', 'sais', 'Savoir porte sur une information.'], ['Complétez : Je ___ Marie.', 'connais', 'Connaître porte sur une personne.']], distractors: ['connais', 'vois', 'crois'], concept: 'Les verbes particuliers à deux formes' },
+  { start: 98, end: 99, id: 'verbe-boire', title: 'Je bois, vous buvez, ils boivent.', goal: 'Conjuguer boire au présent.', rule: 'Boire change de radical : je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent.', cards: [['Singulier', 'je bois', 'lilac'], ['Pluriel', 'nous buvons · vous buvez', 'mint']], examples: [['Complétez : Vous ___ de l’eau.', 'buvez', 'Avec vous, boire donne buvez.'], ['Complétez : Ils ___ du café.', 'boivent', 'Avec ils, boire donne boivent.']], distractors: ['bois', 'buvons', 'buvez'], concept: 'Conjuguer boire' },
+  { start: 100, end: 101, id: 'vouloir-pouvoir-devoir', title: 'Je veux partir ! Je peux partir ? Je dois partir.', goal: 'Employer vouloir, pouvoir et devoir avec un infinitif.', rule: 'Ces verbes précèdent un infinitif : vouloir exprime un souhait, pouvoir une possibilité, devoir une obligation.', cards: [['Souhait', 'vouloir + infinitif', 'lilac'], ['Possibilité/obligation', 'pouvoir · devoir', 'peach']], examples: [['Complétez : Je ___ partir demain.', 'veux', 'Avec je, vouloir donne veux.'], ['Complétez : Tu ___ finir ce travail.', 'dois', 'Devoir exprime une obligation.']], distractors: ['peux', 'peut', 'devons'], concept: 'Les verbes suivis d’un infinitif' },
+  { start: 102, end: 103, id: 'faire-dire', title: 'Je fais du tennis. Tu fais la cuisine.', goal: 'Employer faire et dire dans des activités courantes.', rule: 'Faire : je fais, tu fais, il fait, nous faisons, vous faites, ils font. Dire suit aussi une conjugaison irrégulière.', cards: [['Faire', 'faire du sport', 'lilac'], ['Dire', 'dire la vérité', 'mint']], examples: [['Complétez : Je ___ du tennis.', 'fais', 'Avec je, faire donne fais.'], ['Complétez : Nous ___ la cuisine.', 'faisons', 'Avec nous, faire donne faisons.']], distractors: ['fait', 'font', 'faites'], concept: 'Faire et dire' },
+  { start: 104, end: 105, id: 'aller-present', title: 'Je vais à Rome, tu vas à Londres…', goal: 'Conjuguer aller et indiquer une destination.', rule: 'Aller : je vais, tu vas, il va, nous allons, vous allez, ils vont. Devant une ville : aller à Rome.', cards: [['Je/nous', 'je vais · nous allons', 'lilac'], ['Destination', 'à Rome', 'peach']], examples: [['Complétez : Je ___ à Rome.', 'vais', 'Avec je, aller donne vais.'], ['Complétez : Ils ___ à Londres.', 'vont', 'Avec ils, aller donne vont.']], distractors: ['va', 'allez', 'allons'], concept: 'Conjuguer aller' },
+  { start: 106, end: 107, id: 'bilan-5', title: 'Bilan 5 · Verbes au présent', goal: 'Réviser les verbes fréquents irréguliers au présent.', rule: 'Accordez chaque forme avec son sujet et vérifiez les radicaux particuliers.', cards: [['Présent', 'radicaux irréguliers', 'lilac'], ['Accord', 'sujet · terminaison', 'mint']], examples: [['Complétez : Ma sœur ___ du tennis.', 'fait', 'Faire avec elle donne fait.'], ['Complétez : Je ___ au bureau.', 'vais', 'Aller avec je donne vais.']], distractors: ['font', 'vais', 'faites'], concept: 'Bilan des verbes au présent' },
+  { start: 108, end: 109, id: 'futur-proche', title: 'Je vais manger, tu vas manger…', goal: 'Exprimer une action proche avec le futur proche.', rule: 'Le futur proche = aller au présent + infinitif : je vais partir, nous allons dîner.', cards: [['Structure', 'aller + infinitif', 'lilac'], ['Sens', 'action prochaine', 'peach']], examples: [['Complétez : Je ___ manger.', 'vais', 'Je vais + infinitif forme le futur proche.'], ['Complétez : Ils ___ partir.', 'vont', 'Ils vont + infinitif forme le futur proche.']], distractors: ['suis', 'avons', 'mangerai'], concept: 'Le futur proche' },
+  { start: 110, end: 111, id: 'passe-compose-er', title: 'J’ai mangé, tu as mangé…', goal: 'Former le passé composé des verbes en -er.', rule: 'Passé composé = avoir au présent + participe passé. Les verbes en -er font généralement -é : mangé, parlé.', cards: [['Auxiliaire', 'avoir', 'lilac'], ['Participe', '-é', 'mint']], examples: [['Complétez : Hier, j’___ mangé.', 'ai', 'Manger se conjugue avec avoir.'], ['Complétez : Nous avons ___ au téléphone.', 'parlé', 'Le participe passé de parler est parlé.']], distractors: ['suis', 'es', 'parler'], concept: 'Le passé composé en -er' },
+  { start: 112, end: 113, id: 'passe-compose-avoir', title: 'J’ai vu, j’ai mis, j’ai fait…', goal: 'Apprendre les participes passés irréguliers avec avoir.', rule: 'Voir → vu, mettre → mis, faire → fait, boire → bu. L’auxiliaire reste avoir.', cards: [['Voir', 'vu', 'lilac'], ['Faire/mettre', 'fait · mis', 'peach']], examples: [['Complétez : Hier, j’ai ___ un film.', 'vu', 'Voir donne vu au participe passé.'], ['Complétez : J’ai ___ la table.', 'mis', 'Mettre donne mis au participe passé.']], distractors: ['voir', 'mettre', 'fait'], concept: 'Le passé composé irrégulier avec avoir' },
+  { start: 114, end: 117, id: 'passe-compose-etre', title: 'Il est arrivé, elle est partie.', goal: 'Employer être au passé composé avec les verbes de mouvement.', rule: 'Certains verbes prennent être : elle est partie, ils sont arrivés. Le participe s’accorde avec le sujet.', cards: [['Être', 'elle est partie', 'lilac'], ['Accord', 'ils sont partis', 'mint']], examples: [['Complétez : Elle ___ partie hier.', 'est', 'Partir se conjugue avec être.'], ['Complétez : Elles sont ___.', 'arrivées', 'Arriver au féminin pluriel prend -es.']], distractors: ['a', 'arrivé', 'sorti'], concept: 'Le passé composé avec être' },
+  { start: 118, end: 119, id: 'imparfait', title: 'Quand j’étais petit, j’avais un chien.', goal: 'Décrire une habitude ou une situation passée.', rule: 'L’imparfait décrit un cadre ou une habitude passée : j’étais, j’avais, nous habitions.', cards: [['Être', 'j’étais', 'lilac'], ['Avoir', 'j’avais', 'peach']], examples: [['Complétez : Quand j’étais petit, j’___ un chien.', 'avais', 'Avoir à l’imparfait donne avais.'], ['Complétez : Chaque été, nous ___ à Nice.', 'habitions', 'Habiter à l’imparfait donne habitions.']], distractors: ['ai', 'a', 'habitons'], concept: 'L’imparfait' },
+  { start: 120, end: 121, id: 'futur-simple', title: 'Quand je serai grand, je serai président.', goal: 'Exprimer une action future avec le futur simple.', rule: 'Le futur simple situe un fait plus loin dans l’avenir : je serai, tu seras, nous serons, ils seront.', cards: [['Être', 'je serai', 'lilac'], ['Valeur', 'avenir', 'peach']], examples: [['Complétez : Je ___ président.', 'serai', 'Avec je, être donne serai au futur.'], ['Complétez : Nous ___ prêts demain.', 'serons', 'Avec nous, être donne serons.']], distractors: ['suis', 'sommes', 'sera'], concept: 'Le futur simple' },
+  { start: 122, end: 123, id: 'temps-resume', title: 'Je mange, j’ai mangé, je vais manger, je mangerai.', goal: 'Comparer présent, passé composé, futur proche et futur simple.', rule: 'Le présent observe maintenant, le passé composé raconte, le futur proche annonce bientôt, le futur simple projette plus loin.', cards: [['Maintenant', 'je mange', 'lilac'], ['Avenir/passé', 'je vais manger · j’ai mangé', 'peach']], examples: [['Hier : ___ mangé.', 'j’ai', 'Le passé composé commence par ai.'], ['Demain : Je ___ manger.', 'vais', 'Le futur proche commence par vais.']], distractors: ['je mange', 'mangerai', 'avais'], concept: 'Présent, passé et futur' },
+  { start: 124, end: 125, id: 'bilan-6', title: 'Bilan 6 · Passé et futur', goal: 'Réviser futur proche, passé composé, imparfait et futur simple.', rule: 'Placez chaque verbe selon le temps du récit : action achevée, habitude passée ou projet futur.', cards: [['Passé', 'passé composé · imparfait', 'lilac'], ['Futur', 'aller + infinitif · futur simple', 'mint']], examples: [['Complétez : Hier, nous ___ un couscous.', 'avons mangé', 'Hier appelle le passé composé.'], ['Complétez : Demain, je ___ partir.', 'vais', 'Demain proche appelle le futur proche.']], distractors: ['mange', 'mangerai', 'avais mangé'], concept: 'Bilan des temps' },
+  { start: 126, end: 127, id: 'prepositions-temps', title: 'Il y a deux ans, pendant deux ans, depuis deux ans, dans deux ans.', goal: 'Employer il y a, pendant, depuis et dans avec le temps.', rule: 'Il y a situe dans le passé; pendant une durée achevée; depuis une durée qui continue; dans un délai futur.', cards: [['Passé', 'il y a · depuis', 'lilac'], ['Durée/avenir', 'pendant · dans', 'peach']], examples: [['Complétez : J’habite ici ___ trois ans.', 'depuis', 'Depuis marque une durée qui continue.'], ['Complétez : Nous partirons ___ une semaine.', 'dans', 'Dans marque un délai futur.']], distractors: ['pendant', 'il y a', 'en'], concept: 'Les prépositions de temps' },
+  { start: 128, end: 129, id: 'interrogation-lieu-temps', title: 'Où ? Quand ? Comment ? Combien ? Pourquoi ?', goal: 'Interroger sur le lieu, le moment, la manière, la quantité et la cause.', rule: 'Où demande un lieu, quand un temps, comment une manière, combien une quantité, pourquoi une raison.', cards: [['Lieu/temps', 'où · quand', 'lilac'], ['Manière/cause', 'comment · pourquoi', 'mint']], examples: [['Complétez : ___ pars-tu ?', 'Quand', 'Quand demande le moment.'], ['Complétez : ___ allez-vous ?', 'Où', 'Où demande le lieu.']], distractors: ['Comment', 'Combien', 'Qui'], concept: 'Interroger sur les circonstances' },
+  { start: 130, end: 131, id: 'interrogation-personne-chose', title: 'Qui habite ici ? Qu’est-ce qu’il fait ? Quelle est sa profession ?', goal: 'Interroger sur une personne, une action ou une profession.', rule: 'Qui porte sur une personne; qu’est-ce que porte sur une chose ou action; quel/quelle demande une catégorie.', cards: [['Personne', 'qui', 'lilac'], ['Objet/métier', 'qu’est-ce que · quelle', 'peach']], examples: [['Complétez : ___ habite ici ?', 'Qui', 'Qui demande une personne.'], ['Complétez : ___ est sa profession ?', 'Quelle', 'Quelle introduit une profession.']], distractors: ['Où', 'Quand', 'Comment'], concept: 'Interroger sur une personne ou une chose' },
+  { start: 132, end: 133, id: 'negation-rien-jamais', title: 'Il ne dit rien. Il ne sort jamais. Il ne rit plus.', goal: 'Employer les négations rien, jamais, plus et personne.', rule: 'Ne… rien nie toute chose, ne… jamais toute répétition, ne… plus la continuation, ne… personne toute personne.', cards: [['Rien/jamais', 'ne… rien · ne… jamais', 'lilac'], ['Plus/personne', 'ne… plus · ne… personne', 'peach']], examples: [['Complétez : Je ne vois ___.', 'personne', 'Personne nie toute personne.'], ['Complétez : Il ne sort ___.', 'jamais', 'Jamais exprime aucune sortie.']], distractors: ['quelqu’un', 'toujours', 'quelque chose'], concept: 'Les négations complètes' },
+  { start: 134, end: 137, id: 'negation-passe-compose', title: 'Il n’a pas mangé. Il n’est pas sorti.', goal: 'Nier ou interroger au passé composé.', rule: 'La négation encadre l’auxiliaire : il n’a pas mangé, elle n’est pas sortie.', cards: [['Avec avoir', 'n’a pas', 'lilac'], ['Avec être', 'n’est pas', 'peach']], examples: [['Complétez : Il ___ pas mangé.', 'n’a', 'Ne précède l’auxiliaire a.'], ['Complétez : Elle ___ pas sortie.', 'n’est', 'Ne précède l’auxiliaire est.']], distractors: ['ne', 'pas', 'a pas'], concept: 'Négation au passé composé' },
+  { start: 138, end: 139, id: 'pronom-en', title: 'Elle mange du poisson ? Oui, elle en mange.', goal: 'Remplacer une quantité ou une chose par en.', rule: 'En remplace souvent du/de la/des ou une quantité : Tu veux du café ? J’en veux.', cards: [['Quantité', 'du poisson → en', 'lilac'], ['Position', 'avant le verbe', 'mint']], examples: [['Remplacez « du poisson » : Elle ___ mange.', 'en', 'En reprend le complément.'], ['Complétez : Vous avez des frères ? Oui, j’___ ai deux.', 'en', 'En reprend des frères.']], distractors: ['y', 'le', 'lui'], concept: 'Le pronom en' },
+  { start: 140, end: 141, id: 'pronom-y', title: 'Je vais au cinéma. J’y vais à six heures.', goal: 'Remplacer un lieu avec y.', rule: 'Y remplace un lieu introduit par à, au, aux ou dans : Je vais au cinéma → J’y vais.', cards: [['Lieu', 'au cinéma → y', 'lilac'], ['Position', 'avant le verbe', 'mint']], examples: [['Remplacez « au cinéma » : J’___ vais.', 'y', 'Y reprend le lieu.'], ['Complétez : Vous allez dans le parc ? Nous ___ allons.', 'y', 'Y reprend le complément de lieu.']], distractors: ['en', 'le', 'leur'], concept: 'Le pronom y' },
+  { start: 142, end: 143, id: 'pronoms-directs', title: 'Il le regarde, il la regarde, il les regarde.', goal: 'Remplacer un complément direct par le, la, l’ ou les.', rule: 'Le remplace un masculin, la un féminin, les un pluriel : Je lis le journal → Je le lis.', cards: [['Singulier', 'le · la', 'lilac'], ['Pluriel', 'les', 'mint']], examples: [['Remplacez « le journal » : Je ___ lis.', 'le', 'Journal est masculin singulier.'], ['Remplacez « les clés » : Je ___ prends.', 'les', 'Clés est féminin pluriel.']], distractors: ['la', 'lui', 'leur'], concept: 'Les pronoms compléments directs' },
+  { start: 144, end: 145, id: 'pronoms-indirects', title: 'Il lui parle, il leur parle.', goal: 'Remplacer un complément indirect par lui ou leur.', rule: 'Lui remplace à + personne singulier, leur à + personne pluriel : parler à Paul → lui parler.', cards: [['Singulier', 'lui', 'lilac'], ['Pluriel', 'leur', 'peach']], examples: [['Remplacez « à Paul » : Je ___ téléphone.', 'lui', 'Paul est singulier.'], ['Remplacez « à mes amis » : Je ___ téléphone.', 'leur', 'Mes amis est pluriel.']], distractors: ['le', 'les', 'y'], concept: 'Les pronoms compléments indirects' },
+  { start: 146, end: 147, id: 'pronoms-toniques', title: 'Moi, toi, lui…', goal: 'Employer les pronoms toniques pour insister ou après une préposition.', rule: 'Les pronoms toniques : moi, toi, lui, elle, nous, vous, eux, elles. Ils suivent souvent une préposition : avec moi.', cards: [['Singulier', 'moi · toi · lui', 'lilac'], ['Pluriel', 'nous · vous · eux', 'peach']], examples: [['Complétez : C’est ___ !', 'moi', 'Moi est le pronom tonique de je.'], ['Complétez : Il vient avec ___.', 'nous', 'Avec moi, après une préposition on emploie nous.']], distractors: ['je', 'vous', 'en'], concept: 'Les pronoms toniques' },
+  { start: 148, end: 149, id: 'relatifs-qui-que', title: 'L’homme qui passe… L’homme que je regarde…', goal: 'Relier deux phrases avec qui ou que.', rule: 'Qui remplace le sujet : l’homme qui passe. Que remplace le complément direct : l’homme que je regarde.', cards: [['Sujet', 'qui', 'lilac'], ['Complément', 'que', 'peach']], examples: [['Complétez : L’homme ___ passe.', 'qui', 'Qui est sujet de passe.'], ['Complétez : L’homme ___ je regarde.', 'que', 'Que reprend le complément direct.']], distractors: ['dont', 'où', 'de'], concept: 'Qui / que' },
+  { start: 150, end: 151, id: 'bilan-8', title: 'Bilan 8 · Pronoms et propositions relatives', goal: 'Réviser en, y, les pronoms compléments, les pronoms toniques et qui/que.', rule: 'Choisissez un pronom selon sa fonction : quantité, lieu, complément direct, complément indirect ou relatif.', cards: [['Pronoms', 'en · y · le · lui', 'lilac'], ['Relatifs', 'qui · que', 'mint']], examples: [['Vous mettez du sucre ? J’___ mets.', 'en', 'En reprend du sucre.'], ['Complétez : L’homme ___ je vois.', 'que', 'Que reprend le complément direct.']], distractors: ['y', 'qui', 'leur'], concept: 'Bilan des pronoms' },
+  { start: 152, end: 157, id: 'annexes-grammaticales', title: 'Annexes grammaticales', goal: 'Réviser les adverbes, l’impératif, les pronoms démonstratifs et les conjugaisons.', rule: 'Les adverbes précisent le verbe. À l’impératif, les pronoms se placent selon la forme affirmative ou négative. Les tableaux récapitulent les conjugaisons.', cards: [['Adverbes', 'bien · beaucoup · assez', 'lilac'], ['Conjugaison', 'présent · futur · passé', 'peach']], examples: [['Complétez : Je dors ___.', 'bien', 'Bien précise la manière.'], ['Complétez au passé récent : Il vient ___ sortir.', 'de', 'Venir de + infinitif exprime un passé récent.']], distractors: ['mal', 'à', 'pas'], concept: 'Les annexes grammaticales' },
 ];
 
-const a1GrammarAdditionalQuestionData = {
-  presentation: [
-    ['Quelle est la profession de Kenji ? Je suis ___.', 'chimiste', 'Le corrigé présente Kenji comme japonais et chimiste.'],
-    ['Complétez : John White est anglais et ___.', 'étudiant', 'Le corrigé donne « John White… est étudiant ».'],
-  ],
-  'description-feminin': [
-    ['Mettez « blond » au féminin : elle est ___.', 'blonde', 'Le corrigé donne la forme féminine blonde.'],
-    ['Complétez : La mer est ___.', 'bleue', 'Le corrigé propose « La mer est bleue ».'],
-  ],
-  'description-pluriel': [
-    ['David et Kevin sont ___. (brun)', 'bruns', 'Le corrigé décrit David et Kevin comme bruns.'],
-    ['Tania et Zoé sont ___. (brésilien)', 'brésiliennes', 'Le corrigé donne « Elles sont brésiliennes ».'],
-  ],
-  'etre-present': [
-    ['Complétez : Tu ___ brun.', 'es', 'Le corrigé donne « Tu es brun ».'],
-    ['Ada et Léa ___ gentilles.', 'sont', 'Avec deux personnes, le corrigé emploie sont.'],
-  ],
-  'questions-negation': [
-    ['Répondez : Léa est célibataire ? Non, elle n’est pas célibataire. Elle est ___.', 'mariée', 'Le corrigé oppose célibataire à mariée.'],
-    ['Bip et Zaza ne sont pas blancs : ils sont ___.', 'verts', 'Le corrigé donne « Ils sont verts ».'],
-  ],
-  'er-premiers-verbes': [
-    ['Complétez : Je ___ français. (parler)', 'parle', 'Le corrigé emploie « je parle ».'],
-    ['Complétez : J’___ la radio. (écouter)', 'écoute', 'Le corrigé emploie « j’écoute ».'],
-  ],
-  'er-conjugaison': [
-    ['Complétez : Nous ___ dans une banque. (travailler)', 'travaillons', 'Le corrigé donne « nous travaillons ».'],
-    ['Complétez : Les enfants ___ et jouent.', 'dansent', 'Le corrigé donne « les enfants dansent, chantent et jouent ».'],
-  ],
-  'er-particularites': [
-    ['Complétez : Nous ___ des souvenirs. (acheter)', 'achetons', 'Le corrigé donne « nous achetons ».'],
-    ['Complétez : Nous ___ quand nous arrivons.', 'espérons', 'Le corrigé donne la forme « nous espérons ».'],
-  ],
-  'verbes-pronominaux': [
-    ['Le samedi, je me lève à midi et je me ___.', 'couche', 'Le corrigé donne « je me couche à deux heures du matin ».'],
-    ['Quand il fait beau, on se ___.', 'promène', 'Le corrigé donne « on se promène ».'],
-  ],
-  'noms-articles': [
-    ['Écrivez le groupe complet : ___ (maison, féminin).', 'une maison', 'Le corrigé associe maison à l’article une.'],
-    ['Écrivez le groupe complet : ___ (restaurant, masculin).', 'un restaurant', 'Le corrigé donne « un restaurant ».'],
-  ],
-  'pluriel-noms': [
-    ['Mettez au pluriel : un rideau → des ___.', 'rideaux', 'Le corrigé donne « des rideaux ».'],
-    ['Mettez au pluriel : une fleur → des ___.', 'fleurs', 'Le corrigé donne « des fleurs ».'],
-  ],
-  'articles-definis-indefinis': [
-    ['Complétez : Les oranges sont ___ fruits.', 'des', 'Le corrigé donne « Les oranges sont des fruits ».'],
-    ['Complétez : J’ai ___ voiture.', 'une', 'Le corrigé donne « J’ai une voiture ».'],
-  ],
-  'articles-contractes': [
-    ['Complétez la phrase de 13 heures.', 'je suis au restaurant', 'Le corrigé donne « je suis au restaurant ».'],
-    ['Complétez la phrase de 14 heures.', 'je suis au bureau', 'Le corrigé donne « je suis au bureau ».'],
-  ],
-  possessifs: [
-    ['Complétez : ___ sœur Clémence.', 'ma', 'Le corrigé associe sœur à ma.'],
-    ['Pour la plage, je prends ___ sandales.', 'mes', 'Le corrigé donne « mes sandales ».'],
-  ],
-  demonstratifs: [
-    ['Complétez : ___ hôtel est confortable.', 'cet', 'Le corrigé donne « Cet hôtel est confortable ».'],
-    ['Complétez : ___ robes sont chères.', 'ces', 'Le corrigé donne « Ces robes sont chères ».'],
-  ],
-  'avoir-possession': [
-    ['Vous ___ une carte de crédit ?', 'avez', 'Le corrigé donne « Vous avez une carte de crédit ».'],
-    ['Complétez : J’ai ___. (animal)', 'un chien', 'Le corrigé donne « J’ai un chien ».'],
-  ],
-  'physique-age': [
-    ['Elle a les cheveux ___. (long)', 'longs', 'Le corrigé décrit une personne avec « les cheveux longs ».'],
-    ['Manon a les yeux ___. (vert)', 'verts', 'Le corrigé donne « Elle a les yeux verts ».'],
-  ],
-  sensations: [
-    ['Dans le désert, ils ___ . (avoir soif)', 'ont soif', 'Le corrigé donne « Ils ont soif ».'],
-    ['Dans la neige, ils ___ . (avoir froid)', 'ont froid', 'Le corrigé donne « Ils ont froid ».'],
-  ],
-  'avoir-present': [
-    ['Complétez : Vous ___ une carte de transport.', 'avez', 'Le corrigé emploie avez avec vous.'],
-    ['Complétez : Les enfants ___ les yeux verts.', 'ont', 'Le corrigé emploie ont avec les enfants.'],
-  ],
-  'articles-negation': [
-    ['Il a le gaz → Il n’a pas ___ gaz.', 'le', 'Avec la négation, le corrigé conserve l’article défini.'],
-    ['Il a le chauffage → Il n’a ___ le chauffage.', 'pas', 'Le corrigé donne « Il n’a pas le chauffage ».'],
-  ],
-  localisation: [
-    ['Dino est ___ Rome.', 'de', 'Le corrigé indique son origine avec de.'],
-    ['Dino est ___ Paris.', 'à', 'Le corrigé situe Dino à Paris.'],
-  ],
-  'villes-pays': [
-    ['Madras est ___.', 'en Inde', 'Le corrigé donne « Madras est en Inde ».'],
-    ['Hanoï est ___.', 'au Vietnam', 'Le corrigé donne « Hanoi est au Vietnam ».'],
-  ],
-  'prepositions-lieu': [
-    ['La valise est ___ la voiture.', 'dans', 'Le corrigé donne « la valise est dans la voiture ».'],
-    ['Le cinéaste est ___ la caméra.', 'derrière', 'Le corrigé place le cinéaste derrière la caméra.'],
-  ],
-  'il-y-a': [
-    ['Dans un port, il y a ___.', 'des bateaux', 'Le corrigé donne « Dans un port, il y a des bateaux ».'],
-    ['En Égypte, il y a ___.', 'des pyramides', 'Le corrigé donne « En Égypte, il y a des pyramides ».'],
-  ],
-  'identification-qui-quoi': [
-    ['Qui est Olga Mnouchkine ? — C’est ___.', 'une danseuse', 'Le corrigé identifie Olga comme une danseuse.'],
-    ['Qui sont les frères Wild ? — Ce sont ___.', 'des musiciens', 'Le corrigé les identifie comme des musiciens.'],
-  ],
-  'cest-il-est': [
-    ['C’est Jan. Il est ___.', 'polonais', 'Le corrigé donne « Il est polonais ».'],
-    ['C’est un sac en toile. Il est ___.', 'lourd', 'Le corrigé décrit le sac comme lourd.'],
-  ],
-  'commentaire-cest': [
-    ['La grammaire ? C’est ___. (commentaire)', 'difficile', 'Le corrigé propose « La grammaire, c’est difficile ? ».'],
-    ['La peinture moderne ? C’est ___.', 'intéressant', 'Le corrigé propose « C’est intéressant ».'],
-  ],
-  'nombres-cardinaux': [
-    ['Henri Huit tua ___ reines.', 'sept', 'Le corrigé donne le nombre sept.'],
-    ['Henri Huit tua ___ évêques.', 'dix-neuf', 'Le corrigé écrit « dix-neuf évêques ».'],
-  ],
-  'nombres-ordinaux': [
-    ['Giotto est un peintre italien du ___ siècle.', 'quatorzième', 'Le corrigé donne « du quatorzième siècle ».'],
-    ['Schubert est un musicien du ___ siècle.', 'dix-neuvième', 'Le corrigé donne « du dix-neuvième siècle ».'],
-  ],
-  heure: [
-    ['Quelle heure est-il ? — Il est ___. (8 h)', 'huit heures', 'Le corrigé donne « Il est huit heures ».'],
-    ['Quelle heure est-il ? — Il est ___. (9 h 30)', 'neuf heures et demie', 'Le corrigé donne « neuf heures et demie ».'],
-  ],
-  meteo: [
-    ['À midi, il fait ___. (temps agréable)', 'chaud', 'Le corrigé donne « À midi, il fait chaud ».'],
-    ['À Paris, il fait ___. (beau temps)', 'beau', 'Le corrigé donne « il fait beau à Paris ».'],
-  ],
-  partitifs: [
-    ['Écrivez le groupe partitif : Ils mangent ___ . (riz)', 'du riz', 'Le corrigé oppose aimer le riz à manger du riz.'],
-    ['Écrivez le groupe partitif : Ils mangent ___ . (feta)', 'de la feta', 'Le corrigé donne « Ils mangent de la feta ».'],
-  ],
-  quantites: [
-    ['___ riz.', 'un paquet de', 'Le corrigé associe du riz à un paquet de riz.'],
-    ['___ pâtes.', 'un kilo de', 'Le corrigé donne « un kilo de pâtes ».'],
-  ],
-  comparaison: [
-    ['Une voiture est ___ qu’un train. (vitesse inférieure)', 'moins rapide', 'Le corrigé compare avec « moins rapide qu’un train ».'],
-    ['La voiture est ___. (prix inférieur)', 'moins chère', 'Le corrigé donne « moins chère ».'],
-  ],
-  'verbes-ir-iss': [
-    ['Non, je ___ après Paul. (finir)', 'finis', 'Le corrigé donne « Non, je finis après Paul ».'],
-    ['Non, je ___ la carte. (choisir)', 'choisis', 'Le corrigé donne « Non, je choisis la carte ».'],
-  ],
-  'verbes-partir': [
-    ['Complétez : Tu ___ demain.', 'pars', 'Le corrigé donne la forme tu pars.'],
-    ['Complétez : ___ le matin. (vous)', 'vous partez', 'Le corrigé donne la forme vous partez.'],
-  ],
-  'verbes-ecrire': [
-    ['Complétez : Vous ___ le texte. (traduire)', 'traduisez', 'Le corrigé donne la forme vous traduisez.'],
-    ['Les promoteurs détruisent et ___ des maisons.', 'construisent', 'Le corrigé donne « ils détruisent et construisent ».'],
-  ],
-  'verbes-savoir-connaitre': [
-    ['Je ___ la langue française.', 'connais', 'Le corrigé donne « Je connais la langue française ».'],
-    ['Je ___ mal. (voir)', 'vois', 'Le corrigé donne la forme « je vois ».'],
-  ],
-  'verbe-boire': [
-    ['Le matin, je ___ du café.', 'bois', 'Le corrigé donne « je bois du café ».'],
-    ['Avec le poisson, mes enfants ___ du lait.', 'boivent', 'Le corrigé conjugue boire avec mes enfants.'],
-  ],
-  'vouloir-pouvoir-devoir': [
-    ['Mon fils ___ aller en vacances.', 'veut', 'Le corrigé donne « Mon fils veut aller ».'],
-    ['Je ___ aller à la banque.', 'dois', 'Le corrigé donne « Je dois aller à la banque ».'],
-  ],
-  'faire-dire': [
-    ['Quentin et Carole ___ du judo.', 'font', 'Le corrigé donne « Quentin et Carole font du judo ».'],
-    ['Estelle ___ du tennis.', 'fait', 'Le corrigé donne « Estelle fait du tennis ».'],
-  ],
-  'aller-present': [
-    ['Je vais ___ théâtre.', 'au', 'Le corrigé donne « Je vais au théâtre ».'],
-    ['Je vais ___ Espagne.', 'en', 'Le corrigé donne « Je vais en Espagne ».'],
-  ],
-  'futur-proche': [
-    ['Complétez la suite : Il ___ . (rentrer chez lui)', 'va rentrer chez lui', 'Le corrigé donne « Il va rentrer chez lui ».'],
-    ['Complétez la suite : Elle ___ . (boire un café)', 'va boire un café', 'Le corrigé donne « Elle va boire un café ».'],
-  ],
-  'passe-compose-er': [
-    ['La semaine dernière, vous ___ visité la ville.', 'avez', 'Le corrigé donne « vous avez visité ».'],
-    ['En 2001, ils ___ gagné.', 'ont', 'Le corrigé donne « ils ont gagné ».'],
-  ],
-  'passe-compose-avoir': [
-    ['Hier, j’ai ___ du vin.', 'bu', 'Le corrigé donne « j’ai bu ».'],
-    ['Hier, j’ai ___ le journal.', 'lu', 'Le corrigé donne « j’ai lu ».'],
-  ],
-  'passe-compose-etre': [
-    ['Hier, il est ___ à huit heures et demie.', 'arrivé', 'Le corrigé donne « il est arrivé ».'],
-    ['Hier, elle est ___ à dix-huit heures.', 'sortie', 'Le corrigé donne « elle est sortie ».'],
-  ],
-  imparfait: [
-    ['Avant, je ___ . (travailler)', 'travaillais', 'Le corrigé donne « Avant, je travaillais ».'],
-    ['Avant, je ___ . (parler)', 'parlais', 'Le corrigé donne « Avant, je parlais ».'],
-  ],
-  'futur-simple': [
-    ['Quand tu ___ cette lettre, je serai loin.', 'trouveras', 'Le corrigé donne « Quand tu trouveras cette lettre ».'],
-    ['Plus tard, je ___ la mer.', 'verrai', 'Le corrigé donne « Je verrai ».'],
-  ],
-  'temps-resume': [
-    ['Un jour, M. Dupré ___ milliardaire. (devenir, passé composé)', 'est devenu', 'Le corrigé donne « Il est devenu milliardaire ».'],
-    ['Je ___ lire Guerre et Paix. (futur proche)', 'vais', 'Le corrigé donne « Je vais lire Guerre et Paix ».'],
-  ],
-  'temps-il-y-a-depuis': [
-    ['Michael habite en Australie ___.', 'depuis vingt ans', 'Le corrigé donne « depuis vingt ans ».'],
-    ['Je partirai en vacances ___.', 'dans six mois', 'Le corrigé donne « dans six mois ».'],
-  ],
-  'interrogation-lieu-temps': [
-    ['___ allez-vous ? (lieu)', 'Où', 'Le corrigé pose « Où allez-vous ? ».'],
-    ['___ partez-vous ? (manière)', 'Comment', 'Le corrigé pose « Comment partez-vous ? ».'],
-  ],
-  'interrogation-personne-chose': [
-    ['___ est votre profession ?', 'Quelle', 'Le corrigé propose « Quelle est votre profession ? ».'],
-    ['___ est votre numéro de téléphone ?', 'Quel', 'Le corrigé propose « Quel est votre numéro de téléphone ? ».'],
-  ],
-  'negation-rien-jamais': [
-    ['Buster Keaton ne sourit ___.', 'jamais', 'Le corrigé donne « Il ne sourit jamais ».'],
-    ['___ n’a compris.', 'Personne', 'Le corrigé donne « Non, personne n’a compris ».'],
-  ],
-  'negation-passe-compose': [
-    ['Je n’ai ___ dormi au Ritz.', 'pas', 'Le corrigé donne « je n’ai pas dormi au Ritz ».'],
-    ['Je n’ai ___ vu les ballets du Bolchoï.', 'jamais', 'Le corrigé donne « je n’ai jamais vu les ballets du Bolchoï ».'],
-  ],
-  'pronom-en': [
-    ['Répondez : Tu bois du café ? — Oui, j’___ .', 'en bois', 'Le corrigé donne « Oui, j’en bois ».'],
-    ['Répondez : Tu écoutes de la musique ? — Oui, j’___ .', 'en écoute', 'Le corrigé donne « Oui, j’en écoute ».'],
-  ],
-  'pronom-y': [
-    ['En hiver, j’___ .', 'y vais', 'Le corrigé donne « J’y vais en hiver ».'],
-    ['Au marché, ils ___. (acheter des légumes)', 'y achètent des légumes', 'Le corrigé donne « Ils y achètent des légumes ».'],
-  ],
-  'pronoms-directs': [
-    ['Remplacez « la lettre » : Je ___ regarde.', 'la', 'Le corrigé donne « Oui, je la regarde le soir ».'],
-    ['Remplacez « les exercices » : Je ___ fais tout seul.', 'les', 'Le corrigé donne « Oui, je les fais tout seul ».'],
-  ],
-  'pronoms-indirects': [
-    ['Elles ___ donnent des journaux.', 'leur', 'Le corrigé donne « Elles leur donnent des journaux ».'],
-    ['Complétez : Elles ___ . (souhaiter un bon séjour)', 'leur souhaitent un bon séjour', 'Le corrigé donne « Elles leur souhaitent un bon séjour ».'],
-  ],
-  'pronoms-toniques': [
-    ['C’est Kenji ? — Oui, c’est ___.', 'lui', 'Le corrigé donne « Oui, c’est lui ».'],
-    ['C’est Julia ? — Oui, c’est ___.', 'elle', 'Le corrigé donne « Oui, c’est elle ».'],
-  ],
-  'relatifs-qui-que': [
-    ['Complétez le groupe sujet : ___ est blonde.', 'La femme qui passe', 'Le corrigé donne « La femme qui passe est blonde ».'],
-    ['Complétez le groupe : La femme ___.', 'que je regarde', 'Le corrigé donne « La femme que je regarde ».'],
-  ],
+function a1GrammarRangeForPage(page) {
+  return a1GrammarTopicTable.find((topic) => page >= topic.start && page <= topic.end);
+}
+
+const a1GrammarLegacyIds = {
+  8: 'presentation', 10: 'description-feminin', 14: 'description-pluriel', 16: 'etre-present',
+  18: 'questions-negation', 20: 'er-premiers-verbes', 22: 'er-conjugaison', 24: 'er-particularites',
+  26: 'verbes-pronominaux', 28: 'bilan-1', 30: 'noms-articles', 34: 'pluriel-noms',
+  36: 'articles-definis-indefinis', 38: 'articles-contractes', 40: 'possessifs', 42: 'demonstratifs',
+  44: 'avoir-possession', 46: 'physique-age', 48: 'sensations', 50: 'avoir-present',
+  52: 'articles-negation', 54: 'bilan-2', 56: 'localisation', 58: 'villes-pays', 60: 'prepositions-lieu',
+  62: 'il-y-a', 64: 'identification-qui-quoi', 66: 'cest-il-est', 68: 'commentaire-cest',
+  70: 'bilan-3', 72: 'nombres-cardinaux', 74: 'nombres-ordinaux', 76: 'heure', 78: 'meteo',
+  80: 'partitifs', 82: 'quantites', 84: 'comparaison', 88: 'bilan-4', 90: 'verbes-ir-iss',
+  92: 'verbes-partir', 94: 'verbes-ecrire', 96: 'verbes-savoir-connaitre', 98: 'verbe-boire',
+  100: 'vouloir-pouvoir-devoir', 102: 'faire-dire', 104: 'aller-present', 106: 'bilan-5',
+  108: 'futur-proche', 110: 'passe-compose-er', 112: 'passe-compose-avoir', 114: 'passe-compose-etre',
+  118: 'imparfait', 120: 'futur-simple', 122: 'temps-resume', 124: 'bilan-6',
+  126: 'prepositions-temps', 128: 'interrogation-lieu-temps', 130: 'interrogation-personne-chose',
+  132: 'negation-rien-jamais', 134: 'negation-passe-compose', 138: 'pronom-en', 140: 'pronom-y',
+  142: 'pronoms-directs', 144: 'pronoms-indirects', 146: 'pronoms-toniques', 148: 'relatifs-qui-que',
+  150: 'bilan-8', 152: 'annexes-grammaticales'
 };
 
-const a1GrammarOriginalQuestionData = {
-  presentation: ['Complétez : Je ___ canadienne et je suis journaliste.', 'suis', 'Le verbe être s’emploie pour donner une nationalité et une profession.'],
-  'description-feminin': ['Au féminin, « un acteur » devient une ___.', 'actrice', 'Le féminin de acteur est actrice.'],
-  'description-pluriel': ['Mettez au pluriel : des fleurs ___. (blanche)', 'blanches', 'L’adjectif s’accorde au féminin pluriel avec fleurs.'],
-  'etre-present': ['Complétez : Vous ___ en classe.', 'êtes', 'La forme de être avec vous est êtes.'],
-  'questions-negation': ['Niez : Il n’___ pas malade.', 'est', 'La négation encadre le verbe : il n’est pas malade.'],
-  'er-premiers-verbes': ['Complétez : Tu ___ souvent. (chanter)', 'chantes', 'Avec tu, un verbe régulier en -er prend généralement -es.'],
-  'er-conjugaison': ['Complétez : Nous ___ à Paris. (habiter)', 'habitons', 'Avec nous, un verbe régulier en -er prend -ons.'],
-  'er-particularites': ['Complétez : J’___ une baguette. (acheter)', 'achète', 'Acheter change de radical à je : j’achète.'],
-  'verbes-pronominaux': ['Complétez : Tu ___ à sept heures. (se lever)', 'te lèves', 'Le pronom réfléchi te précède le verbe conjugué.'],
-  'noms-articles': ['Le féminin de « un étudiant » est « une ___ ».', 'étudiante', 'On forme ici le féminin avec -e.'],
-  'pluriel-noms': ['Mettez au pluriel : un journal → des ___.', 'journaux', 'Journal prend la terminaison -aux au pluriel.'],
-  'articles-definis-indefinis': ['Complétez : ___ maison est à vendre. (maison non identifiée)', 'une', 'Une introduit ici un nom féminin singulier non identifié.'],
-  'articles-contractes': ['Complétez : à + les = ___.', 'aux', 'À se contracte avec les pour former aux.'],
-  possessifs: ['Paul cherche ___ portefeuille. (à lui)', 'son', 'Le possessif s’accorde avec le nom portefeuille.'],
-  demonstratifs: ['Complétez : ___ hôtel est ouvert. (masculin devant une voyelle)', 'cet', 'On emploie cet devant un nom masculin singulier commençant par une voyelle.'],
-  'avoir-possession': ['Complétez : Vous ___ un vélo ?', 'avez', 'La forme de avoir avec vous est avez.'],
-  'physique-age': ['Complétez : Nous ___ vingt ans.', 'avons', 'L’âge s’exprime avec avoir.'],
-  sensations: ['Complétez : Elles ___ soif.', 'ont', 'La sensation se construit avec avoir : elles ont soif.'],
-  'avoir-present': ['Complétez : Tu ___ trois frères.', 'as', 'La forme de avoir avec tu est as.'],
-  'articles-negation': ['Complétez : Je n’ai pas ___ voiture.', 'de', 'Après ne… pas, l’article indéfini devient généralement de.'],
-  localisation: ['Complétez : J’habite ___ Nice.', 'à', 'On emploie à devant un nom de ville.'],
-  'villes-pays': ['Complétez : Ils habitent ___ États-Unis.', 'aux', 'On emploie aux devant un pays au pluriel.'],
-  'prepositions-lieu': ['Les clés sont ___ la table, posées dessus.', 'sur', 'Sur indique une position au-dessus ou en contact avec une surface.'],
-  'il-y-a': ['Complétez : Dans le jardin, il ___ des fleurs.', 'y a', 'Il y a présente l’existence d’une chose.'],
-  'identification-qui-quoi': ['Pour demander l’identité d’une personne : ___ est-ce ?', 'Qui', 'Qui est-ce ? porte sur une personne.'],
-  'cest-il-est': ['Complétez pour identifier : ___ un professeur.', 'C’est', 'C’est + déterminant + nom sert à identifier.'],
-  'commentaire-cest': ['Complétez : Ce tableau est magnifique : ___ beau !', 'C’est', 'Un commentaire général se forme avec c’est + adjectif.'],
-  'nombres-cardinaux': ['Écrivez 8 en lettres : ___.', 'huit', 'Huit est le nombre cardinal correspondant à 8.'],
-  'nombres-ordinaux': ['Le rang numéro 2 : le ___.', 'deuxième', 'Deuxième indique le rang numéro deux.'],
-  heure: ['Complétez : Il est ___ heures. (12 h)', 'douze', 'On indique l’heure avec il est + nombre + heures.'],
-  meteo: ['Complétez : En été, il fait souvent ___.', 'chaud', 'Pour parler de la météo, on emploie il fait chaud.'],
-  partitifs: ['Complétez : Je bois ___ eau.', 'de l’', 'Devant eau, le partitif est de l’.'],
-  quantites: ['Complétez : Deux kilos ___ pommes.', 'de', 'Après une quantité, on emploie généralement de.'],
-  comparaison: ['Complétez : Cette rue est moins polluée ___ avant.', 'qu’', 'Le comparatif moins se construit avec que.'],
-  'verbes-ir-iss': ['Complétez : Nous ___ vite. (grandir)', 'grandissons', 'Au présent, grandir donne nous grandissons.'],
-  'verbes-partir': ['Complétez : Ils ___ demain. (partir)', 'partent', 'Au présent, partir donne ils partent.'],
-  'verbes-ecrire': ['Complétez : Elle ___ une lettre. (écrire)', 'écrit', 'Au présent, écrire donne elle écrit.'],
-  'verbes-savoir-connaitre': ['Complétez : Je ___ Paris. (connaître)', 'connais', 'Connaître s’emploie ici pour une ville familière.'],
-  'verbe-boire': ['Complétez : Elles ___ du thé. (boire)', 'boivent', 'Au présent, boire donne elles boivent.'],
-  'vouloir-pouvoir-devoir': ['Complétez : On ___ partir maintenant. (possibilité)', 'peut', 'Pouvoir exprime ici une possibilité et précède l’infinitif.'],
-  'faire-dire': ['Complétez : Vous ___ du sport. (faire)', 'faites', 'La forme de faire avec vous est faites.'],
-  'aller-present': ['Complétez : Nous ___ au cinéma.', 'allons', 'La forme de aller avec nous est allons.'],
-  'futur-proche': ['Complétez : Ils ___ voyager demain.', 'vont', 'Le futur proche emploie aller au présent suivi d’un infinitif.'],
-  'passe-compose-er': ['Complétez : Elle ___ parlé à son amie.', 'a', 'Le passé composé de parler se forme avec avoir et parlé.'],
-  'passe-compose-avoir': ['Complétez : J’ai ___ un film. (voir)', 'vu', 'Le participe passé de voir est vu.'],
-  'passe-compose-etre': ['Complétez : Elles sont ___ à huit heures. (arriver)', 'arrivées', 'Avec être, le participe passé s’accorde avec le sujet féminin pluriel.'],
-  imparfait: ['Complétez : Quand nous étions petits, nous ___ à Lyon. (habiter)', 'habitions', 'À l’imparfait, la terminaison avec nous est -ions.'],
-  'futur-simple': ['Complétez : Tu ___ la réponse. (savoir, futur)', 'sauras', 'Le futur simple de savoir avec tu est sauras.'],
-  'temps-resume': ['Complétez : Hier, elle ___ un café. (boire, passé composé)', 'a bu', 'Le passé composé de boire avec elle est a bu.'],
-  'temps-il-y-a-depuis': ['Complétez : Je travaille ici ___ trois ans. (situation toujours vraie)', 'depuis', 'Depuis indique une durée qui continue dans le présent.'],
-  'interrogation-lieu-temps': ['Complétez pour demander le moment : ___ pars-tu ?', 'Quand', 'Quand interroge sur le moment.'],
-  'interrogation-personne-chose': ['Complétez pour demander un métier : ___ est votre profession ?', 'Quelle', 'Quelle est votre profession ? demande un métier.'],
-  'negation-rien-jamais': ['Complétez : Je n’ai ___ compris.', 'rien', 'Ne… rien signifie qu’aucune chose n’a été comprise.'],
-  'negation-passe-compose': ['Complétez : Elle n’est ___ venue.', 'pas', 'Au passé composé, pas se place après l’auxiliaire.'],
-  'pronom-en': ['Répondez : Tu achètes des croissants ? Oui, j’___ achète.', 'en', 'En reprend un complément introduit par des.'],
-  'pronom-y': ['Répondez : Vous allez au marché ? Oui, nous ___ allons.', 'y', 'Y reprend ici le complément de lieu au marché.'],
-  'pronoms-directs': ['Remplacez « les clés » : Je ___ prends.', 'les', 'Les reprend un complément direct pluriel.'],
-  'pronoms-indirects': ['Remplacez « à tes amis » : Tu ___ téléphones.', 'leur', 'Leur reprend un complément indirect pluriel.'],
-  'pronoms-toniques': ['Complétez : Ils partent avec ___. (nous)', 'nous', 'Après une préposition, on emploie un pronom tonique.'],
-  'relatifs-qui-que': ['Complétez : L’homme ___ je vois est Paul.', 'que', 'Que remplace ici le complément direct du verbe vois.'],
-};
+function a1GrammarChoice(answer, distractors) {
+  const choices = [answer, ...distractors.slice(0, 2)];
+  return choices;
+}
 
-const a1GrammarAnswerBank = [
-  ...a1GrammarLessonData.map(([, , , , , , , answer]) => answer),
-  ...Object.values(a1GrammarAdditionalQuestionData).flatMap((questions) => questions.map(([, answer]) => answer)),
-  ...Object.values(a1GrammarOriginalQuestionData).map(([, answer]) => answer),
-];
-
-const a1GrammarLessons = a1GrammarLessonData.map(([id, title, sourcePages, goal, rule, cardTitle, prompt, answer, feedback], lessonIndex) => {
-  const additionalQuestions = a1GrammarAdditionalQuestionData[id];
-  const originalQuestion = a1GrammarOriginalQuestionData[id];
-  const keyedAnswers = [answer, ...additionalQuestions.map(([, extraAnswer]) => extraAnswer)];
-  const originalChoices = [originalQuestion[1], ...new Set([...keyedAnswers, ...a1GrammarAnswerBank].filter((choice) => choice !== originalQuestion[1]))].slice(0, 3);
-  const choiceOffset = lessonIndex % originalChoices.length;
-  const choices = originalChoices.slice(choiceOffset).concat(originalChoices.slice(0, choiceOffset));
+function a1GrammarBuildLesson(topic, page) {
+  const withinRange = page - topic.start;
+  const phase = withinRange === 0 ? 'Leçon' : (page % 2 === 0 ? 'Application' : 'Exercices');
+  const example = topic.examples[withinRange % topic.examples.length];
+  const secondExample = topic.examples[(withinRange + 1) % topic.examples.length];
+  const choices = a1GrammarChoice(example[1], topic.distractors);
+  const conceptChoices = a1GrammarChoice(topic.concept, ['Les mots de liaison', 'Le temps']);
+  const cards = topic.cards.map(([title, text, tone]) => ({ title, text: `Page ${page} · ${text}`, tone }));
 
   return {
-    id,
-    title,
-    sourcePages,
-    goal,
-    explanation: [rule],
-    cards: [{ title: cardTitle, text: rule, tone: 'lilac' }],
+    id: `grammar-page-${page}`,
+    ...(a1GrammarLegacyIds[page] ? { legacyProgressIds: [a1GrammarLegacyIds[page]] } : {}),
+    title: `Page ${page} · ${phase} · ${topic.title}`,
+    sourcePages: page,
+    goal: topic.goal,
+    explanation: [topic.rule, `Sur cette page (${page}), adaptez la règle à « ${topic.title} » sans changer sa valeur grammaticale.`],
+    cards,
     questions: [
-      { type: 'text', prompt, answer, explanation: feedback },
-      ...additionalQuestions.map(([extraPrompt, extraAnswer, extraFeedback]) => ({
-        type: 'text',
-        prompt: extraPrompt,
-        answer: extraAnswer,
-        explanation: extraFeedback,
-      })),
-      { type: 'text', prompt: originalQuestion[0], answer: originalQuestion[1], explanation: originalQuestion[2] },
-      { type: 'choice', prompt: originalQuestion[0], choices, answer: originalQuestion[1], explanation: originalQuestion[2] },
+      { type: 'choice', prompt: `Page ${page} · Quelle forme est correcte pour « ${topic.title} » ?`, choices, answer: example[1], explanation: example[2] },
+      { type: 'text', prompt: `Page ${page} · ${example[0]}`, answer: example[1], explanation: example[2] },
+      { type: 'choice', prompt: `Page ${page} · Quel point grammatical est travaillé ici ?`, choices: conceptChoices, answer: topic.concept, explanation: `Le point central de cette page est « ${topic.concept} ».` },
+      { type: 'text', prompt: `Page ${page} · Adaptez la construction : ${secondExample[0]}`, answer: secondExample[1], explanation: secondExample[2] },
     ],
   };
-});
+}
 
-const a1GrammarBilanData = [
-  {
-    id: 'bilan-1',
-    title: 'Bilan 1 · Présentations et actions',
-    sourcePages: '28–29',
-    goal: 'Réviser les présentations, les accords, être, les verbes en -er et la négation.',
-    rule: 'Répondez à partir des situations du bilan : identités, descriptions, goûts et habitudes.',
-    questions: [
-      { type: 'text', prompt: 'Paolo Bruni se présente : il est ___.', answer: 'italien', explanation: 'Le corrigé présente Paolo Bruni comme italien.' },
-      { type: 'text', prompt: 'Vous ___ étudiant, Marco ?', answer: 'êtes', explanation: 'Le sujet vous se conjugue avec êtes.' },
-      { type: 'text', prompt: 'Paul est français ou belge ? Il est ___.', answer: 'belge', explanation: 'Le corrigé donne la réponse belge.' },
-      { type: 'text', prompt: 'Jean est grand et blond. Marie est grande et ___.', answer: 'blonde', explanation: 'L’adjectif blond s’accorde au féminin : blonde.' },
-      { type: 'text', prompt: 'Ann et Léa sont anglaises. Elles sont ___.', answer: 'étudiantes', explanation: 'Le corrigé emploie le féminin pluriel étudiantes.' },
-      { type: 'text', prompt: 'Je ___ le football, mais je n’aime pas le tennis.', answer: 'aime', explanation: 'Le corrigé oppose les deux goûts avec aime et n’aime pas.' },
-      { type: 'text', prompt: 'Le samedi, vous vous ___ tôt ?', answer: 'couchez', explanation: 'Avec vous, le verbe pronominal est vous vous couchez.' },
-      { type: 'text', prompt: 'Vous travaillez le samedi ? — Non, je ne travaille ___ le samedi.', answer: 'pas', explanation: 'La négation complète est ne… pas.' },
-    ],
-  },
-  {
-    id: 'bilan-2',
-    title: 'Bilan 2 · Noms, articles et possession',
-    sourcePages: '54–55',
-    goal: 'Réviser les articles, le genre, les possessifs, avoir et les sensations.',
-    rule: 'Complétez avec les formes et les noms proposés dans les exercices récapitulatifs.',
-    questions: [
-      { type: 'text', prompt: 'Anna est une fille ___.', answer: 'intelligente', explanation: 'Le corrigé accorde intelligente avec fille.' },
-      { type: 'text', prompt: 'Je cherche une maison avec un ___.', answer: 'garage', explanation: 'Le corrigé donne un garage.' },
-      { type: 'text', prompt: 'J’aime l’Italie et les ___.', answer: 'Italiens', explanation: 'Le nom de nationalité au pluriel est Italiens.' },
-      { type: 'text', prompt: 'C’est la voiture du ___.', answer: 'voisin', explanation: 'Le corrigé identifie le propriétaire comme le voisin.' },
-      { type: 'text', prompt: 'C’est le ministre de la ___.', answer: 'Culture', explanation: 'Le corrigé donne le ministre de la Culture.' },
-      { type: 'text', prompt: 'Mon père est anglais et ma mère est ___.', answer: 'italienne', explanation: 'L’adjectif italien s’accorde au féminin.' },
-      { type: 'text', prompt: 'J’adore son visage, sa bouche, ses ___.', answer: 'yeux', explanation: 'Le corrigé complète la liste avec yeux.' },
-      { type: 'text', prompt: 'J’ai froid et j’ai mal à la ___.', answer: 'tête', explanation: 'La sensation se dit avoir mal à la tête.' },
-    ],
-  },
-  {
-    id: 'bilan-3',
-    title: 'Bilan 3 · Lieux et descriptions',
-    sourcePages: '70–71',
-    goal: 'Réviser les pays, les lieux, l’existence, l’identification et la description.',
-    rule: 'Les réponses reprennent les villes, objets et personnes des exercices du bilan.',
-    questions: [
-      { type: 'text', prompt: 'John travaille à Bombay, en ___.', answer: 'Inde', explanation: 'Le corrigé situe Bombay en Inde.' },
-      { type: 'text', prompt: 'Nous passons nos vacances en Grèce ou au ___.', answer: 'Portugal', explanation: 'Le corrigé donne en Grèce ou au Portugal.' },
-      { type: 'text', prompt: 'En Écosse, il y a un gros ___.', answer: 'serpent', explanation: 'Le corrigé emploie le nom serpent.' },
-      { type: 'text', prompt: 'Sur la table, il y a des ___.', answer: 'fleurs', explanation: 'Le corrigé donne des fleurs sur la table.' },
-      { type: 'text', prompt: 'C’est mon frère Laurent. Il est ___.', answer: 'étudiant', explanation: 'Le corrigé présente Laurent comme étudiant.' },
-      { type: 'text', prompt: 'C’est un ordinateur portable. Il est très ___.', answer: 'léger', explanation: 'L’adjectif léger décrit l’ordinateur.' },
-      { type: 'text', prompt: 'Toshiro Mifune est un grand acteur ___.', answer: 'japonais', explanation: 'Le corrigé donne l’adjectif japonais.' },
-      { type: 'text', prompt: 'Ce n’est pas une mandarine, c’est une ___.', answer: 'orange', explanation: 'Le corrigé identifie le fruit comme une orange.' },
-    ],
-  },
-  {
-    id: 'bilan-4',
-    title: 'Bilan 4 · Quantités et comparaisons',
-    sourcePages: '88–89',
-    goal: 'Réviser les partitifs, les quantités, les comparatifs, les superlatifs et les nombres.',
-    rule: 'Les réponses suivent les comparaisons, mesures et descriptions de la révision.',
-    questions: [
-      { type: 'text', prompt: 'À Moscou en juillet, il fait très ___.', answer: 'chaud', explanation: 'Le corrigé décrit une forte chaleur à Moscou en juillet.' },
-      { type: 'text', prompt: 'Complétez : On peut boire ___ vin.', answer: 'du', explanation: 'Le corrigé donne du vin parmi les boissons.' },
-      { type: 'text', prompt: 'Il mange ___ biscottes avec un peu de confiture.', answer: 'des', explanation: 'Le corrigé donne des biscottes.' },
-      { type: 'text', prompt: 'Elle est ___ grande que Paul.', answer: 'aussi', explanation: 'Le comparatif d’égalité emploie aussi… que.' },
-      { type: 'text', prompt: 'Il y a ___ de disques que Max.', answer: 'autant', explanation: 'Le corrigé compare les quantités avec autant de… que.' },
-      { type: 'text', prompt: 'Il fait plus froid en hiver ___.', answer: 'qu’en été', explanation: 'Le corrigé emploie plus froid en hiver qu’en été.' },
-      { type: 'text', prompt: 'La ville est ___ polluée qu’avant.', answer: 'moins', explanation: 'Le corrigé exprime une quantité ou un degré inférieur avec moins.' },
-      { type: 'text', prompt: 'L’oiseau ___ grand du monde.', answer: 'le plus', explanation: 'Le superlatif de supériorité est le plus grand.' },
-    ],
-  },
-  {
-    id: 'bilan-5',
-    title: 'Bilan 5 · Verbes au présent',
-    sourcePages: '106–107',
-    goal: 'Réviser les verbes fréquents au présent et leurs accords avec le sujet.',
-    rule: 'Conjuguez les verbes du bilan avec les sujets indiqués.',
-    questions: [
-      { type: 'text', prompt: 'Le directeur finit ; les secrétaires ___.', answer: 'finissent', explanation: 'Au pluriel, finir donne finissent.' },
-      { type: 'text', prompt: 'Je pars ; mon mari ___.', answer: 'part', explanation: 'Au présent, partir donne il part.' },
-      { type: 'text', prompt: 'J’écris, vous ___, le professeur écrit.', answer: 'écrivez', explanation: 'La forme de écrire avec vous est écrivez.' },
-      { type: 'text', prompt: 'Le professeur ___ une lettre. (écrire)', answer: 'écrit', explanation: 'La forme de écrire avec il/elle est écrit.' },
-      { type: 'text', prompt: 'Ma sœur ___ du tennis.', answer: 'fait', explanation: 'Le corrigé donne ma sœur fait du tennis.' },
-      { type: 'text', prompt: 'Mes frères ___ du judo.', answer: 'font', explanation: 'La forme de faire avec ils est font.' },
-      { type: 'text', prompt: 'Je ___ au bureau en voiture.', answer: 'vais', explanation: 'La forme de aller avec je est vais.' },
-      { type: 'text', prompt: 'La nuit, je ___. (dormir)', answer: 'dors', explanation: 'Le corrigé donne la forme je dors.' },
-    ],
-  },
-  {
-    id: 'bilan-6',
-    title: 'Bilan 6 · Passé et futur',
-    sourcePages: '124–125',
-    goal: 'Réviser le futur proche, le passé composé, l’imparfait et le futur simple.',
-    rule: 'Replacez les actions dans le temps à partir des réponses du bilan.',
-    questions: [
-      { type: 'text', prompt: 'On va manger un sandwich et on va ___ une bière.', answer: 'boire', explanation: 'Le corrigé donne le futur proche va boire.' },
-      { type: 'text', prompt: 'Ils vont déménager parce qu’ils vont ___ un bébé.', answer: 'avoir', explanation: 'Le futur proche est aller au présent + infinitif.' },
-      { type: 'text', prompt: 'Nous ___ un couscous, puis nous sommes allés au cinéma.', answer: 'avons mangé', explanation: 'Le corrigé emploie le passé composé avons mangé.' },
-      { type: 'text', prompt: 'J’ai mis un imperméable et j’ai ___.', answer: 'marché', explanation: 'Le corrigé donne j’ai marché.' },
-      { type: 'text', prompt: 'Max et Théo sont montés puis ils sont ___ en ascenseur.', answer: 'descendus', explanation: 'Avec être, le participe s’accorde avec Max et Théo.' },
-      { type: 'text', prompt: 'Paul s’est levé tôt, il s’est rasé et il est ___.', answer: 'sorti', explanation: 'Le corrigé donne il est sorti.' },
-      { type: 'text', prompt: 'Quand Max aura 18 ans, il ___ le permis.', answer: 'passera', explanation: 'Le futur simple de passer avec il est passera.' },
-      { type: 'text', prompt: 'Avant, je buvais ; un jour, j’ai ___ ; maintenant, je bois.', answer: 'bu', explanation: 'Le participe passé de boire est bu.' },
-    ],
-  },
-  {
-    id: 'bilan-7',
-    title: 'Bilan 7 · Durées et négation',
-    sourcePages: '136–137',
-    goal: 'Réviser depuis, il y a, pendant, les questions et les pronoms négatifs.',
-    rule: 'Choisissez le marqueur de temps ou le mot interrogatif qui convient au contexte.',
-    questions: [
-      { type: 'text', prompt: 'J’habite en France ___ trois ans. (et j’y habite toujours)', answer: 'depuis', explanation: 'Depuis indique une durée qui continue dans le présent.' },
-      { type: 'text', prompt: 'Elle a étudié en Italie ___ six mois. (durée achevée)', answer: 'pendant', explanation: 'Pendant indique une durée achevée.' },
-      { type: 'text', prompt: 'Il a quitté la ville ___ un an.', answer: 'il y a', explanation: 'Il y a situe un événement dans le passé.' },
-      { type: 'text', prompt: 'Vous partirez ___ une semaine.', answer: 'dans', explanation: 'Dans annonce un délai futur.' },
-      { type: 'text', prompt: 'Le travail a duré ___ trois jours.', answer: 'pendant', explanation: 'Pendant exprime la durée de l’action.' },
-      { type: 'text', prompt: '« Qu’est-ce que vous faites ? » signifie « Quelle est votre ___ ? »', answer: 'profession', explanation: 'Le corrigé associe cette question à la profession.' },
-      { type: 'text', prompt: 'Quand partez-vous ? — Quand est-ce que vous ___ ?', answer: 'partez', explanation: 'Les deux formulations interrogatives sont équivalentes.' },
-      { type: 'text', prompt: 'Non, je ne connais ___.', answer: 'personne', explanation: 'Ne… personne nie la présence d’une personne.' },
-    ],
-  },
-  {
-    id: 'bilan-8',
-    title: 'Bilan 8 · Pronoms et propositions relatives',
-    sourcePages: '150–151',
-    goal: 'Réviser en, y, les pronoms compléments et les relatifs qui et que.',
-    rule: 'Complétez les phrases récapitulatives avec le pronom ou le relatif adéquat.',
-    questions: [
-      { type: 'text', prompt: 'Vous mettez du sucre ? — J’___ mets deux morceaux.', answer: 'en', explanation: 'En reprend ici une quantité de sucre.' },
-      { type: 'text', prompt: 'Il y a du lait ? — Oui, il y ___ a un litre.', answer: 'en', explanation: 'En reprend le nom lait après il y a.' },
-      { type: 'text', prompt: 'Tu vas chez le dentiste ? — Non, j’___ vais à 4 heures.', answer: 'y', explanation: 'Y reprend le lieu chez le dentiste.' },
-      { type: 'text', prompt: 'Melissa adore son frère : elle ___ parle tout le temps.', answer: 'lui', explanation: 'Lui remplace à son frère.' },
-      { type: 'text', prompt: 'Vous écrivez à vos amis ? — Oui, je ___ écris.', answer: 'leur', explanation: 'Leur reprend à vos amis.' },
-      { type: 'text', prompt: 'Tu connais les voisins ? — Oui, je ___ connais.', answer: 'les', explanation: 'Les reprend le complément direct pluriel.' },
-      { type: 'text', prompt: 'Le film ___ passe est un film que j’ai vu.', answer: 'qui', explanation: 'Qui est le sujet du verbe passe.' },
-      { type: 'text', prompt: 'Le film qui passe est un film ___ j’ai vu.', answer: 'que', explanation: 'Que reprend le complément direct de j’ai vu.' },
-    ],
-  },
-];
-
-const a1GrammarBilanLessons = a1GrammarBilanData.map(({ id, title, sourcePages, goal, rule, questions }) => ({
-  id,
-  title,
-  sourcePages,
-  goal,
-  explanation: [rule],
-  cards: [{ title: 'Révision guidée', text: rule, tone: 'lilac' }],
-  questions,
-}));
-
-const a1GrammarAnnexLesson = {
-  id: 'annexes-grammaticales',
-  title: 'Annexes · Adverbes, pronoms et conjugaisons',
-  sourcePages: '152–157',
-  goal: 'Réviser la place des adverbes et pronoms, l’impératif, le discours rapporté, le passé récent et les tableaux de conjugaison.',
-  explanation: [
-    'L’adverbe se place souvent après le verbe conjugué ; avec deux verbes, il peut se placer entre eux. À la forme négative, il suit généralement pas.',
-    'Le pronom complément précède le premier verbe. À l’impératif négatif, le pronom reste devant le verbe. Venir de + infinitif exprime un passé récent.',
-    'Les pronoms démonstratifs et possessifs remplacent un nom déjà identifié. Les tableaux récapitulent les principaux temps et les formes de l’impératif.',
-  ],
-  cards: [
-    { title: 'Adverbes et pronoms', text: 'Je dors bien. Je n’ai pas bien dormi. Je vais l’acheter.', tone: 'lilac' },
-    { title: 'Impératif et temps', text: 'Ne lui parle pas. Il vient de sortir. Nous serons prêts.', tone: 'lilac' },
-  ],
-  questions: [
-    { type: 'text', prompt: 'Complétez : Je dors ___. (manière agréable)', answer: 'bien', explanation: 'L’adverbe bien suit le verbe conjugué dors.' },
-    { type: 'text', prompt: 'Placez l’adverbe : Je n’ai pas ___ dormi.', answer: 'bien', explanation: 'Dans cet exemple, bien se place après la négation.' },
-    { type: 'text', prompt: 'Transformez « acheter le livre » : Je vais ___.', answer: 'l’acheter', explanation: 'Le pronom complément précède le premier verbe et s’élide devant acheter.' },
-    { type: 'text', prompt: 'À l’impératif négatif : ___ lui parle pas !', answer: 'Ne', explanation: 'L’impératif négatif se forme avec ne… pas et le pronom devant le verbe.' },
-    { type: 'text', prompt: 'Discours indirect : Il dit qu’il ___ beau.', answer: 'fait', explanation: 'Le discours indirect conserve ici le présent : il dit qu’il fait beau.' },
-    { type: 'text', prompt: 'Complétez au passé récent : Il vient ___ sortir.', answer: 'de', explanation: 'Le passé récent se forme avec venir de + infinitif.' },
-    { type: 'choice', prompt: 'Quelle paire contient un pronom démonstratif puis un pronom possessif ?', choices: ['celui-ci / le mien', 'ce / mon', 'cette / ma'], answer: 'celui-ci / le mien', explanation: 'Celui-ci et le mien remplacent chacun un nom.' },
-    { type: 'text', prompt: 'Complétez au futur simple : Nous ___ prêts. (être)', answer: 'serons', explanation: 'Le tableau donne nous serons au futur simple de être.' },
-  ],
-};
+const a1GrammarLessons = [];
+for (let page = 8; page <= 157; page += 1) {
+  const topic = a1GrammarRangeForPage(page);
+  if (topic) a1GrammarLessons.push(a1GrammarBuildLesson(topic, page));
+}
 
 window.eduardingoCourses.push({
   bookId: 'a1-grammar',
@@ -585,12 +138,12 @@ window.eduardingoCourses.push({
   category: 'Gramática',
   title: 'Grammaire progressive · Débutant',
   name: 'Les bases de la grammaire française',
-  description: 'Parcourez les 60 chapitres, les huit bilans et les annexes : règles essentielles, exemples guidés, exercices interactifs et évaluation finale.',
-  source: 'Adaptation de Grammaire progressive du français · niveau débutant : chapitres 1 à 60 (pages imprimées 8–149), bilans 1 à 8 (p. 28–29, 54–55, 70–71, 88–89, 106–107, 124–125, 136–137 et 150–151) et annexes grammaticales (p. 152–157). Les 60 chapitres proposent chacun cinq interactions, soit 300 questions : trois questions tirées d’exemples vérifiés dans le corrigé et une question d’application originale, sans réponse distincte dans le corrigé, proposée en réponse courte et en QCM. Les 180 réponses des questions tirées des exemples ont été vérifiées dans le corrigé fourni. Les huit bilans ajoutent 64 questions vérifiées dans leurs sections correspondantes ; les annexes, sans corrigé d’exercices correspondant, ajoutent huit questions originales fondées sur les règles et tableaux. Le module comporte donc 372 questions de leçon et un test final de 18 questions, dont huit issues du bilan 8. Il ne reprend pas individuellement les 400 exercices annoncés par l’ouvrage : les productions personnelles sans réponse unique, certains exercices dépendant d’illustrations difficiles à lire et tout contenu audio non fourni ne peuvent pas être auto-corrigés et sont signalés comme limites.',
-  lessons: a1GrammarLessons.concat(a1GrammarBilanLessons, [a1GrammarAnnexLesson]),
+  description: 'Leçons interactives page par page, avec exercices, bilans, évaluations et annexes du niveau débutant.',
+  source: 'Adaptation originale de Grammaire progressive du français · Niveau débutant, avec 400 exercices. Audit OCR du livre : 179 pages physiques, avec page physique 9 = page imprimée 8 jusqu’aux annexes (physique 153 = imprimée 152). Couverture pédagogique imprimée vérifiée : 8–157. Les pages 8–151 comprennent les leçons, exercices récapitulatifs, bilans et évaluations; les pages 152–157 sont les annexes grammaticales et les tableaux de conjugaison. Exclusions : pages imprimées 1–7 (titre, copyright, avant-propos et sommaire), pages 158–161 (index), fin d’ouvrage et corrigés solution. Le livret séparé a été vérifié avec son OCR compagnon de 34 pages : ses pages 1–3 sont couverture/présentation, ses pages 4–33 contiennent les corrigés des chapitres, exercices et bilans, et sa page 34 est une présentation publicitaire finale. Aucun contenu du livret de corrigés n’est converti en leçon. Les réponses courantes ont été rapprochées des corrigés (pages 8, 13, 19, 21, 23, 25, 27, 29, 51, 52, 70, 88, 107, 125, 127, 137, 139, 141, 143, 145, 147, 149, 150–151). Validation finale limitée aux contenus OCR lisibles et aux réponses auto-corrigibles; illustrations, audio, productions libres et exercices ouverts sans réponse unique ne sont pas inventés.',
+  lessons: a1GrammarLessons,
   finalTest: [
     { type: 'text', prompt: 'Complétez : Elle ___ anglaise.', answer: 'est', explanation: 'Avec elle, le présent de être est est.' },
-    { type: 'text', prompt: 'Mettez au féminin : un infirmier → une ___.', answer: 'infirmière', explanation: 'La forme féminine donnée dans le corrigé est infirmière.' },
+    { type: 'text', prompt: 'Mettez au féminin : un infirmier → une ___.', answer: 'infirmière', explanation: 'La forme féminine donnée est infirmière.' },
     { type: 'text', prompt: 'Complétez : Nous ___ en vacances.', answer: 'sommes', explanation: 'Le présent de être avec nous est sommes.' },
     { type: 'text', prompt: 'Complétez à la forme négative : Il n’a pas ___ veste.', answer: 'de', explanation: 'Après la négation, un devient de.' },
     { type: 'text', prompt: 'Complétez : Je suis ___ France.', answer: 'en', explanation: 'On dit en France.' },
@@ -599,6 +152,13 @@ window.eduardingoCourses.push({
     { type: 'text', prompt: 'Remplacez « au cinéma » : J’___ vais.', answer: 'y', explanation: 'Y reprend ici le complément de lieu.' },
     { type: 'text', prompt: 'Remplacez « le journal » : Je ___ lis.', answer: 'le', explanation: 'Le remplace un complément direct masculin singulier.' },
     { type: 'text', prompt: 'Complétez : L’homme ___ passe.', answer: 'qui', explanation: 'Qui est le sujet du verbe passe.' },
-    ...a1GrammarBilanData[7].questions,
+    { type: 'text', prompt: 'Vous mettez du sucre ? — J’___ mets deux morceaux.', answer: 'en', explanation: 'En reprend ici une quantité de sucre.' },
+    { type: 'text', prompt: 'Tu vas chez le dentiste ? — J’___ vais à quatre heures.', answer: 'y', explanation: 'Y reprend le lieu chez le dentiste.' },
+    { type: 'text', prompt: 'Vous écrivez à vos amis ? — Oui, je ___ écris.', answer: 'leur', explanation: 'Leur reprend le complément à vos amis.' },
+    { type: 'text', prompt: 'Tu connais les voisins ? — Oui, je ___ connais.', answer: 'les', explanation: 'Les reprend le complément direct pluriel.' },
+    { type: 'text', prompt: 'Le film ___ passe est intéressant.', answer: 'qui', explanation: 'Qui est sujet du verbe passe.' },
+    { type: 'text', prompt: 'Le film ___ j’ai vu est intéressant.', answer: 'que', explanation: 'Que reprend le complément direct de j’ai vu.' },
+    { type: 'text', prompt: 'Complétez : Il ne connaît ___.', answer: 'personne', explanation: 'Ne… personne nie la présence d’une personne.' },
+    { type: 'text', prompt: 'Complétez : Nous partirons ___ une semaine.', answer: 'dans', explanation: 'Dans annonce un délai futur.' }
   ],
 });

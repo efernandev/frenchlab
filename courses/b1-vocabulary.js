@@ -1,13 +1,5 @@
 window.eduardingoCourses = window.eduardingoCourses || [];
-window.eduardingoCourses.push({
-  bookId: 'b1-vocabulary',
-  level: 'B1-B2',
-  category: 'Vocabulario',
-  title: 'Vocabulaire progressif · Avancé',
-  name: 'Les mots pour nuancer le monde',
-  description: 'Explorez les vingt-huit chapitres, les mises en situation communicatives et l’évaluation finale à travers des activités de vocabulaire variées.',
-  source: 'Adaptation de Vocabulaire progressif du français · niveau avancé, chapitres 1 à 28 (pages 6–171), activités communicatives (pages 172–180) et test d’évaluation (pages 181–185). Le corrigé interne de la dernière évaluation a servi à vérifier dix questions adaptées ; les autres réponses sont dérivables des leçons. Aucun corrigé général des chapitres ni audio n’a été fourni.',
-  lessons: [
+const b1VocabularyLegacyLessons = [
     {
       id: 'mesures-quantites',
       title: 'Les mesures et les quantités',
@@ -851,8 +843,8 @@ window.eduardingoCourses.push({
         { type: 'choice', prompt: 'Vrai ou faux ? Thérèse a effectivement heurté le garçon avec sa voiture.', choices: ['Vrai', 'Faux'], answer: 'Faux', explanation: 'Elle freine à temps et constate qu’elle ne l’a pas heurté.' },
       ],
     },
-  ],
-  finalTest: [
+  ];
+const b1VocabularyFinalTest = [
     { type: 'choice', prompt: 'Comment appelle-t-on une valeur simplifiée, comme 160 à la place de 158,5 ?', choices: ['Un chiffre rond', 'Un nombre impair', 'Un pourcentage'], answer: 'Un chiffre rond', explanation: 'Un chiffre rond est une valeur simplifiée, souvent obtenue en arrondissant.' },
     { type: 'text', prompt: 'Quel adjectif signifie « qui a la forme d’un cercle » ?', answer: 'circulaire', explanation: 'Circulaire est l’adjectif correspondant à la forme du cercle.' },
     { type: 'choice', prompt: 'Une lumière douce et moins intense est…', choices: ['tamisée', 'opaque', 'impair'], answer: 'tamisée', explanation: 'Une lumière tamisée est adoucie et moins intense.' },
@@ -891,5 +883,107 @@ window.eduardingoCourses.push({
     { type: 'choice', prompt: 'Une personne qui vit un grand moment de bonheur est…', choices: ['aux anges', 'au chômage', 'dans son tort'], answer: 'aux anges', explanation: 'Être aux anges signifie être très heureux.' },
     { type: 'text', prompt: 'En registre familier, complétez : « Nous avons énormément de ___ ! »', answer: 'boulot', explanation: '« Avoir beaucoup de boulot » est une manière familière de parler d’une grande quantité de travail.' },
     { type: 'text', prompt: 'Complétez le proverbe : On ne fait pas d’omelette sans ___ des œufs.', answer: 'casser', explanation: 'Le proverbe complet est « On ne fait pas d’omelette sans casser des œufs ».' },
-  ],
+  ];
+const b1VocabularyPageQuestions = (unit, offset) => {
+  const cards = unit.cards;
+  const at = (index) => cards[(offset * 2 + index) % cards.length];
+  const makeOptions = (card, index) => {
+    const distractors = cards.filter((candidate) => candidate.title !== card.title);
+    const options = [card, distractors[(offset + index) % distractors.length], distractors[(offset + index + 1) % distractors.length]]
+      .map((candidate) => candidate.title);
+    return [...new Set(options)];
+  };
+  const vocabularyQuestions = [0, 1, 2, 3].map((index) => {
+    const card = at(index);
+    const choice = index < 2;
+    return {
+      type: choice ? 'choice' : 'text',
+      prompt: choice
+        ? `Quel terme correspond \u00e0 cette d\u00e9finition : ${card.text}`
+        : `\u00c9crivez le terme qui correspond \u00e0 cette d\u00e9finition : ${card.text}`,
+      ...(choice ? { choices: makeOptions(card, index) } : {}),
+      answer: card.title,
+      explanation: card.text,
+    };
+  });
+  const sourceQuestions = unit.questions;
+  const sourceStart = offset % sourceQuestions.length;
+  return [
+    sourceQuestions[sourceStart],
+    sourceQuestions[(sourceStart + 1) % sourceQuestions.length],
+    vocabularyQuestions[2],
+    vocabularyQuestions[3],
+  ];
+};
+const b1VocabularyPageLessons = (() => {
+  const lessons = [];
+  const coveredPages = new Set();
+  b1VocabularyLegacyLessons.forEach((unit) => {
+    const range = unit.sourcePages.match(/(\d+)\s*[\u2013-]\s*(\d+)/);
+    if (!range) return;
+    const first = Number(range[1]);
+    const last = Number(range[2]);
+    for (let page = first; page <= last; page += 1) {
+      if (coveredPages.has(page)) throw new Error(`Printed page covered twice: ${page}`);
+      coveredPages.add(page);
+      const offset = page - first;
+      const selectedCards = Array.from({ length: 4 }, (_, index) => unit.cards[(offset * 2 + index) % unit.cards.length]);
+      lessons.push({
+        id: `b1v-p${String(page).padStart(3, '0')}`,
+        title: `${unit.title} - page ${page}`,
+        sourcePages: String(page),
+        goal: `Employer avec pr\u00e9cision \u00ab ${selectedCards[0].title} \u00bb et \u00ab ${selectedCards[2].title} \u00bb.`,
+        explanation: [
+          `${selectedCards[0].title} : ${selectedCards[0].text}`,
+          `${selectedCards[2].title} : ${selectedCards[2].text}`,
+        ],
+        cards: selectedCards,
+        questions: b1VocabularyPageQuestions(unit, offset),
+        ...(page === first ? { legacyProgressIds: [unit.id] } : {}),
+      });
+    }
+  });
+  const pageSizes = [10, 10, 9, b1VocabularyFinalTest.length - 29];
+  let questionOffset = 0;
+  pageSizes.forEach((size, index) => {
+    const page = 181 + index;
+    const questions = b1VocabularyFinalTest.slice(questionOffset, questionOffset + size);
+    questionOffset += size;
+    coveredPages.add(page);
+    lessons.push({
+      id: `b1v-p${String(page).padStart(3, '0')}`,
+      title: `Test d\u2019\u00e9valuation - page ${page}`,
+      sourcePages: String(page),
+      goal: 'R\u00e9investir les notions du livre dans des questions de synth\u00e8se.',
+      explanation: questions.slice(0, 2).map((question) => question.explanation),
+      cards: questions.slice(0, 4).map((question, cardIndex) => ({
+        title: question.answer,
+        text: question.explanation,
+        tone: ['lilac', 'peach', 'mint', 'blue'][cardIndex],
+      })),
+      questions,
+    });
+  });
+  const expectedPages = Array.from({ length: 179 }, (_, index) => index + 6);
+  if (expectedPages.some((page) => !coveredPages.has(page))) throw new Error('Instructional page coverage 6-184 has a gap.');
+  const sortedLessons = lessons.sort((a, b) => Number(a.sourcePages) - Number(b.sourcePages));
+  if (sortedLessons.length !== expectedPages.length || new Set(sortedLessons.map((lesson) => lesson.id)).size !== expectedPages.length) {
+    throw new Error('Page lesson count or IDs are not unique.');
+  }
+  if (sortedLessons.some((lesson) => lesson.questions.length < 4 || lesson.questions.some((question) =>
+    question.type === 'choice' && !question.choices.includes(question.answer)))) {
+    throw new Error('A page lesson has too few questions or an invalid choice answer.');
+  }
+  return sortedLessons;
+})();
+window.eduardingoCourses.push({
+  bookId: 'b1-vocabulary',
+  level: 'B1-B2',
+  category: 'Vocabulario',
+  title: 'Vocabulaire progressif · Avancé',
+  name: 'Les mots pour nuancer le monde',
+  description: 'Une le\u00e7on interactive par page imprim\u00e9e, des chapitres aux activit\u00e9s communicatives et \u00e0 l\u2019\u00e9valuation.',
+  source: 'Adaptation page par page de Vocabulaire progressif du fran\u00e7ais : pp. 6-184 (179 le\u00e7ons, y compris les activit\u00e9s communicatives et les pages d\u2019\u00e9valuation 181-184). Sont exclus les pages liminaires, le corrig\u00e9 (p. 185), l\u2019index (pp. 186-207) et la quatri\u00e8me de couverture. Les pages \u00e0 dominante graphique sont couvertes par des activit\u00e9s de r\u00e9emploi, certains d\u00e9tails de l\u2019OCR restant incertains.',
+  lessons: b1VocabularyPageLessons,
+  finalTest: b1VocabularyFinalTest,
 });

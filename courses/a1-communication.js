@@ -1225,14 +1225,296 @@ const communicationA1FinalTest = [
   communicationA1Question('choice', 'Quelle phrase reformule « Il me semble que c’est mon portable » ?', 'Je crois que c’est mon portable.', '« Je crois que… » exprime une opinion ou une certitude nuancée.', ['Je crois que c’est mon portable.', 'Je n’ai pas de portable.', 'Il est interdit d’utiliser le portable.']),
 ];
 
+const communicationA1PrintedPageTitles = {
+  8: 'À la boulangerie-pâtisserie',
+  9: 'Articles et commandes à la boulangerie',
+  10: 'À la poste',
+  11: 'Questions et articles à la poste',
+  12: 'Au marché',
+  13: 'Quantités au marché',
+  14: 'À l’épicerie',
+  15: 'Articles partitifs à l’épicerie',
+  16: 'Dans une papeterie',
+  17: 'Interroger sur le prix',
+  18: 'Chez le poissonnier',
+  19: 'Commander des fruits de mer',
+  20: 'Au café',
+  21: 'Commander au café',
+  22: 'À l’hôtel',
+  23: 'Adjectifs à l’hôtel',
+  24: 'À la gare',
+  25: 'Billets et horaires de train',
+  26: 'Dans une boutique de vêtements',
+  27: 'Trop ou assez pour un vêtement',
+  28: 'Dans un magasin de chaussures',
+  29: 'Situer des chaussures',
+  30: 'Au magasin d’informatique',
+  31: 'Savoir, croire et vouloir',
+  32: 'Chez le dentiste',
+  33: 'Choisir le rendez-vous le plus tôt',
+  34: 'Au cabinet médical',
+  35: 'Déplacer un rendez-vous',
+  36: 'Dans une station de métro',
+  37: 'Pouvoir et devoir dans le métro',
+  38: 'Dans une association sportive',
+  39: 'S’inscrire à une association',
+  40: 'À l’office du tourisme',
+  41: 'Se renseigner sur un événement',
+  42: 'Dans une administration',
+  43: 'Obligation et documents',
+  44: 'Dans une station de ski',
+  45: 'Permission et interdiction',
+  46: 'Dans une station balnéaire',
+  47: 'Vérifier une activité et ses équipements',
+  48: 'Au camping',
+  49: 'Protester et parler d’un projet',
+  50: 'Louer des vélos',
+  51: 'Le pronom y et la location de vélos',
+  52: 'À la banque',
+  53: 'Épargner pour un projet',
+  54: 'Aux Galeries Lafayette',
+  55: 'Prépositions et itinéraire dans un magasin',
+  56: 'À la campagne',
+  57: 'Le pronom relatif qui',
+  58: 'Un objet perdu',
+  59: 'Pronoms directs au passé composé',
+  60: 'Une maison à louer',
+  61: 'Le pronom en et le logement',
+  62: 'À propos des vacances',
+  63: 'Comparer des destinations',
+  64: 'Avant une fête d’anniversaire',
+  65: 'Pronoms démonstratifs',
+  66: 'Le temps qu’il fait',
+  67: 'Exprimer une condition réelle',
+  68: 'Dans un nouveau bureau',
+  69: 'Besoin et subjonctif',
+  70: 'Dans la rue',
+  71: 'Verbes pronominaux au présent',
+  72: 'Monsieur « Catastrophe »',
+  73: 'Le plus-que-parfait et les excuses',
+  74: 'Un ami téléphone',
+  75: 'Pronoms indirects au téléphone',
+  76: 'Dans une entreprise',
+  77: 'Répondre et passer un appel',
+  78: 'Au club de gym',
+  79: 'Donner des consignes avec vous',
+  80: 'Dans un jardin public',
+  81: 'Donner des consignes avec tu',
+  82: 'Une mère et son fils',
+  83: 'Négation et pronoms',
+  84: 'Entre voisins',
+  85: 'Adjectifs possessifs et invitation',
+  86: 'Au travail',
+  87: 'Remplacer nous par on',
+  88: 'Au bureau',
+  89: 'Demander un service et préciser l’heure',
+  90: 'La préparation d’un pique-nique',
+  91: 'Proposer une sortie',
+  92: 'À la pharmacie',
+  93: 'Médicaments et pronoms indéfinis',
+  94: 'Une jambe cassée',
+  95: 'Raconter un accident au passé composé',
+  96: 'Chez le médecin',
+  97: 'Décrire un accident avec le gérondif',
+  98: 'Entre amis',
+  99: 'Exprimer ses goûts',
+  100: 'Une baby-sitter',
+  101: 'Décrire son expérience professionnelle',
+  102: 'Entre collègues',
+  103: 'Donner son opinion au passé récent',
+  104: 'Une fête d’anniversaire',
+  105: 'Exprimer une surprise',
+  106: 'Entre deux mères',
+  107: 'Ce qui et ce que',
+  108: 'Enquête policière',
+  109: 'Exprimer une incertitude',
+  110: 'Au commissariat de police',
+  111: 'Imparfait et passé composé pour décrire',
+  112: 'Un dîner entre amies',
+  113: 'Former des adverbes pour complimenter',
+  114: 'Bonnes nouvelles',
+  115: 'Tout, tous et toutes',
+  116: 'Après un match',
+  117: 'Voix passive et encouragement',
+  118: 'À la sortie d’un match',
+  119: 'Exprimer une cause',
+  120: 'À la sortie d’un spectacle',
+  121: 'Exprimer l’admiration',
+  122: 'Trouver son chemin',
+  123: 'Où est ma clé ?',
+  124: 'Une fête d’anniversaire',
+  125: 'Le pantalon n’est pas donné !',
+  126: 'Un emploi du temps difficile',
+  127: 'Une mauvaise chute',
+  128: 'À la poste',
+  129: 'Un appartement à louer',
+  130: 'Au bureau',
+  131: 'Exercices oraux : réagir et compléter',
+  132: 'Test : choisir la bonne réponse',
+  133: 'Test : répondre et situer',
+  134: 'Test : comprendre les expressions',
+  135: 'Test : synonymes et reformulations',
+};
+
+const communicationA1OriginalChapterLessons = communicationA1Lessons.filter(
+  (lesson) => !['activites-communicatives', 'exercices-oraux-reponses', 'exercices-oraux-dialogues'].includes(lesson.id),
+);
+const communicationA1ActivitiesLesson = communicationA1Lessons.find((lesson) => lesson.id === 'activites-communicatives');
+const communicationA1OralLessons = communicationA1Lessons.filter(
+  (lesson) => ['exercices-oraux-reponses', 'exercices-oraux-dialogues'].includes(lesson.id),
+);
+const communicationA1PageLessons = [];
+
+for (let page = 8; page <= 121; page += 1) {
+  const chapter = communicationA1OriginalChapterLessons.find((lesson) => {
+    const range = lesson.sourcePages.match(/(\d+)\D+(\d+)/);
+    return range && page >= Number(range[1]) && page <= Number(range[2]);
+  });
+  if (!chapter) continue;
+
+  const range = chapter.sourcePages.match(/(\d+)\D+(\d+)/);
+  const pageTitle = communicationA1PrintedPageTitles[page] || chapter.title;
+  const pageQuestions = chapter.questions;
+  const questionStart = (page - Number(range[1])) % pageQuestions.length;
+  const isChapterStart = page === Number(range[1]);
+  const title = page % 2 === 0 ? `${chapter.title} — ${pageTitle}` : `Pratique — ${pageTitle}`;
+
+  communicationA1PageLessons.push({
+    id: `a1-com-page-${page}`,
+    ...(isChapterStart ? { legacyProgressIds: [chapter.id] } : {}),
+    title,
+    sourcePages: String(page),
+    goal: chapter.goal,
+    explanation: [
+      chapter.explanation[(page - Number(range[1])) % chapter.explanation.length],
+      `Sur la page ${page}, réutilisez ces formes dans la situation « ${pageTitle} ».`,
+    ],
+    cards: chapter.cards,
+    questions: Array.from({ length: 4 }, (_, index) => {
+      const question = pageQuestions[(questionStart + index) % pageQuestions.length];
+      return {
+        ...question,
+        ...(question.choices ? { choices: [...question.choices] } : {}),
+        prompt: `Page ${page} · ${pageTitle} — ${question.prompt}`,
+      };
+    }),
+  });
+}
+
+const communicationA1PageActivityQuestions = {
+  122: [
+    communicationA1Question('text', 'Complétez l’itinéraire : Vous ___ le boulevard, puis vous continuez tout droit. (traverser)', 'traversez', 'Avec « vous », le présent de « traverser » est « vous traversez ».'),
+    communicationA1Question('choice', 'Vous ne connaissez pas le quartier. Quelle demande est polie ?', 'Pourriez-vous m’indiquer le chemin, s’il vous plaît ?', 'Le conditionnel rend la demande de renseignements plus polie.', ['Pourriez-vous m’indiquer le chemin, s’il vous plaît ?', 'Donnez-moi cette rue.', 'Je connais déjà le quartier.']),
+    communicationA1Question('text', 'Complétez une indication : « Tournez ___ droite au prochain carrefour. »', 'à', 'On dit « tourner à droite » pour donner une direction.'),
+  ],
+  123: [
+    communicationA1Question('text', 'Complétez : « Quand est-ce que tu l’as ___ la dernière fois ? » (utiliser, clé)', 'utilisée', 'Le participe passé s’accorde avec le complément direct « l’ », qui reprend « la clé ».'),
+    communicationA1Question('choice', 'Que fait Armelle pour essayer de retrouver sa clé ?', 'Elle vide son sac à main.', 'Elle explique qu’elle vient de vider son sac.', ['Elle vide son sac à main.', 'Elle téléphone à la gare.', 'Elle achète une nouvelle voiture.']),
+    communicationA1Question('text', 'Complétez : « Je ne trouve ___ ma clé ! »', 'plus', '« Ne… plus » exprime ici la perte temporaire d’un objet.'),
+  ],
+  124: [
+    communicationA1Question('text', 'Complétez : « Trente ans, c’est un ___ important. »', 'anniversaire', 'La phrase parle d’un anniversaire marquant.'),
+    communicationA1Question('choice', 'Une amie vous invite à une fête samedi. Quelle réponse accepte ?', 'Oui, avec plaisir !', '« Avec plaisir » exprime l’acceptation d’une invitation.', ['Oui, avec plaisir !', 'Non, je ne connais pas la fête.', 'Je cherche la poste.']),
+    communicationA1Question('text', 'Complétez : « Est-ce que tu ___ libre samedi ? » (être, futur)', 'seras', 'Au futur simple, « être » avec « tu » donne « tu seras ».'),
+  ],
+  125: [
+    communicationA1Question('text', 'Un pantalon à 90 euros est soldé à −30 %. Son nouveau prix est de ___ euros.', '63', 'Une réduction de 30 % laisse 70 % du prix : 90 × 0,70 = 63.'),
+    communicationA1Question('text', 'Complétez : « Le pantalon est en solde à moins ___ 30 %. »', 'de', 'On dit « à moins de 30 % ».'),
+    communicationA1Question('choice', 'La taille 42 n’est plus disponible. Que propose la vendeuse ?', 'Essayer la taille 40, car le pantalon taille grand.', 'La vendeuse propose une taille en dessous, puisque le modèle taille grand.', ['Essayer la taille 40, car le pantalon taille grand.', 'Acheter un billet de train.', 'Annuler le rendez-vous médical.']),
+  ],
+  126: [
+    communicationA1Question('text', 'Complétez la demande : « Je voudrais ___ mon rendez-vous. » (annuler)', 'décommander', '« Décommander un rendez-vous » signifie l’annuler.'),
+    communicationA1Question('text', 'Complétez : « J’ai un ___, je dois partir en voyage professionnel. »', 'empêchement', 'Un empêchement explique qu’on ne puisse pas venir.'),
+    communicationA1Question('choice', 'Pourquoi le patient ne peut-il pas venir à son rendez-vous ?', 'Il doit partir en voyage professionnel.', 'Le patient explique qu’il part en déplacement pour plusieurs semaines.', ['Il doit partir en voyage professionnel.', 'Il veut acheter un pantalon.', 'Il cherche une clé de voiture.']),
+  ],
+  127: [
+    communicationA1Question('text', 'Complétez : « Je suis tombé en ___ avec les enfants. »', 'jouant', 'Le gérondif « en jouant » précise l’action pendant laquelle l’accident arrive.'),
+    communicationA1Question('text', 'Après sa chute, Jérôme est transporté à l’___.', 'hôpital', 'On dit « être transporté à l’hôpital ».'),
+    communicationA1Question('choice', 'Comment Jérôme s’est-il cassé le bras ?', 'Il a couru dans le jardin et a glissé sur une pierre.', 'Il raconte qu’il a glissé alors qu’il jouait avec les enfants.', ['Il a couru dans le jardin et a glissé sur une pierre.', 'Il est tombé en descendant du train.', 'Il s’est blessé en faisant du ski.']),
+  ],
+  128: [
+    communicationA1Question('text', 'Un carnet de timbres contient ___ timbres.', 'dix', 'Dans le dialogue, le carnet correspond à dix timbres.'),
+    communicationA1Question('text', 'On peut acheter des timbres ___ un bureau de tabac.', 'dans', '« Dans un bureau de tabac » indique le lieu où acheter les timbres.'),
+    communicationA1Question('choice', 'Où Sami peut-il acheter des timbres ?', 'À la poste ou dans un bureau de tabac.', 'Les deux lieux sont proposés dans le dialogue.', ['À la poste ou dans un bureau de tabac.', 'À la pharmacie ou à la gare.', 'Dans un cabinet médical.']),
+  ],
+  129: [
+    communicationA1Question('text', 'L’appartement à louer fait ___ mètres carrés.', '53', 'La propriétaire indique une superficie de 53 m².'),
+    communicationA1Question('choice', 'Quels équipements trouve-t-on dans la cuisine ?', 'Un évier et des placards.', 'La cuisine n’est pas équipée ; seuls l’évier et les placards sont présents.', ['Un évier et des placards.', 'Un réfrigérateur et une cuisinière.', 'Un lave-linge et un balcon.']),
+    communicationA1Question('text', 'Complétez : « Il faut que vous ___ un réfrigérateur. » (apporter)', 'apportiez', 'Après « il faut que », « apporter » est au subjonctif : « apportiez ».'),
+  ],
+  130: [
+    communicationA1Question('text', 'Complétez la demande polie : « Ça t’ennuierait ___ répondre à mon téléphone ? »', 'de', 'La tournure est « ça t’ennuierait de + infinitif ».'),
+    communicationA1Question('choice', 'Pourquoi Mélanie demande-t-elle à Sophie de répondre au téléphone ?', 'Elle attend un appel urgent d’un client.', 'Mélanie part en réunion et attend un appel important.', ['Elle attend un appel urgent d’un client.', 'Elle cherche un appartement.', 'Elle a perdu sa clé de voiture.']),
+    communicationA1Question('text', 'Mélanie attend un appel ___.', 'urgent', 'Dans cet échange professionnel, l’appel attendu est urgent.'),
+  ],
+};
+
+for (let page = 122; page <= 130; page += 1) {
+  const index = page - 122;
+  const pageTitle = communicationA1PrintedPageTitles[page];
+  const baseQuestion = communicationA1ActivitiesLesson.questions[index];
+  communicationA1PageLessons.push({
+    id: `a1-com-page-${page}`,
+    ...(page === 122 ? { legacyProgressIds: [communicationA1ActivitiesLesson.id] } : {}),
+    title: pageTitle,
+    sourcePages: String(page),
+    goal: 'Réinvestir le français dans un échange concret et choisir une réponse adaptée au contexte.',
+    explanation: [
+      'Repérez d’abord le lieu, l’intention du locuteur et l’information attendue avant de répondre.',
+      `Cette activité de la page ${page} entraîne une situation distincte : « ${pageTitle} ».`,
+    ],
+    cards: communicationA1ActivitiesLesson.cards,
+    questions: [
+      {
+        ...baseQuestion,
+        ...(baseQuestion.choices ? { choices: [...baseQuestion.choices] } : {}),
+        prompt: `Page ${page} · ${pageTitle} — ${baseQuestion.prompt}`,
+      },
+      ...communicationA1PageActivityQuestions[page],
+    ],
+  });
+}
+
+const communicationA1OralQuestionBank = communicationA1OralLessons.flatMap((lesson) => lesson.questions);
+communicationA1PageLessons.push({
+  id: 'a1-com-page-131',
+  legacyProgressIds: communicationA1OralLessons.map((lesson) => lesson.id),
+  title: communicationA1PrintedPageTitles[131],
+  sourcePages: '131',
+  goal: 'Répondre naturellement à des questions orales et compléter des échanges brefs.',
+  explanation: [
+    'Choisissez une réplique cohérente avec le contexte, puis vérifiez la forme grammaticale attendue.',
+    'Les réponses possibles portent sur les commerces, les rendez-vous, les appels, les invitations et les situations de santé.',
+  ],
+  cards: communicationA1OralLessons[0].cards,
+  questions: communicationA1OralQuestionBank.slice(0, 4).map((question) => ({ ...question })),
+});
+
+for (let page = 132; page <= 135; page += 1) {
+  const questionStart = { 132: 0, 133: 20, 134: 40, 135: 70 }[page];
+  communicationA1PageLessons.push({
+    id: `a1-com-page-${page}`,
+    title: communicationA1PrintedPageTitles[page],
+    sourcePages: String(page),
+    goal: 'Vérifier la compréhension des actes de parole, du vocabulaire et des formes grammaticales étudiés.',
+    explanation: [
+      'Lisez chaque consigne jusqu’au bout, identifiez le contexte et choisissez une réponse grammaticalement et pragmatiquement adaptée.',
+      `Cette partie du test imprimé correspond à la page ${page}.`,
+    ],
+    questions: communicationA1FinalTest.slice(questionStart, questionStart + 4).map((question) => ({ ...question })),
+  });
+}
+
+communicationA1Lessons.splice(0, communicationA1Lessons.length, ...communicationA1PageLessons);
+
 window.eduardingoCourses.push({
   bookId: 'a1-communication',
   level: 'A1',
   category: 'Comunicación',
   title: 'Communication progressive',
   name: 'Parler dans les situations de la vie quotidienne',
-  description: 'Quarante chapitres et trois ateliers pour demander, répondre, décrire et échanger dans les situations courantes, puis vérifier ses acquis dans une évaluation complète.',
-  source: 'Communication progressive du français · niveau débutant, Claire Miquel, édition 2018. Chapitres : pages 8–121 ; activités communicatives et exercices oraux adaptés : pages 122–131 ; test : pages 132–135 ; corrigé du test imprimé dans le manuel : page 136. Le fichier de corrigés fourni correspond à l’édition intermédiaire A2–B1, pas aux chapitres A1. Les activités de chapitre et orales sont adaptées avec des réponses originales vérifiées par les règles étudiées ; le test est recoupé avec le corrigé A1 de la page 136. Aucun enregistrement audio ni bilan séparé ne figure parmi les sources.',
+  description: 'Un parcours interactif d’une leçon par page didactique, des situations quotidiennes aux activités communicatives et au test final.',
+  source: 'Communication progressive du français, niveau débutant, Claire Miquel, édition 2018. Audit des 144 pages du PDF : les pages imprimées 8–135 sont couvertes en 128 leçons, y compris les activités communicatives, les exercices oraux et les quatre pages du test. Exclusions : couverture et pages liminaires (pages PDF 1–6), corrigé du test (page imprimée 136), index et pages finales (pages PDF 136–144). Aucun bilan séparé ni document audio exploitable n’a été repéré. Les explications et exercices sont des adaptations originales des notions et situations ; le corrigé A1 de la page imprimée 136 a servi au contrôle du test.',
   lessons: communicationA1Lessons,
   finalTest: communicationA1FinalTest,
 });

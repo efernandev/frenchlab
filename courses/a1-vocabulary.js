@@ -1,920 +1,7319 @@
 window.eduardingoCourses = window.eduardingoCourses || [];
 window.eduardingoCourses.push({
-  bookId: 'a1-vocabulary',
-  level: 'A1',
-  category: 'Vocabulario',
-  title: 'Vocabulaire progressif · Débutant',
-  name: 'Mes premiers mots en français',
-  description: 'Parcourez les 29 fiches du niveau débutant complet : de l’alphabet aux échanges du quotidien, avec des repères, des exemples et des activités.',
-  source: 'Adaptation des 29 fiches du Vocabulaire progressif du français · Débutant complet, pages imprimées 6–103, avec les deux bilans (46–47 et 104–105) et le test d’évaluation (106–108). Le corrigé fourni est celui du Vocabulaire progressif du français, niveau débutant de Claire Miquel : son chapitre 1 traite des usages et de la politesse, tandis que ce manuel commence par les lettres. Ce n’est donc pas le corrigé de ce livre et aucune de ses réponses ne lui est attribuée. Les activités interactives sont des vérifications concises, fondées sur le texte lisible, non une reproduction intégrale des exercices. Le fichier OCR n’inclut pas les enregistrements audio ni les images et plans nécessaires à certaines activités ; les réponses libres personnelles ne peuvent pas être évaluées par correspondance exacte. Le lexique imprimé (109–112) et les pages éditoriales ne sont pas convertis en exercices.',
-  lessons: [
+  "bookId": "a1-vocabulary",
+  "level": "A1",
+  "category": "Vocabulario",
+  "title": "Vocabulaire progressif · Débutant",
+  "name": "Mes premiers mots en français",
+  "description": "Adaptation page par page du manuel A1 : chaque page utile propose une explication originale et quatre exercices autocorrigés fondés sur son contenu.",
+  "source": "Adaptation page par page du Vocabulaire progressif du français · Débutant complet (CLE International, 2017). Correspondance vérifiée: PDF 8–114 = pages imprimées 6–112, décalage constant de 2; aucun saut dans cette plage. Pages couvertes: 6–112. Bilans 46–47 et 104–105, test d’évaluation 106–108 et lexique 109–112 inclus lorsqu’ils peuvent soutenir une micro-leçon. Pages éditoriales/copyright 1–5 et 113–116 exclues. Le corrigé séparé ne correspond pas à cette édition et n’est pas utilisé pour attribuer les réponses. Les réponses sont dérivées du texte extrait et des règles françaises.",
+  "lessons": [
     {
-      id: 'alphabet',
-      title: 'Les lettres et les accents',
-      sourcePages: '6–7',
-      goal: 'Reconnaître les lettres, les voyelles et les accents fréquents.',
-      explanation: [
-        'L’alphabet français compte 26 lettres. Les voyelles sont a, e, i, o, u et y.',
-        'Les signes sur e distinguent é (accent aigu), è (accent grave), ê (accent circonflexe) et ë (tréma).',
+      "id": "page-6",
+      "title": "Les lettres et les accents · Découverte · page de leçon",
+      "sourcePages": "6",
+      "legacyProgressIds": [
+        "alphabet"
       ],
-      cards: [
-        { title: 'é', text: 'Un accent aigu.', tone: 'lilac' },
-        { title: 'è', text: 'Un accent grave.', tone: 'peach' },
-        { title: 'ê · ë', text: 'Un accent circonflexe · un tréma.', tone: 'mint' },
+      "goal": "Identifier « é », « è » et « ê » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 6: « é » est présenté comme la lettre e avec accent aigu.",
+        "Le vocabulaire de la page distingue aussi « è » (la lettre e avec accent grave) et « ê » (la lettre e avec accent circonflexe).",
+        "Pour réutiliser cette page, mémorisez « ë »: la lettre e avec tréma."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Quel signe porte la lettre é ?', choices: ['Un accent aigu', 'Un accent grave', 'Un tréma'], answer: 'Un accent aigu', explanation: 'Le signe de é est l’accent aigu.' },
-        { type: 'text', prompt: 'Écrivez la lettre Q en minuscule.', answer: 'q', explanation: 'La minuscule de Q est q.' },
-        { type: 'choice', prompt: 'Comment s’appelle le signe de ë ?', choices: ['Un tréma', 'Un accent aigu', 'Un accent grave'], answer: 'Un tréma', explanation: 'La lettre ë porte un tréma.' },
+      "cards": [
+        {
+          "title": "é",
+          "text": "la lettre e avec accent aigu",
+          "tone": "lilac"
+        },
+        {
+          "title": "è",
+          "text": "la lettre e avec accent grave",
+          "tone": "peach"
+        },
+        {
+          "title": "ê",
+          "text": "la lettre e avec accent circonflexe",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 6 désigne précisément la lettre e avec accent aigu ?",
+          "choices": [
+            "é",
+            "è",
+            "ê"
+          ],
+          "answer": "é",
+          "explanation": "? é ? correspond ? ? la lettre e avec accent aigu ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: la lettre e avec accent grave.",
+          "answer": "è",
+          "explanation": "Le terme correspondant est « è »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 6, associez la définition « la lettre e avec accent circonflexe » au bon terme.",
+          "choices": [
+            "ê",
+            "é",
+            "ë"
+          ],
+          "answer": "ê",
+          "explanation": "? ê ? correspond ? ? la lettre e avec accent circonflexe ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour la lettre e avec tréma.",
+          "answer": "ë",
+          "explanation": "Le terme exact est « ë »."
+        }
+      ]
     },
     {
-      id: 'numbers',
-      title: 'Les chiffres et les nombres',
-      sourcePages: '8–9',
-      goal: 'Lire les nombres usuels et dire les dizaines.',
-      explanation: [
-        'Les nombres de zéro à seize ont des formes à mémoriser : zéro, un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix, onze, douze, treize, quatorze, quinze, seize.',
-        'En France, 70 se dit soixante-dix, 80 quatre-vingts et 90 quatre-vingt-dix.',
-        'Il existe des variantes régionales : septante et nonante en Belgique, et huitante dans certaines régions de Suisse.',
+      "id": "page-7",
+      "title": "Les lettres et les accents · Entraînement · page d’exercices",
+      "sourcePages": "7",
+      "legacyProgressIds": [
+        "alphabet"
       ],
-      cards: [
-        { title: '20 · 30 · 40', text: 'vingt · trente · quarante', tone: 'lilac' },
-        { title: '50 · 60', text: 'cinquante · soixante', tone: 'peach' },
-        { title: '70 · 80 · 90', text: 'soixante-dix · quatre-vingts · quatre-vingt-dix', tone: 'mint' },
+      "goal": "Identifier « a », « K » et « Alix » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 7: « a » est présenté comme la minuscule de A.",
+        "Le vocabulaire de la page distingue aussi « K » (la majuscule de k) et « Alix » (un prénom à épeler).",
+        "Pour réutiliser cette page, mémorisez « Lucas »: un autre prénom à épeler."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Comment dit-on 80 en français de France ?', choices: ['Huitante', 'Quatre-vingts', 'Soixante-dix'], answer: 'Quatre-vingts', explanation: 'En France, 80 se dit quatre-vingts.' },
-        { type: 'text', prompt: 'Écrivez 27 en lettres.', answer: 'vingt-sept', explanation: '27 se compose de vingt et sept : vingt-sept.' },
-        { type: 'choice', prompt: 'Comment dit-on 90 en français de France ?', choices: ['Quatre-vingt-dix', 'Quatre-vingts', 'Soixante-dix'], answer: 'Quatre-vingt-dix', explanation: 'En France, 90 se dit quatre-vingt-dix.' },
+      "cards": [
+        {
+          "title": "a",
+          "text": "la minuscule de A",
+          "tone": "lilac"
+        },
+        {
+          "title": "K",
+          "text": "la majuscule de k",
+          "tone": "peach"
+        },
+        {
+          "title": "Alix",
+          "text": "un prénom à épeler",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 7, lequel correspond à cette définition : la minuscule de A ?",
+          "choices": [
+            "a",
+            "K",
+            "Lucas"
+          ],
+          "answer": "a",
+          "explanation": "? a ? correspond ? ? la minuscule de A ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 7: « la majuscule de k » → ___.",
+          "answer": "K",
+          "explanation": "Il faut écrire « K »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 7 est associé à la définition « un prénom à épeler » ?",
+          "choices": [
+            "Alix",
+            "a",
+            "K"
+          ],
+          "answer": "Alix",
+          "explanation": "? Alix ? correspond ? ? un prénom à épeler ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « un autre prénom à épeler ».",
+          "answer": "Lucas",
+          "explanation": "« Lucas » désigne « un autre prénom à épeler »."
+        }
+      ]
     },
     {
-      id: 'classroom',
-      title: 'En classe',
-      sourcePages: '10–11',
-      goal: 'Nommer des objets de la classe et les jours de la semaine.',
-      explanation: [
-        'Un stylo sert à écrire ; un cahier sert à prendre des notes. On trouve aussi un livre, un tableau, un ordinateur et une tablette.',
-        'Les jours vont de lundi à dimanche. Samedi et dimanche forment le week-end.',
+      "id": "page-8",
+      "title": "Les chiffres et les nombres · Découverte · page de leçon",
+      "sourcePages": "8",
+      "legacyProgressIds": [
+        "numbers"
       ],
-      cards: [
-        { title: 'un stylo', text: 'Pour écrire.', tone: 'lilac' },
-        { title: 'un cahier', text: 'Pour prendre des notes.', tone: 'peach' },
-        { title: 'lundi → dimanche', text: 'Les sept jours de la semaine.', tone: 'mint' },
+      "goal": "Identifier « zéro », « onze » et « vingt et un » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 8: « zéro » est présenté comme le chiffre 0.",
+        "Le vocabulaire de la page distingue aussi « onze » (le nombre 11) et « vingt et un » (le nombre 21).",
+        "Pour réutiliser cette page, mémorisez « un million »: le nombre 1 000 000."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Quel objet utilise-t-on pour écrire dans un cahier ?', choices: ['Un stylo', 'Une fourchette', 'Un billet'], answer: 'Un stylo', explanation: 'On écrit dans un cahier avec un stylo.' },
-        { type: 'text', prompt: 'Samedi et dimanche forment le ___.', answer: 'week-end', explanation: 'Le week-end comprend samedi et dimanche.' },
-        { type: 'choice', prompt: 'Quel jour vient après mardi ?', choices: ['Mercredi', 'Lundi', 'Vendredi'], answer: 'Mercredi', explanation: 'La semaine continue par lundi, mardi, mercredi.' },
+      "cards": [
+        {
+          "title": "zéro",
+          "text": "le chiffre 0",
+          "tone": "lilac"
+        },
+        {
+          "title": "onze",
+          "text": "le nombre 11",
+          "tone": "peach"
+        },
+        {
+          "title": "vingt et un",
+          "text": "le nombre 21",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 8 désigne précisément le chiffre 0 ?",
+          "choices": [
+            "zéro",
+            "onze",
+            "vingt et un"
+          ],
+          "answer": "zéro",
+          "explanation": "? zéro ? correspond ? ? le chiffre 0 ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: le nombre 11.",
+          "answer": "onze",
+          "explanation": "Le terme correspondant est « onze »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 8, associez la définition « le nombre 21 » au bon terme.",
+          "choices": [
+            "vingt et un",
+            "zéro",
+            "un million"
+          ],
+          "answer": "vingt et un",
+          "explanation": "? vingt et un ? correspond ? ? le nombre 21 ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour le nombre 1 000 000.",
+          "answer": "un million",
+          "explanation": "Le terme exact est « un million »."
+        }
+      ]
     },
     {
-      id: 'class-actions',
-      title: 'Apprendre en classe',
-      sourcePages: '12–13',
-      goal: 'Comprendre les verbes et les demandes fréquents en classe.',
-      explanation: [
-        'En classe, on écoute, on lit, on parle, on écrit, on répète et on fait des exercices.',
-        'Pour exprimer une difficulté, on peut dire : « Je ne comprends pas. »',
+      "id": "page-9",
+      "title": "Les chiffres et les nombres · Entraînement · page d’exercices",
+      "sourcePages": "9",
+      "legacyProgressIds": [
+        "numbers"
       ],
-      cards: [
-        { title: 'écouter · lire', text: 'Comprendre à l’oral et à l’écrit.', tone: 'lilac' },
-        { title: 'écrire · épeler', text: 'Tracer les mots · dire les lettres d’un mot.', tone: 'peach' },
-        { title: 'répéter', text: 'Dire de nouveau.', tone: 'mint' },
+      "goal": "Identifier « trente-quatre », « vingt-sept » et « dix-neuf » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 9: « trente-quatre » est présenté comme le nombre 34 en lettres.",
+        "Le vocabulaire de la page distingue aussi « vingt-sept » (le nombre 27 en lettres) et « dix-neuf » (le nombre 19 en lettres).",
+        "Pour réutiliser cette page, mémorisez « cent deux »: le nombre 102 en lettres."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Que dit-on si une consigne n’est pas claire ?', choices: ['Je ne comprends pas.', 'Je suis en vacances.', 'J’habite ici.'], answer: 'Je ne comprends pas.', explanation: '« Je ne comprends pas » signale que l’on n’a pas compris.' },
-        { type: 'text', prompt: 'Complétez : En classe, j’___ le professeur.', answer: 'écoute', explanation: 'On écoute le professeur.' },
-        { type: 'choice', prompt: 'Que signifie « épeler » un mot ?', choices: ['Dire les lettres du mot', 'Écouter une chanson', 'Lire un nombre'], answer: 'Dire les lettres du mot', explanation: 'Épeler consiste à dire le nom de chaque lettre.' },
+      "cards": [
+        {
+          "title": "trente-quatre",
+          "text": "le nombre 34 en lettres",
+          "tone": "lilac"
+        },
+        {
+          "title": "vingt-sept",
+          "text": "le nombre 27 en lettres",
+          "tone": "peach"
+        },
+        {
+          "title": "dix-neuf",
+          "text": "le nombre 19 en lettres",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 9, lequel correspond à cette définition : le nombre 34 en lettres ?",
+          "choices": [
+            "trente-quatre",
+            "vingt-sept",
+            "cent deux"
+          ],
+          "answer": "trente-quatre",
+          "explanation": "? trente-quatre ? correspond ? ? le nombre 34 en lettres ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 9: « le nombre 27 en lettres » → ___.",
+          "answer": "vingt-sept",
+          "explanation": "Il faut écrire « vingt-sept »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 9 est associé à la définition « le nombre 19 en lettres » ?",
+          "choices": [
+            "dix-neuf",
+            "trente-quatre",
+            "vingt-sept"
+          ],
+          "answer": "dix-neuf",
+          "explanation": "? dix-neuf ? correspond ? ? le nombre 19 en lettres ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « le nombre 102 en lettres ».",
+          "answer": "cent deux",
+          "explanation": "« cent deux » désigne « le nombre 102 en lettres »."
+        }
+      ]
     },
     {
-      id: 'introductions',
-      title: 'Le prénom, le nom et l’âge',
-      sourcePages: '14–17',
-      goal: 'Donner son identité et demander ou indiquer un âge.',
-      explanation: [
-        'Le prénom est le nom personnel ; le nom de famille est le patronyme. Pour se présenter : « Je m’appelle Marie Durand. »',
-        'En français, l’âge se construit avec avoir : « J’ai 17 ans. » On demande : « Tu as quel âge ? »',
+      "id": "page-10",
+      "title": "En classe · Découverte · page de leçon",
+      "sourcePages": "10",
+      "legacyProgressIds": [
+        "classroom"
       ],
-      cards: [
-        { title: 'le prénom', text: 'Le nom personnel.', tone: 'lilac' },
-        { title: 'le nom de famille', text: 'Le patronyme.', tone: 'peach' },
-        { title: 'J’ai 17 ans.', text: 'Avoir + nombre + ans.', tone: 'mint' },
+      "goal": "Identifier « un surligneur », « un TBI » et « mercredi » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 10: « un surligneur » est présenté comme l’objet qui met un passage en évidence.",
+        "Le vocabulaire de la page distingue aussi « un TBI » (un tableau blanc interactif) et « mercredi » (le jour après mardi).",
+        "Pour réutiliser cette page, mémorisez « week-end »: samedi et dimanche."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Quelle phrase donne correctement un âge ?', choices: ['Je suis 18 ans.', 'J’ai 18 ans.', 'Je m’appelle 18 ans.'], answer: 'J’ai 18 ans.', explanation: 'On emploie avoir pour parler de l’âge : « J’ai 18 ans. »' },
-        { type: 'text', prompt: 'Complétez : Je m’___ Lina.', answer: 'appelle', explanation: 'Pour donner son prénom, on dit : « Je m’appelle… »' },
-        { type: 'choice', prompt: 'Quelle question demande l’âge d’une personne que l’on tutoie ?', choices: ['Tu as quel âge ?', 'Tu habites où ?', 'Tu viens de quel pays ?'], answer: 'Tu as quel âge ?', explanation: '« Tu as quel âge ? » demande l’âge.' },
+      "cards": [
+        {
+          "title": "un surligneur",
+          "text": "l’objet qui met un passage en évidence",
+          "tone": "lilac"
+        },
+        {
+          "title": "un TBI",
+          "text": "un tableau blanc interactif",
+          "tone": "peach"
+        },
+        {
+          "title": "mercredi",
+          "text": "le jour après mardi",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 10 désigne précisément l’objet qui met un passage en évidence ?",
+          "choices": [
+            "un surligneur",
+            "un TBI",
+            "mercredi"
+          ],
+          "answer": "un surligneur",
+          "explanation": "? un surligneur ? correspond ? ? l’objet qui met un passage en évidence ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: un tableau blanc interactif.",
+          "answer": "un TBI",
+          "explanation": "Le terme correspondant est « un TBI »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 10, associez la définition « le jour après mardi » au bon terme.",
+          "choices": [
+            "mercredi",
+            "un surligneur",
+            "week-end"
+          ],
+          "answer": "mercredi",
+          "explanation": "? mercredi ? correspond ? ? le jour après mardi ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour samedi et dimanche.",
+          "answer": "week-end",
+          "explanation": "Le terme exact est « week-end »."
+        }
+      ]
     },
     {
-      id: 'greetings',
-      title: 'Les salutations',
-      sourcePages: '18–21',
-      goal: 'Saluer, demander des nouvelles et prendre congé.',
-      explanation: [
-        '« Bonjour » convient dans de nombreuses situations ; « salut » est familier. On peut demander « Ça va ? » et répondre « Bien, merci. »',
-        '« Au revoir » permet de prendre congé ; « à bientôt » annonce une prochaine rencontre.',
-        'Selon la relation et le contexte, une salutation peut s’accompagner d’une poignée de main ou d’une bise.',
+      "id": "page-11",
+      "title": "En classe · Entraînement · page d’exercices",
+      "sourcePages": "11",
+      "legacyProgressIds": [
+        "classroom"
       ],
-      cards: [
-        { title: 'Bonjour !', text: 'Salutation courante.', tone: 'lilac' },
-        { title: 'Salut !', text: 'Salutation familière.', tone: 'peach' },
-        { title: 'Au revoir !', text: 'Pour prendre congé.', tone: 'mint' },
+      "goal": "Identifier « une tablette », « un cahier » et « vendredi » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 11: « une tablette » est présenté comme un appareil montré parmi les objets de classe.",
+        "Le vocabulaire de la page distingue aussi « un cahier » (un objet scolaire à reconnaître) et « vendredi » (le jour avant samedi).",
+        "Pour réutiliser cette page, mémorisez « dimanche »: le dernier jour de la semaine."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Quelle formule annonce que l’on espère se revoir bientôt ?', choices: ['À bientôt !', 'Bonjour !', 'Quel âge ?'], answer: 'À bientôt !', explanation: '« À bientôt » annonce une prochaine rencontre.' },
-        { type: 'choice', prompt: 'Quelle formule est familière ?', choices: ['Salut !', 'Bonjour madame.', 'Au revoir monsieur.'], answer: 'Salut !', explanation: '« Salut » s’emploie dans un registre familier.' },
-        { type: 'choice', prompt: 'Que peut-on répondre à « Ça va ? » pour dire que tout va bien ?', choices: ['Bien, merci.', 'Au revoir.', 'Je m’appelle.'], answer: 'Bien, merci.', explanation: '« Bien, merci » est une réponse positive à « Ça va ? ».' },
+      "cards": [
+        {
+          "title": "une tablette",
+          "text": "un appareil montré parmi les objets de classe",
+          "tone": "lilac"
+        },
+        {
+          "title": "un cahier",
+          "text": "un objet scolaire à reconnaître",
+          "tone": "peach"
+        },
+        {
+          "title": "vendredi",
+          "text": "le jour avant samedi",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 11, lequel correspond à cette définition : un appareil montré parmi les objets de classe ?",
+          "choices": [
+            "une tablette",
+            "un cahier",
+            "dimanche"
+          ],
+          "answer": "une tablette",
+          "explanation": "? une tablette ? correspond ? ? un appareil montré parmi les objets de classe ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 11: « un objet scolaire à reconnaître » → ___.",
+          "answer": "un cahier",
+          "explanation": "Il faut écrire « un cahier »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 11 est associé à la définition « le jour avant samedi » ?",
+          "choices": [
+            "vendredi",
+            "une tablette",
+            "un cahier"
+          ],
+          "answer": "vendredi",
+          "explanation": "? vendredi ? correspond ? ? le jour avant samedi ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « le dernier jour de la semaine ».",
+          "answer": "dimanche",
+          "explanation": "« dimanche » désigne « le dernier jour de la semaine »."
+        }
+      ]
     },
     {
-      id: 'presentations',
-      title: 'Faire les présentations',
-      sourcePages: '22–23',
-      goal: 'Se présenter et présenter une autre personne.',
-      explanation: [
-        'Pour parler de soi, on dit « Je me présente » ou « Je m’appelle… ». Pour introduire une personne : « Je te présente… » ou « Je vous présente… ».',
-        '« Enchanté(e) » est une formule courante lors d’une première rencontre.',
+      "id": "page-12",
+      "title": "Apprendre en classe · Découverte · page de leçon",
+      "sourcePages": "12",
+      "legacyProgressIds": [
+        "class-actions"
       ],
-      cards: [
-        { title: 'Je me présente.', text: 'Je parle de moi.', tone: 'lilac' },
-        { title: 'Je te présente…', text: 'Je présente une personne à quelqu’un que je tutoie.', tone: 'peach' },
-        { title: 'Enchanté(e) !', text: 'Formule de première rencontre.', tone: 'mint' },
+      "goal": "Identifier « épeler », « répéter » et « corriger » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 12: « épeler » est présenté comme dire successivement les lettres d’un mot.",
+        "Le vocabulaire de la page distingue aussi « répéter » (dire de nouveau) et « corriger » (repérer et rectifier une erreur).",
+        "Pour réutiliser cette page, mémorisez « répondre »: réagir à une question."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Vous présentez une amie à une personne que vous tutoyez. Que dites-vous ?', choices: ['Je te présente Anna.', 'Je me présente Anna.', 'Tu habites Anna.'], answer: 'Je te présente Anna.', explanation: '« Je te présente… » sert à présenter quelqu’un à une personne tutoyée.' },
-        { type: 'text', prompt: 'Complétez la formule de rencontre : Enchanté___ !', answer: 'e', explanation: 'Une femme peut dire « Enchantée ! » ; le e marque ici l’accord au féminin.' },
-        { type: 'choice', prompt: 'Quelle formule présente une personne à plusieurs interlocuteurs ou dans un échange formel ?', choices: ['Je vous présente…', 'Je me présente…', 'Je te présente…'], answer: 'Je vous présente…', explanation: '« Je vous présente… » s’emploie avec vous.' },
+      "cards": [
+        {
+          "title": "épeler",
+          "text": "dire successivement les lettres d’un mot",
+          "tone": "lilac"
+        },
+        {
+          "title": "répéter",
+          "text": "dire de nouveau",
+          "tone": "peach"
+        },
+        {
+          "title": "corriger",
+          "text": "repérer et rectifier une erreur",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 12 désigne précisément dire successivement les lettres d’un mot ?",
+          "choices": [
+            "épeler",
+            "répéter",
+            "corriger"
+          ],
+          "answer": "épeler",
+          "explanation": "? épeler ? correspond ? ? dire successivement les lettres d’un mot ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: dire de nouveau.",
+          "answer": "répéter",
+          "explanation": "Le terme correspondant est « répéter »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 12, associez la définition « repérer et rectifier une erreur » au bon terme.",
+          "choices": [
+            "corriger",
+            "épeler",
+            "répondre"
+          ],
+          "answer": "corriger",
+          "explanation": "? corriger ? correspond ? ? repérer et rectifier une erreur ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour réagir à une question.",
+          "answer": "répondre",
+          "explanation": "Le terme exact est « répondre »."
+        }
+      ]
     },
     {
-      id: 'nationality',
-      title: 'Les pays et les nationalités',
-      sourcePages: '24–25',
-      goal: 'Dire son pays d’origine et sa nationalité.',
-      explanation: [
-        'Pour demander l’origine : « Vous venez de quel pays ? » Pour répondre : « Je viens de… » ou « Je suis… » suivi de la nationalité.',
-        'Les noms de nationalité s’accordent généralement : chinois au masculin, chinoise au féminin.',
+      "id": "page-13",
+      "title": "Apprendre en classe · Entraînement · page d’exercices",
+      "sourcePages": "13",
+      "legacyProgressIds": [
+        "class-actions"
       ],
-      cards: [
-        { title: 'Je viens de Chine.', text: 'Le pays d’origine.', tone: 'lilac' },
-        { title: 'Je suis chinois.', text: 'Nationalité au masculin.', tone: 'peach' },
-        { title: 'Je suis chinoise.', text: 'Nationalité au féminin.', tone: 'mint' },
+      "goal": "Identifier « écrire », « faire » et « répéter » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 13: « écrire » est présenté comme l’action faite pour produire une lettre.",
+        "Le vocabulaire de la page distingue aussi « faire » (le verbe employé avec un exercice) et « répéter » (la demande faite quand on n’entend pas).",
+        "Pour réutiliser cette page, mémorisez « répondre »: l’action de l’élève qui dit « Moi, madame ! »."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Un homme vient de Chine. Quelle nationalité peut-il dire ?', choices: ['Chinois', 'Chinoise', 'Chine'], answer: 'Chinois', explanation: 'La forme masculine de cette nationalité est « chinois ».' },
-        { type: 'text', prompt: 'Complétez : Je viens ___ Chine.', answer: 'de', explanation: 'On dit « venir de Chine ».' },
-        { type: 'choice', prompt: 'Une femme vient de Chine. Quelle forme convient ?', choices: ['Chinoise', 'Chinois', 'Chine'], answer: 'Chinoise', explanation: 'La forme féminine indiquée est « chinoise ».' },
+      "cards": [
+        {
+          "title": "écrire",
+          "text": "l’action faite pour produire une lettre",
+          "tone": "lilac"
+        },
+        {
+          "title": "faire",
+          "text": "le verbe employé avec un exercice",
+          "tone": "peach"
+        },
+        {
+          "title": "répéter",
+          "text": "la demande faite quand on n’entend pas",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 13, lequel correspond à cette définition : l’action faite pour produire une lettre ?",
+          "choices": [
+            "écrire",
+            "faire",
+            "répondre"
+          ],
+          "answer": "écrire",
+          "explanation": "? écrire ? correspond ? ? l’action faite pour produire une lettre ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 13: « le verbe employé avec un exercice » → ___.",
+          "answer": "faire",
+          "explanation": "Il faut écrire « faire »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 13 est associé à la définition « la demande faite quand on n’entend pas » ?",
+          "choices": [
+            "répéter",
+            "écrire",
+            "faire"
+          ],
+          "answer": "répéter",
+          "explanation": "? répéter ? correspond ? ? la demande faite quand on n’entend pas ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « l’action de l’élève qui dit « Moi, madame ! » ».",
+          "answer": "répondre",
+          "explanation": "« répondre » désigne « l’action de l’élève qui dit « Moi, madame ! » »."
+        }
+      ]
     },
     {
-      id: 'addresses',
-      title: 'La ville et l’adresse',
-      sourcePages: '26–29',
-      goal: 'Indiquer où l’on habite et décrire simplement son logement.',
-      explanation: [
-        'On dit « J’habite à Paris » pour une ville et « J’habite au Portugal » pour un pays masculin.',
-        'Une maison ou un immeuble peut se trouver en ville, dans un village ou à la campagne. Les étages se nomment premier, deuxième, troisième…',
+      "id": "page-14",
+      "title": "Mon identité · Découverte · page de leçon",
+      "sourcePages": "14",
+      "legacyProgressIds": [
+        "introductions"
       ],
-      cards: [
-        { title: 'J’habite à Paris.', text: 'À + nom de ville.', tone: 'lilac' },
-        { title: 'une maison', text: 'Un type de logement.', tone: 'peach' },
-        { title: 'un immeuble', text: 'Un bâtiment avec plusieurs logements.', tone: 'mint' },
+      "goal": "Identifier « prénom », « nom de famille » et « M-A-R-I-E » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 14: « prénom » est présenté comme le nom personnel de Marie.",
+        "Le vocabulaire de la page distingue aussi « nom de famille » (le patronyme de Durand) et « M-A-R-I-E » (les lettres qui épellent Marie).",
+        "Pour réutiliser cette page, mémorisez « Je m’appelle »: une formule pour donner son identité."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Quelle phrase indique correctement une ville ?', choices: ['J’habite à Madrid.', 'J’habite de Madrid.', 'Je suis Madrid.'], answer: 'J’habite à Madrid.', explanation: 'On emploie « à » devant le nom d’une ville.' },
-        { type: 'choice', prompt: 'Quel mot désigne un bâtiment avec plusieurs logements ?', choices: ['Un immeuble', 'Un village', 'Un étage'], answer: 'Un immeuble', explanation: 'Un immeuble est un bâtiment qui comporte plusieurs logements.' },
-        { type: 'choice', prompt: 'Comment dit-on « I live in Portugal » ?', choices: ['J’habite au Portugal.', 'J’habite à Portugal.', 'Je suis Portugal.'], answer: 'J’habite au Portugal.', explanation: 'On dit « au Portugal » avec ce nom de pays masculin.' },
+      "cards": [
+        {
+          "title": "prénom",
+          "text": "le nom personnel de Marie",
+          "tone": "lilac"
+        },
+        {
+          "title": "nom de famille",
+          "text": "le patronyme de Durand",
+          "tone": "peach"
+        },
+        {
+          "title": "M-A-R-I-E",
+          "text": "les lettres qui épellent Marie",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 14 désigne précisément le nom personnel de Marie ?",
+          "choices": [
+            "prénom",
+            "nom de famille",
+            "M-A-R-I-E"
+          ],
+          "answer": "prénom",
+          "explanation": "? prénom ? correspond ? ? le nom personnel de Marie ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: le patronyme de Durand.",
+          "answer": "nom de famille",
+          "explanation": "Le terme correspondant est « nom de famille »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 14, associez la définition « les lettres qui épellent Marie » au bon terme.",
+          "choices": [
+            "M-A-R-I-E",
+            "prénom",
+            "Je m’appelle"
+          ],
+          "answer": "M-A-R-I-E",
+          "explanation": "? M-A-R-I-E ? correspond ? ? les lettres qui épellent Marie ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour une formule pour donner son identité.",
+          "answer": "Je m’appelle",
+          "explanation": "Le terme exact est « Je m’appelle »."
+        }
+      ]
     },
     {
-      id: 'contacts',
-      title: 'Le téléphone et les contacts',
-      sourcePages: '30–33',
-      goal: 'Demander un numéro ou une adresse électronique.',
-      explanation: [
-        'Pour demander un numéro, on peut dire « Pouvez-vous me donner votre numéro de téléphone ? »',
-        'Dans une adresse électronique, @ se lit « arobase », le point se lit « point » et _ se lit « tiret du bas ».',
-        'L’indicatif téléphonique international de la Belgique est 32.',
+      "id": "page-15",
+      "title": "Mon identité · Entraînement · page d’exercices",
+      "sourcePages": "15",
+      "legacyProgressIds": [
+        "introductions"
       ],
-      cards: [
-        { title: '@', text: 'arobase', tone: 'lilac' },
-        { title: '.', text: 'point', tone: 'peach' },
-        { title: '_', text: 'tiret du bas', tone: 'mint' },
+      "goal": "Identifier « Babacar », « Diouf » et « Fatima » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 15: « Babacar » est présenté comme le prénom de la première fiche-contact.",
+        "Le vocabulaire de la page distingue aussi « Diouf » (le nom de famille de Babacar) et « Fatima » (le prénom de la deuxième fiche-contact).",
+        "Pour réutiliser cette page, mémorisez « Lebas »: le nom de famille dans l’exemple."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Comment lit-on le signe @ dans une adresse électronique ?', choices: ['Arobase', 'Tiret du bas', 'Point'], answer: 'Arobase', explanation: 'Le signe @ se lit « arobase ».' },
-        { type: 'text', prompt: 'Quel mot désigne le signe _ dans une adresse mail ?', answer: 'tiret du bas', explanation: 'Le signe _ se lit « tiret du bas ».' },
-        { type: 'choice', prompt: 'Comment lit-on le signe . dans une adresse électronique ?', choices: ['Point', 'Arobase', 'Tiret du bas'], answer: 'Point', explanation: 'Le signe . se lit « point ».' },
+      "cards": [
+        {
+          "title": "Babacar",
+          "text": "le prénom de la première fiche-contact",
+          "tone": "lilac"
+        },
+        {
+          "title": "Diouf",
+          "text": "le nom de famille de Babacar",
+          "tone": "peach"
+        },
+        {
+          "title": "Fatima",
+          "text": "le prénom de la deuxième fiche-contact",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 15, lequel correspond à cette définition : le prénom de la première fiche-contact ?",
+          "choices": [
+            "Babacar",
+            "Diouf",
+            "Lebas"
+          ],
+          "answer": "Babacar",
+          "explanation": "? Babacar ? correspond ? ? le prénom de la première fiche-contact ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 15: « le nom de famille de Babacar » → ___.",
+          "answer": "Diouf",
+          "explanation": "Il faut écrire « Diouf »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 15 est associé à la définition « le prénom de la deuxième fiche-contact » ?",
+          "choices": [
+            "Fatima",
+            "Babacar",
+            "Diouf"
+          ],
+          "answer": "Fatima",
+          "explanation": "? Fatima ? correspond ? ? le prénom de la deuxième fiche-contact ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « le nom de famille dans l’exemple ».",
+          "answer": "Lebas",
+          "explanation": "« Lebas » désigne « le nom de famille dans l’exemple »."
+        }
+      ]
     },
     {
-      id: 'professions',
-      title: 'Les professions',
-      sourcePages: '34–37',
-      goal: 'Nommer un métier et indiquer son lieu de travail.',
-      explanation: [
-        'Pour parler de son métier, on peut dire « Je suis médecin », « Je suis avocate » ou « Je suis secrétaire ».',
-        'Le lieu de travail varie selon le métier : un médecin travaille à l’hôpital ou dans un cabinet ; un boulanger travaille dans une boulangerie.',
-        'Une personne qui vend dans un magasin peut être vendeuse.',
+      "id": "page-16",
+      "title": "Mon identité · Découverte · page de leçon",
+      "sourcePages": "16",
+      "legacyProgressIds": [
+        "introductions"
       ],
-      cards: [
-        { title: 'un médecin', text: 'Un professionnel de la santé.', tone: 'lilac' },
-        { title: 'un facteur · une factrice', text: 'Une personne qui distribue le courrier.', tone: 'peach' },
-        { title: 'une entreprise', text: 'Un lieu de travail possible.', tone: 'mint' },
+      "goal": "Identifier « 17 ans », « 35 ans » et « avoir » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 16: « 17 ans » est présenté comme l’âge donné par le premier dialogue.",
+        "Le vocabulaire de la page distingue aussi « 35 ans » (un âge demandé avec vous) et « avoir » (le verbe utilisé pour dire l’âge).",
+        "Pour réutiliser cette page, mémorisez « un an »: l’unité après un nombre d’années."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Où travaille généralement un médecin ?', choices: ['À l’hôpital ou dans un cabinet', 'À la gare', 'À la boulangerie'], answer: 'À l’hôpital ou dans un cabinet', explanation: 'L’hôpital et le cabinet sont des lieux de soins.' },
-        { type: 'choice', prompt: 'Quel métier distribue le courrier ?', choices: ['Facteur ou factrice', 'Coiffeur ou coiffeuse', 'Secrétaire'], answer: 'Facteur ou factrice', explanation: 'Le facteur ou la factrice distribue le courrier.' },
-        { type: 'choice', prompt: 'Où travaille un boulanger ?', choices: ['Dans une boulangerie', 'Dans une gare', 'Dans une pharmacie'], answer: 'Dans une boulangerie', explanation: 'Le boulanger travaille dans une boulangerie.' },
+      "cards": [
+        {
+          "title": "17 ans",
+          "text": "l’âge donné par le premier dialogue",
+          "tone": "lilac"
+        },
+        {
+          "title": "35 ans",
+          "text": "un âge demandé avec vous",
+          "tone": "peach"
+        },
+        {
+          "title": "avoir",
+          "text": "le verbe utilisé pour dire l’âge",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 16 désigne précisément l’âge donné par le premier dialogue ?",
+          "choices": [
+            "17 ans",
+            "35 ans",
+            "avoir"
+          ],
+          "answer": "17 ans",
+          "explanation": "? 17 ans ? correspond ? ? l’âge donné par le premier dialogue ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: un âge demandé avec vous.",
+          "answer": "35 ans",
+          "explanation": "Le terme correspondant est « 35 ans »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 16, associez la définition « le verbe utilisé pour dire l’âge » au bon terme.",
+          "choices": [
+            "avoir",
+            "17 ans",
+            "un an"
+          ],
+          "answer": "avoir",
+          "explanation": "? avoir ? correspond ? ? le verbe utilisé pour dire l’âge ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour l’unité après un nombre d’années.",
+          "answer": "un an",
+          "explanation": "Le terme exact est « un an »."
+        }
+      ]
     },
     {
-      id: 'activities',
-      title: 'Les activités et les loisirs',
-      sourcePages: '38–41',
-      goal: 'Parler d’un sport ou d’une activité de loisir.',
-      explanation: [
-        'On demande « Qu’est-ce que tu fais comme sport ? » et on répond « Je fais… » : de la boxe, du badminton ou du volleyball.',
-        'Pour d’autres loisirs, on peut dire « Je chante », « Je fais du théâtre », « du piano » ou « de la photographie ».',
+      "id": "page-17",
+      "title": "Mon identité · Entraînement · page d’exercices",
+      "sourcePages": "17",
+      "legacyProgressIds": [
+        "introductions"
       ],
-      cards: [
-        { title: 'faire du badminton', text: 'Un sport.', tone: 'lilac' },
-        { title: 'faire du piano', text: 'Une activité musicale.', tone: 'peach' },
-        { title: 'chanter', text: 'Un loisir artistique.', tone: 'mint' },
+      "goal": "Identifier « 27 ans », « Emilie » et « Sébastien » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 17: « 27 ans » est présenté comme l’âge de Simon dans l’activité.",
+        "Le vocabulaire de la page distingue aussi « Emilie » (un prénom à associer à un âge) et « Sébastien » (un prénom de la liste d’écoute).",
+        "Pour réutiliser cette page, mémorisez « ans »: le mot qui suit le nombre d’années."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Quelle activité est un sport ?', choices: ['Le badminton', 'La photographie', 'Le théâtre'], answer: 'Le badminton', explanation: 'Le badminton est un sport.' },
-        { type: 'text', prompt: 'Complétez : Je ___ de la photographie.', answer: 'fais', explanation: 'On dit « faire de la photographie ».' },
-        { type: 'choice', prompt: 'Laquelle est une activité artistique de loisir ?', choices: ['Le théâtre', 'Le métro', 'Le marché'], answer: 'Le théâtre', explanation: 'Le théâtre fait partie des loisirs artistiques cités.' },
+      "cards": [
+        {
+          "title": "27 ans",
+          "text": "l’âge de Simon dans l’activité",
+          "tone": "lilac"
+        },
+        {
+          "title": "Emilie",
+          "text": "un prénom à associer à un âge",
+          "tone": "peach"
+        },
+        {
+          "title": "Sébastien",
+          "text": "un prénom de la liste d’écoute",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 17, lequel correspond à cette définition : l’âge de Simon dans l’activité ?",
+          "choices": [
+            "27 ans",
+            "Emilie",
+            "ans"
+          ],
+          "answer": "27 ans",
+          "explanation": "? 27 ans ? correspond ? ? l’âge de Simon dans l’activité ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 17: « un prénom à associer à un âge » → ___.",
+          "answer": "Emilie",
+          "explanation": "Il faut écrire « Emilie »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 17 est associé à la définition « un prénom de la liste d’écoute » ?",
+          "choices": [
+            "Sébastien",
+            "27 ans",
+            "Emilie"
+          ],
+          "answer": "Sébastien",
+          "explanation": "? Sébastien ? correspond ? ? un prénom de la liste d’écoute ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « le mot qui suit le nombre d’années ».",
+          "answer": "ans",
+          "explanation": "« ans » désigne « le mot qui suit le nombre d’années »."
+        }
+      ]
     },
     {
-      id: 'family',
-      title: 'La famille',
-      sourcePages: '42–45',
-      goal: 'Nommer les membres de la famille et présenter des liens familiaux.',
-      explanation: [
-        'La famille comprend les parents, les enfants, les frères et les sœurs, ainsi que les grands-parents, les oncles et les tantes.',
-        'On peut préciser les liens : « mon frère », « ma sœur », « mes parents ». Pour un couple, on peut dire mari et femme ; une personne peut être célibataire ou mariée.',
+      "id": "page-18",
+      "title": "Les salutations · Découverte · page de leçon",
+      "sourcePages": "18",
+      "legacyProgressIds": [
+        "greetings"
       ],
-      cards: [
-        { title: 'le père · la mère', text: 'Les parents.', tone: 'lilac' },
-        { title: 'le frère · la sœur', text: 'Des enfants de mêmes parents.', tone: 'peach' },
-        { title: 'le grand-père · la grand-mère', text: 'Les parents de son père ou de sa mère.', tone: 'mint' },
+      "goal": "Identifier « Bonjour », « Salut » et « Au revoir » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 18: « Bonjour » est présenté comme la salutation courante.",
+        "Le vocabulaire de la page distingue aussi « Salut » (une salutation familière) et « Au revoir » (la formule pour prendre congé).",
+        "Pour réutiliser cette page, mémorisez « À bientôt »: la formule qui annonce une prochaine rencontre."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Comment appelle-t-on le père de son père ?', choices: ['Le grand-père', 'Le frère', 'Le beau-frère'], answer: 'Le grand-père', explanation: 'Le père de son père est son grand-père.' },
-        { type: 'choice', prompt: 'Les parents de Léa ont deux enfants : Léa et son frère. Qui est le frère de Léa ?', choices: ['Un enfant de ses parents', 'Son grand-père', 'Son oncle'], answer: 'Un enfant de ses parents', explanation: 'Un frère est un garçon qui a les mêmes parents que sa sœur ou son frère.' },
-        { type: 'choice', prompt: 'Comment appelle-t-on la mère de sa mère ?', choices: ['La grand-mère', 'La tante', 'La sœur'], answer: 'La grand-mère', explanation: 'La mère de sa mère est sa grand-mère.' },
+      "cards": [
+        {
+          "title": "Bonjour",
+          "text": "la salutation courante",
+          "tone": "lilac"
+        },
+        {
+          "title": "Salut",
+          "text": "une salutation familière",
+          "tone": "peach"
+        },
+        {
+          "title": "Au revoir",
+          "text": "la formule pour prendre congé",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 18 désigne précisément la salutation courante ?",
+          "choices": [
+            "Bonjour",
+            "Salut",
+            "Au revoir"
+          ],
+          "answer": "Bonjour",
+          "explanation": "? Bonjour ? correspond ? ? la salutation courante ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: une salutation familière.",
+          "answer": "Salut",
+          "explanation": "Le terme correspondant est « Salut »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 18, associez la définition « la formule pour prendre congé » au bon terme.",
+          "choices": [
+            "Au revoir",
+            "Bonjour",
+            "À bientôt"
+          ],
+          "answer": "Au revoir",
+          "explanation": "? Au revoir ? correspond ? ? la formule pour prendre congé ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour la formule qui annonce une prochaine rencontre.",
+          "answer": "À bientôt",
+          "explanation": "Le terme exact est « À bientôt »."
+        }
+      ]
     },
     {
-      id: 'fruits-vegetables',
-      title: 'Les fruits et les légumes',
-      sourcePages: '48–51',
-      goal: 'Reconnaître les produits du marché et demander une quantité.',
-      explanation: [
-        'Parmi les fruits : pomme, banane, orange, raisin, ananas. Parmi les légumes : tomate, carotte, oignon, salade, poivron.',
-        'Au marché, on précise la quantité : un kilo, 300 grammes, une salade ou un poivron.',
+      "id": "page-19",
+      "title": "Les salutations · Entraînement · page d’exercices",
+      "sourcePages": "19",
+      "legacyProgressIds": [
+        "greetings"
       ],
-      cards: [
-        { title: 'une pomme · une orange', text: 'Des fruits.', tone: 'lilac' },
-        { title: 'une carotte · un oignon', text: 'Des légumes.', tone: 'peach' },
-        { title: 'un kilo', text: 'Une quantité pour faire ses courses.', tone: 'mint' },
+      "goal": "Identifier « Salut », « Bonjour madame » et « Au revoir » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 19: « Salut » est présenté comme la salutation familière du premier dialogue.",
+        "Le vocabulaire de la page distingue aussi « Bonjour madame » (la salutation polie du deuxième dialogue) et « Au revoir » (la formule de congé).",
+        "Pour réutiliser cette page, mémorisez « Simon »: le prénom de la personne saluée."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Lequel est un fruit ?', choices: ['Le raisin', 'La carotte', 'L’oignon'], answer: 'Le raisin', explanation: 'Le raisin est un fruit.' },
-        { type: 'choice', prompt: 'Quel produit est un légume ?', choices: ['Un poivron', 'Une banane', 'Un ananas'], answer: 'Un poivron', explanation: 'Le poivron est un légume.' },
-        { type: 'choice', prompt: 'Quel fruit est jaune et allongé ?', choices: ['Une banane', 'Un oignon', 'Une carotte'], answer: 'Une banane', explanation: 'La banane est un fruit ; l’oignon et la carotte sont des légumes.' },
+      "cards": [
+        {
+          "title": "Salut",
+          "text": "la salutation familière du premier dialogue",
+          "tone": "lilac"
+        },
+        {
+          "title": "Bonjour madame",
+          "text": "la salutation polie du deuxième dialogue",
+          "tone": "peach"
+        },
+        {
+          "title": "Au revoir",
+          "text": "la formule de congé",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 19, lequel correspond à cette définition : la salutation familière du premier dialogue ?",
+          "choices": [
+            "Salut",
+            "Bonjour madame",
+            "Simon"
+          ],
+          "answer": "Salut",
+          "explanation": "? Salut ? correspond ? ? la salutation familière du premier dialogue ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 19: « la salutation polie du deuxième dialogue » → ___.",
+          "answer": "Bonjour madame",
+          "explanation": "Il faut écrire « Bonjour madame »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 19 est associé à la définition « la formule de congé » ?",
+          "choices": [
+            "Au revoir",
+            "Salut",
+            "Bonjour madame"
+          ],
+          "answer": "Au revoir",
+          "explanation": "? Au revoir ? correspond ? ? la formule de congé ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « le prénom de la personne saluée ».",
+          "answer": "Simon",
+          "explanation": "« Simon » désigne « le prénom de la personne saluée »."
+        }
+      ]
     },
     {
-      id: 'food',
-      title: 'Les aliments',
-      sourcePages: '52–55',
-      goal: 'Nommer des aliments vendus en boucherie et au rayon frais.',
-      explanation: [
-        'À la boucherie, on trouve de la viande, un bifteck, un poulet ou des saucisses.',
-        'Parmi les produits laitiers : du lait, du beurre, de la crème fraîche, un yaourt et des fromages. On trouve aussi des œufs et du riz.',
+      "id": "page-20",
+      "title": "Les salutations · Découverte · page de leçon",
+      "sourcePages": "20",
+      "legacyProgressIds": [
+        "greetings"
       ],
-      cards: [
-        { title: 'un bifteck · des saucisses', text: 'Des produits de boucherie.', tone: 'lilac' },
-        { title: 'du lait · du beurre', text: 'Des produits laitiers.', tone: 'peach' },
-        { title: 'un yaourt · un œuf', text: 'Des aliments du quotidien.', tone: 'mint' },
+      "goal": "Identifier « Comment ça va ? », « Très bien » et « tu » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 20: « Comment ça va ? » est présenté comme la question pour demander des nouvelles.",
+        "Le vocabulaire de la page distingue aussi « Très bien » (une réponse positive) et « tu » (le pronom adressé à un ami).",
+        "Pour réutiliser cette page, mémorisez « vous »: le pronom adressé à un commerçant ou à un inconnu."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Quel aliment est un produit laitier ?', choices: ['Un yaourt', 'Une saucisse', 'Un poivron'], answer: 'Un yaourt', explanation: 'Le yaourt est un produit laitier.' },
-        { type: 'choice', prompt: 'Que trouve-t-on à la boucherie ?', choices: ['Du bifteck', 'Du beurre', 'Des croissants'], answer: 'Du bifteck', explanation: 'Le bifteck est une viande vendue à la boucherie.' },
-        { type: 'choice', prompt: 'Quel aliment est aussi un produit laitier ?', choices: ['Du fromage', 'Du poulet', 'Du riz'], answer: 'Du fromage', explanation: 'Le fromage fait partie des produits laitiers.' },
+      "cards": [
+        {
+          "title": "Comment ça va ?",
+          "text": "la question pour demander des nouvelles",
+          "tone": "lilac"
+        },
+        {
+          "title": "Très bien",
+          "text": "une réponse positive",
+          "tone": "peach"
+        },
+        {
+          "title": "tu",
+          "text": "le pronom adressé à un ami",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 20 désigne précisément la question pour demander des nouvelles ?",
+          "choices": [
+            "Comment ça va ?",
+            "Très bien",
+            "tu"
+          ],
+          "answer": "Comment ça va ?",
+          "explanation": "? Comment ça va ? ? correspond ? ? la question pour demander des nouvelles ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: une réponse positive.",
+          "answer": "Très bien",
+          "explanation": "Le terme correspondant est « Très bien »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 20, associez la définition « le pronom adressé à un ami » au bon terme.",
+          "choices": [
+            "tu",
+            "Comment ça va ?",
+            "vous"
+          ],
+          "answer": "tu",
+          "explanation": "? tu ? correspond ? ? le pronom adressé à un ami ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour le pronom adressé à un commerçant ou à un inconnu.",
+          "answer": "vous",
+          "explanation": "Le terme exact est « vous »."
+        }
+      ]
     },
     {
-      id: 'bakery',
-      title: 'À la boulangerie',
-      sourcePages: '56–59',
-      goal: 'Nommer pains et pâtisseries et faire un achat simple.',
-      explanation: [
-        'À la boulangerie, on achète une baguette, un pain de campagne ou un pain de mie.',
-        'On trouve aussi des viennoiseries comme le croissant, le pain au chocolat et le pain aux raisins. Pour commander : « Je voudrais une baguette, s’il vous plaît. »',
+      "id": "page-21",
+      "title": "Les salutations · Entraînement · page d’exercices",
+      "sourcePages": "21",
+      "legacyProgressIds": [
+        "greetings"
       ],
-      cards: [
-        { title: 'une baguette', text: 'Un pain long.', tone: 'lilac' },
-        { title: 'un croissant', text: 'Une viennoiserie.', tone: 'peach' },
-        { title: 'un pain au chocolat', text: 'Une viennoiserie au chocolat.', tone: 'mint' },
+      "goal": "Identifier « Au revoir », « Salut » et « toi » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 21: « Au revoir » est présenté comme le mot pour finir un échange.",
+        "Le vocabulaire de la page distingue aussi « Salut » (le registre familier du dialogue) et « toi » (le pronom après « et » avec tu).",
+        "Pour réutiliser cette page, mémorisez « boulanger »: l’interlocuteur dans le dialogue de cliente."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Où achète-t-on un croissant ?', choices: ['À la boulangerie', 'À la pharmacie', 'À la gare'], answer: 'À la boulangerie', explanation: 'Le croissant est une viennoiserie de boulangerie.' },
-        { type: 'text', prompt: 'Complétez la demande polie : Je ___ une baguette, s’il vous plaît.', answer: 'voudrais', explanation: 'La formule proposée pour commander est « Je voudrais… ».' },
-        { type: 'choice', prompt: 'Quel pain est cité parmi les pains de boulangerie ?', choices: ['Le pain de campagne', 'Le pain de viande', 'Le pain de pharmacie'], answer: 'Le pain de campagne', explanation: 'Le pain de campagne est l’un des pains présentés.' },
+      "cards": [
+        {
+          "title": "Au revoir",
+          "text": "le mot pour finir un échange",
+          "tone": "lilac"
+        },
+        {
+          "title": "Salut",
+          "text": "le registre familier du dialogue",
+          "tone": "peach"
+        },
+        {
+          "title": "toi",
+          "text": "le pronom après « et » avec tu",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 21, lequel correspond à cette définition : le mot pour finir un échange ?",
+          "choices": [
+            "Au revoir",
+            "Salut",
+            "boulanger"
+          ],
+          "answer": "Au revoir",
+          "explanation": "? Au revoir ? correspond ? ? le mot pour finir un échange ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 21: « le registre familier du dialogue » → ___.",
+          "answer": "Salut",
+          "explanation": "Il faut écrire « Salut »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 21 est associé à la définition « le pronom après « et » avec tu » ?",
+          "choices": [
+            "toi",
+            "Au revoir",
+            "Salut"
+          ],
+          "answer": "toi",
+          "explanation": "? toi ? correspond ? ? le pronom après « et » avec tu ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « l’interlocuteur dans le dialogue de cliente ».",
+          "answer": "boulanger",
+          "explanation": "« boulanger » désigne « l’interlocuteur dans le dialogue de cliente »."
+        }
+      ]
     },
     {
-      id: 'cutlery',
-      title: 'Les couverts',
-      sourcePages: '60–61',
-      goal: 'Identifier les couverts et les objets de table.',
-      explanation: [
-        'Pour manger, on utilise une fourchette, un couteau et une cuillère.',
-        'La table peut aussi comporter une assiette, un verre, une serviette et une petite cuillère à café.',
-        'Les noms des repas varient selon les usages : au Canada, la fiche emploie « dîner » pour le repas de midi et « souper » pour celui du soir.',
+      "id": "page-22",
+      "title": "Faire les présentations · Découverte · page de leçon",
+      "sourcePages": "22",
+      "legacyProgressIds": [
+        "presentations"
       ],
-      cards: [
-        { title: 'une fourchette', text: 'Pour piquer les aliments.', tone: 'lilac' },
-        { title: 'un couteau', text: 'Pour couper les aliments.', tone: 'peach' },
-        { title: 'une assiette · un verre', text: 'Pour servir le repas et boire.', tone: 'mint' },
+      "goal": "Identifier « Enchanté », « Enchantée » et « Je me présente » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 22: « Enchanté » est présenté comme la formule masculine de première rencontre.",
+        "Le vocabulaire de la page distingue aussi « Enchantée » (la forme féminine de la formule de rencontre) et « Je me présente » (la formule pour parler de soi).",
+        "Pour réutiliser cette page, mémorisez « Je vous présente »: la formule pour introduire quelqu’un à plusieurs personnes."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Quel couvert sert à piquer les aliments ?', choices: ['Une fourchette', 'Une serviette', 'Un verre'], answer: 'Une fourchette', explanation: 'On pique les aliments avec une fourchette.' },
-        { type: 'choice', prompt: 'Où sert-on le repas ?', choices: ['Dans une assiette', 'Dans une serviette', 'Dans un couteau'], answer: 'Dans une assiette', explanation: 'Le repas se sert dans une assiette.' },
-        { type: 'choice', prompt: 'Quel couvert peut servir à manger un dessert ?', choices: ['Une cuillère', 'Un billet', 'Une serviette'], answer: 'Une cuillère', explanation: 'La cuillère fait partie des couverts.' },
+      "cards": [
+        {
+          "title": "Enchanté",
+          "text": "la formule masculine de première rencontre",
+          "tone": "lilac"
+        },
+        {
+          "title": "Enchantée",
+          "text": "la forme féminine de la formule de rencontre",
+          "tone": "peach"
+        },
+        {
+          "title": "Je me présente",
+          "text": "la formule pour parler de soi",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 22 désigne précisément la formule masculine de première rencontre ?",
+          "choices": [
+            "Enchanté",
+            "Enchantée",
+            "Je me présente"
+          ],
+          "answer": "Enchanté",
+          "explanation": "? Enchanté ? correspond ? ? la formule masculine de première rencontre ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: la forme féminine de la formule de rencontre.",
+          "answer": "Enchantée",
+          "explanation": "Le terme correspondant est « Enchantée »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 22, associez la définition « la formule pour parler de soi » au bon terme.",
+          "choices": [
+            "Je me présente",
+            "Enchanté",
+            "Je vous présente"
+          ],
+          "answer": "Je me présente",
+          "explanation": "? Je me présente ? correspond ? ? la formule pour parler de soi ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour la formule pour introduire quelqu’un à plusieurs personnes.",
+          "answer": "Je vous présente",
+          "explanation": "Le terme exact est « Je vous présente »."
+        }
+      ]
     },
     {
-      id: 'menu',
-      title: 'Le menu et le restaurant',
-      sourcePages: '62–65',
-      goal: 'Comprendre les parties d’un menu et commander au restaurant.',
-      explanation: [
-        'Un repas peut proposer une entrée, un plat et un dessert. Une formule combine plusieurs éléments du menu.',
-        'Pour commander, on peut demander « Qu’est-ce que vous prenez en entrée ? » ou dire « Je prends… ».',
-        'Dans cette fiche, le fromage n’est pas classé comme entrée.',
+      "id": "page-23",
+      "title": "Faire les présentations · Entraînement · page d’exercices",
+      "sourcePages": "23",
+      "legacyProgressIds": [
+        "presentations"
       ],
-      cards: [
-        { title: 'une entrée', text: 'Le début du repas.', tone: 'lilac' },
-        { title: 'un plat', text: 'Le plat principal.', tone: 'peach' },
-        { title: 'un dessert', text: 'La dernière partie du repas.', tone: 'mint' },
+      "goal": "Identifier « Je te présente », « Je vous présente » et « Je me présente » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 23: « Je te présente » est présenté comme la formule avec une personne tutoyée.",
+        "Le vocabulaire de la page distingue aussi « Je vous présente » (la formule avec vous) et « Je me présente » (la formule pour donner sa propre identité).",
+        "Pour réutiliser cette page, mémorisez « Thomas »: la personne introduite dans un dialogue."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Dans quel ordre se déroule généralement un repas ?', choices: ['Entrée, plat, dessert', 'Dessert, entrée, plat', 'Plat, dessert, entrée'], answer: 'Entrée, plat, dessert', explanation: 'Le repas peut commencer par une entrée, continuer avec le plat et finir par le dessert.' },
-        { type: 'text', prompt: 'Complétez : Au restaurant, je ___ une formule.', answer: 'prends', explanation: 'On peut dire « Je prends une formule. »' },
-        { type: 'choice', prompt: 'Quel élément peut commencer le repas ?', choices: ['Une entrée', 'Un dessert', 'Une addition'], answer: 'Une entrée', explanation: 'L’entrée est le début du repas.' },
+      "cards": [
+        {
+          "title": "Je te présente",
+          "text": "la formule avec une personne tutoyée",
+          "tone": "lilac"
+        },
+        {
+          "title": "Je vous présente",
+          "text": "la formule avec vous",
+          "tone": "peach"
+        },
+        {
+          "title": "Je me présente",
+          "text": "la formule pour donner sa propre identité",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 23, lequel correspond à cette définition : la formule avec une personne tutoyée ?",
+          "choices": [
+            "Je te présente",
+            "Je vous présente",
+            "Thomas"
+          ],
+          "answer": "Je te présente",
+          "explanation": "? Je te présente ? correspond ? ? la formule avec une personne tutoyée ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 23: « la formule avec vous » → ___.",
+          "answer": "Je vous présente",
+          "explanation": "Il faut écrire « Je vous présente »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 23 est associé à la définition « la formule pour donner sa propre identité » ?",
+          "choices": [
+            "Je me présente",
+            "Je te présente",
+            "Je vous présente"
+          ],
+          "answer": "Je me présente",
+          "explanation": "? Je me présente ? correspond ? ? la formule pour donner sa propre identité ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « la personne introduite dans un dialogue ».",
+          "answer": "Thomas",
+          "explanation": "« Thomas » désigne « la personne introduite dans un dialogue »."
+        }
+      ]
     },
     {
-      id: 'gastronomy',
-      title: 'La gastronomie française',
-      sourcePages: '66–67',
-      goal: 'Reconnaître quelques plats et spécialités présentés dans la fiche.',
-      explanation: [
-        'Parmi les spécialités citées : la soupe à l’oignon, le cassoulet, la fondue savoyarde, le bœuf bourguignon et la quiche lorraine.',
-        'Les plats sont associés à des régions et à des habitudes culinaires différentes.',
+      "id": "page-24",
+      "title": "Pays et nationalités · Découverte · page de leçon",
+      "sourcePages": "24",
+      "legacyProgressIds": [
+        "nationality"
       ],
-      cards: [
-        { title: 'la soupe à l’oignon', text: 'Une soupe traditionnelle.', tone: 'lilac' },
-        { title: 'la fondue savoyarde', text: 'Un plat associé à la Savoie.', tone: 'peach' },
-        { title: 'la quiche lorraine', text: 'Une spécialité de Lorraine.', tone: 'mint' },
+      "goal": "Identifier « thaïlandais », « marocaine » et « américain » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 24: « thaïlandais » est présenté comme la nationalité masculine liée à la Thaïlande.",
+        "Le vocabulaire de la page distingue aussi « marocaine » (la nationalité féminine liée au Maroc) et « américain » (la nationalité masculine liée aux États-Unis).",
+        "Pour réutiliser cette page, mémorisez « allemande »: la nationalité féminine liée à l’Allemagne."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Laquelle est une spécialité présentée dans la fiche ?', choices: ['Le cassoulet', 'Le sushi', 'La paella'], answer: 'Le cassoulet', explanation: 'Le cassoulet figure parmi les plats cités dans la fiche.' },
-        { type: 'choice', prompt: 'Quel plat est associé à la Savoie ?', choices: ['La fondue savoyarde', 'La quiche lorraine', 'La soupe à l’oignon'], answer: 'La fondue savoyarde', explanation: 'La fondue savoyarde est associée à la Savoie.' },
-        { type: 'choice', prompt: 'Quel plat est une spécialité de Lorraine ?', choices: ['La quiche lorraine', 'La fondue savoyarde', 'Le cassoulet'], answer: 'La quiche lorraine', explanation: 'La quiche lorraine est une spécialité de Lorraine.' },
+      "cards": [
+        {
+          "title": "thaïlandais",
+          "text": "la nationalité masculine liée à la Thaïlande",
+          "tone": "lilac"
+        },
+        {
+          "title": "marocaine",
+          "text": "la nationalité féminine liée au Maroc",
+          "tone": "peach"
+        },
+        {
+          "title": "américain",
+          "text": "la nationalité masculine liée aux États-Unis",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 24 désigne précisément la nationalité masculine liée à la Thaïlande ?",
+          "choices": [
+            "thaïlandais",
+            "marocaine",
+            "américain"
+          ],
+          "answer": "thaïlandais",
+          "explanation": "? thaïlandais ? correspond ? ? la nationalité masculine liée à la Thaïlande ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: la nationalité féminine liée au Maroc.",
+          "answer": "marocaine",
+          "explanation": "Le terme correspondant est « marocaine »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 24, associez la définition « la nationalité masculine liée aux États-Unis » au bon terme.",
+          "choices": [
+            "américain",
+            "thaïlandais",
+            "allemande"
+          ],
+          "answer": "américain",
+          "explanation": "? américain ? correspond ? ? la nationalité masculine liée aux États-Unis ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour la nationalité féminine liée à l’Allemagne.",
+          "answer": "allemande",
+          "explanation": "Le terme exact est « allemande »."
+        }
+      ]
     },
     {
-      id: 'payment',
-      title: 'Les moyens de paiement',
-      sourcePages: '68–71',
-      goal: 'Nommer les moyens de paiement et demander un prix.',
-      explanation: [
-        'On peut payer avec une carte bancaire, un chèque, des pièces ou des billets.',
-        'Pour demander le prix, on dit « Ça coûte combien ? » ou « Je vous dois combien ? » ; le montant peut être donné en euros.',
-        'Le pourboire est un supplément facultatif laissé selon l’appréciation du client.',
+      "id": "page-25",
+      "title": "Pays et nationalités · Entraînement · page d’exercices",
+      "sourcePages": "25",
+      "legacyProgressIds": [
+        "nationality"
       ],
-      cards: [
-        { title: 'une carte bancaire', text: 'Pour payer par carte.', tone: 'lilac' },
-        { title: 'une pièce · un billet', text: 'De la monnaie en espèces.', tone: 'peach' },
-        { title: 'Combien ça coûte ?', text: 'Une question sur le prix.', tone: 'mint' },
+      "goal": "Identifier « japonaise », « Russie » et « espagnole » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 25: « japonaise » est présenté comme la nationalité féminine de Yumiko.",
+        "Le vocabulaire de la page distingue aussi « Russie » (le pays associé à la nationalité russe) et « espagnole » (la nationalité féminine liée à l’Espagne).",
+        "Pour réutiliser cette page, mémorisez « italienne »: la nationalité féminine liée à l’Italie."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Quel moyen de paiement permet de régler par carte ?', choices: ['Une carte bancaire', 'Une pièce', 'Un billet'], answer: 'Une carte bancaire', explanation: 'La carte bancaire permet de payer par carte.' },
-        { type: 'text', prompt: 'Complétez la question : Ça coûte ___ ?', answer: 'combien', explanation: 'On demande le prix avec « Ça coûte combien ? ».' },
-        { type: 'choice', prompt: 'Quelle monnaie est citée pour indiquer un prix ?', choices: ['L’euro', 'Le dollar canadien', 'Le yen'], answer: 'L’euro', explanation: 'Les montants de la fiche sont donnés en euros.' },
+      "cards": [
+        {
+          "title": "japonaise",
+          "text": "la nationalité féminine de Yumiko",
+          "tone": "lilac"
+        },
+        {
+          "title": "Russie",
+          "text": "le pays associé à la nationalité russe",
+          "tone": "peach"
+        },
+        {
+          "title": "espagnole",
+          "text": "la nationalité féminine liée à l’Espagne",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 25, lequel correspond à cette définition : la nationalité féminine de Yumiko ?",
+          "choices": [
+            "japonaise",
+            "Russie",
+            "italienne"
+          ],
+          "answer": "japonaise",
+          "explanation": "? japonaise ? correspond ? ? la nationalité féminine de Yumiko ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 25: « le pays associé à la nationalité russe » → ___.",
+          "answer": "Russie",
+          "explanation": "Il faut écrire « Russie »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 25 est associé à la définition « la nationalité féminine liée à l’Espagne » ?",
+          "choices": [
+            "espagnole",
+            "japonaise",
+            "Russie"
+          ],
+          "answer": "espagnole",
+          "explanation": "? espagnole ? correspond ? ? la nationalité féminine liée à l’Espagne ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « la nationalité féminine liée à l’Italie ».",
+          "answer": "italienne",
+          "explanation": "« italienne » désigne « la nationalité féminine liée à l’Italie »."
+        }
+      ]
     },
     {
-      id: 'directions',
-      title: 'La ville et les directions',
-      sourcePages: '72–75',
-      goal: 'Comprendre une adresse et suivre des indications simples.',
-      explanation: [
-        'Une adresse peut contenir un numéro, un nom de rue et une ville. La gare, la place et les rues sont des repères en ville.',
-        'Pour indiquer un trajet, on peut dire « marchez tout droit », « tournez à gauche » ou « tournez à droite ».',
+      "id": "page-26",
+      "title": "Ville et adresse · Découverte · page de leçon",
+      "sourcePages": "26",
+      "legacyProgressIds": [
+        "addresses"
       ],
-      cards: [
-        { title: 'tout droit', text: 'Continuer dans la même direction.', tone: 'lilac' },
-        { title: 'à gauche', text: 'Direction du côté gauche.', tone: 'peach' },
-        { title: 'à droite', text: 'Direction du côté droit.', tone: 'mint' },
+      "goal": "Identifier « à Paris », « en Espagne » et « au Japon » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 26: « à Paris » est présenté comme la façon d’indiquer une ville habitée.",
+        "Le vocabulaire de la page distingue aussi « en Espagne » (la préposition devant le nom de pays féminin) et « au Japon » (la préposition devant le nom de pays masculin).",
+        "Pour réutiliser cette page, mémorisez « adresse »: un lieu indiqué par rue, numéro et ville."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Quelle indication demande de continuer sans tourner ?', choices: ['Tout droit', 'À gauche', 'À droite'], answer: 'Tout droit', explanation: '« Tout droit » signifie continuer dans la même direction.' },
-        { type: 'text', prompt: 'Complétez : Pour changer de direction de ce côté, tournez à ___.', answer: 'gauche', explanation: '« À gauche » indique le côté gauche.' },
-        { type: 'choice', prompt: 'Quelle indication demande de tourner du côté opposé à gauche ?', choices: ['À droite', 'Tout droit', 'À gauche'], answer: 'À droite', explanation: 'À droite est la direction opposée à gauche.' },
+      "cards": [
+        {
+          "title": "à Paris",
+          "text": "la façon d’indiquer une ville habitée",
+          "tone": "lilac"
+        },
+        {
+          "title": "en Espagne",
+          "text": "la préposition devant le nom de pays féminin",
+          "tone": "peach"
+        },
+        {
+          "title": "au Japon",
+          "text": "la préposition devant le nom de pays masculin",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 26 désigne précisément la façon d’indiquer une ville habitée ?",
+          "choices": [
+            "à Paris",
+            "en Espagne",
+            "au Japon"
+          ],
+          "answer": "à Paris",
+          "explanation": "? à Paris ? correspond ? ? la façon d’indiquer une ville habitée ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: la préposition devant le nom de pays féminin.",
+          "answer": "en Espagne",
+          "explanation": "Le terme correspondant est « en Espagne »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 26, associez la définition « la préposition devant le nom de pays masculin » au bon terme.",
+          "choices": [
+            "au Japon",
+            "à Paris",
+            "adresse"
+          ],
+          "answer": "au Japon",
+          "explanation": "? au Japon ? correspond ? ? la préposition devant le nom de pays masculin ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour un lieu indiqué par rue, numéro et ville.",
+          "answer": "adresse",
+          "explanation": "Le terme exact est « adresse »."
+        }
+      ]
     },
     {
-      id: 'transport',
-      title: 'Les transports',
-      sourcePages: '76–81',
-      goal: 'Nommer les transports et repérer des informations sur un trajet.',
-      explanation: [
-        'On peut prendre le bus, le tramway, le métro ou le train. À la gare, on consulte le billet, la voie, l’heure de départ et l’heure d’arrivée.',
-        'Un ticket peut être composté avant l’accès au transport ; un arrêt est un lieu où le bus s’arrête.',
+      "id": "page-27",
+      "title": "Ville et adresse · Entraînement · page d’exercices",
+      "sourcePages": "27",
+      "legacyProgressIds": [
+        "addresses"
       ],
-      cards: [
-        { title: 'un train · une voie', text: 'Le train part d’une voie.', tone: 'lilac' },
-        { title: 'un arrêt de bus', text: 'Un lieu où le bus s’arrête.', tone: 'peach' },
-        { title: 'un billet', text: 'Un titre de transport.', tone: 'mint' },
+      "goal": "Identifier « Porto », « Portugal » et « Toulouse » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 27: « Porto » est présenté comme la ville proposée après Lisbonne dans le dialogue.",
+        "Le vocabulaire de la page distingue aussi « Portugal » (le pays introduit par « au ») et « Toulouse » (une ville indiquée dans une adresse).",
+        "Pour réutiliser cette page, mémorisez « 75017 »: un code postal parisien de l’exemple."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Quel transport part d’une voie en gare ?', choices: ['Le train', 'Le vélo', 'Le bateau'], answer: 'Le train', explanation: 'Le train part d’une voie en gare.' },
-        { type: 'choice', prompt: 'Où le bus s’arrête-t-il pour prendre des voyageurs ?', choices: ['À un arrêt', 'À une entrée de restaurant', 'Dans une boulangerie'], answer: 'À un arrêt', explanation: 'L’arrêt est le lieu où le bus s’arrête.' },
-        { type: 'choice', prompt: 'Quel moyen de transport peut circuler sur des rails en ville ?', choices: ['Le tramway', 'Le vélo', 'La voiture'], answer: 'Le tramway', explanation: 'Le tramway est un transport sur rails présenté dans la fiche.' },
+      "cards": [
+        {
+          "title": "Porto",
+          "text": "la ville proposée après Lisbonne dans le dialogue",
+          "tone": "lilac"
+        },
+        {
+          "title": "Portugal",
+          "text": "le pays introduit par « au »",
+          "tone": "peach"
+        },
+        {
+          "title": "Toulouse",
+          "text": "une ville indiquée dans une adresse",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 27, lequel correspond à cette définition : la ville proposée après Lisbonne dans le dialogue ?",
+          "choices": [
+            "Porto",
+            "Portugal",
+            "75017"
+          ],
+          "answer": "Porto",
+          "explanation": "? Porto ? correspond ? ? la ville proposée après Lisbonne dans le dialogue ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 27: « le pays introduit par « au » » → ___.",
+          "answer": "Portugal",
+          "explanation": "Il faut écrire « Portugal »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 27 est associé à la définition « une ville indiquée dans une adresse » ?",
+          "choices": [
+            "Toulouse",
+            "Porto",
+            "Portugal"
+          ],
+          "answer": "Toulouse",
+          "explanation": "? Toulouse ? correspond ? ? une ville indiquée dans une adresse ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « un code postal parisien de l’exemple ».",
+          "answer": "75017",
+          "explanation": "« 75017 » désigne « un code postal parisien de l’exemple »."
+        }
+      ]
     },
     {
-      id: 'shops',
-      title: 'Les petits commerces',
-      sourcePages: '82–83',
-      goal: 'Choisir un commerce selon son besoin.',
-      explanation: [
-        'À la librairie-papeterie, on cherche un livre ou un agenda. Pour des médicaments, on va à la pharmacie.',
-        'Les commerces ont des fonctions différentes : boulangerie pour le pain, pharmacie pour les médicaments, librairie pour les livres.',
+      "id": "page-28",
+      "title": "Ville et adresse · Découverte · page de leçon",
+      "sourcePages": "28",
+      "legacyProgressIds": [
+        "addresses"
       ],
-      cards: [
-        { title: 'la librairie-papeterie', text: 'Livres et fournitures.', tone: 'lilac' },
-        { title: 'la boulangerie', text: 'Pain et viennoiseries.', tone: 'peach' },
-        { title: 'la pharmacie', text: 'Médicaments et produits de santé.', tone: 'mint' },
+      "goal": "Identifier « rez-de-chaussée », « premier étage » et « centre-ville » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 28: « rez-de-chaussée » est présenté comme le niveau au bas de l’immeuble.",
+        "Le vocabulaire de la page distingue aussi « premier étage » (le niveau au-dessus du rez-de-chaussée) et « centre-ville » (la partie centrale de la ville).",
+        "Pour réutiliser cette page, mémorisez « banlieue »: la zone autour de la ville-centre."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Où achète-t-on un agenda ?', choices: ['À la librairie-papeterie', 'À la pharmacie', 'À la gare'], answer: 'À la librairie-papeterie', explanation: 'Un agenda se vend à la librairie-papeterie.' },
-        { type: 'choice', prompt: 'Où va-t-on pour acheter des médicaments ?', choices: ['À la pharmacie', 'À la boulangerie', 'Au marché'], answer: 'À la pharmacie', explanation: 'On achète les médicaments à la pharmacie.' },
-        { type: 'choice', prompt: 'Dans quel commerce achète-t-on du pain ?', choices: ['À la boulangerie', 'À la librairie-papeterie', 'À la pharmacie'], answer: 'À la boulangerie', explanation: 'La boulangerie vend du pain.' },
+      "cards": [
+        {
+          "title": "rez-de-chaussée",
+          "text": "le niveau au bas de l’immeuble",
+          "tone": "lilac"
+        },
+        {
+          "title": "premier étage",
+          "text": "le niveau au-dessus du rez-de-chaussée",
+          "tone": "peach"
+        },
+        {
+          "title": "centre-ville",
+          "text": "la partie centrale de la ville",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 28 désigne précisément le niveau au bas de l’immeuble ?",
+          "choices": [
+            "rez-de-chaussée",
+            "premier étage",
+            "centre-ville"
+          ],
+          "answer": "rez-de-chaussée",
+          "explanation": "? rez-de-chaussée ? correspond ? ? le niveau au bas de l’immeuble ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: le niveau au-dessus du rez-de-chaussée.",
+          "answer": "premier étage",
+          "explanation": "Le terme correspondant est « premier étage »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 28, associez la définition « la partie centrale de la ville » au bon terme.",
+          "choices": [
+            "centre-ville",
+            "rez-de-chaussée",
+            "banlieue"
+          ],
+          "answer": "centre-ville",
+          "explanation": "? centre-ville ? correspond ? ? la partie centrale de la ville ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour la zone autour de la ville-centre.",
+          "answer": "banlieue",
+          "explanation": "Le terme exact est « banlieue »."
+        }
+      ]
     },
     {
-      id: 'appearance',
-      title: 'La description physique',
-      sourcePages: '84–87',
-      goal: 'Décrire des traits du visage, les cheveux et la silhouette.',
-      explanation: [
-        'Pour décrire le visage, on nomme les yeux, les cheveux, le nez, la bouche, les dents, le menton et le cou.',
-        'On peut préciser la taille ou l’apparence : grand, petit, mince. Les cheveux peuvent être blonds, bruns, noirs ou roux.',
+      "id": "page-29",
+      "title": "Ville et adresse · Entraînement · page d’exercices",
+      "sourcePages": "29",
+      "legacyProgressIds": [
+        "addresses"
       ],
-      cards: [
-        { title: 'les yeux · le nez', text: 'Des parties du visage.', tone: 'lilac' },
-        { title: 'les cheveux blonds', text: 'Une couleur de cheveux.', tone: 'peach' },
-        { title: 'grand · mince', text: 'Des mots pour décrire la silhouette.', tone: 'mint' },
+      "goal": "Identifier « deux étages », « immeuble » et « centre-ville » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 29: « deux étages » est présenté comme le nombre d’étages de la maison décrite.",
+        "Le vocabulaire de la page distingue aussi « immeuble » (un bâtiment collectif d’habitation) et « centre-ville » (le lieu opposé à la banlieue dans les descriptions).",
+        "Pour réutiliser cette page, mémorisez « maison »: un type de logement décrit dans les activités."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Quel mot décrit une couleur de cheveux ?', choices: ['Blond', 'Mince', 'Grand'], answer: 'Blond', explanation: '« Blond » peut décrire la couleur des cheveux.' },
-        { type: 'choice', prompt: 'Quelle partie du corps fait partie du visage ?', choices: ['Le menton', 'Le genou', 'Le pied'], answer: 'Le menton', explanation: 'Le menton est une partie du visage.' },
-        { type: 'choice', prompt: 'Comment décrit-on des cheveux de couleur rousse ?', choices: ['Roux', 'Mince', 'Grand'], answer: 'Roux', explanation: '« Roux » décrit une couleur de cheveux.' },
+      "cards": [
+        {
+          "title": "deux étages",
+          "text": "le nombre d’étages de la maison décrite",
+          "tone": "lilac"
+        },
+        {
+          "title": "immeuble",
+          "text": "un bâtiment collectif d’habitation",
+          "tone": "peach"
+        },
+        {
+          "title": "centre-ville",
+          "text": "le lieu opposé à la banlieue dans les descriptions",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 29, lequel correspond à cette définition : le nombre d’étages de la maison décrite ?",
+          "choices": [
+            "deux étages",
+            "immeuble",
+            "maison"
+          ],
+          "answer": "deux étages",
+          "explanation": "? deux étages ? correspond ? ? le nombre d’étages de la maison décrite ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 29: « un bâtiment collectif d’habitation » → ___.",
+          "answer": "immeuble",
+          "explanation": "Il faut écrire « immeuble »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 29 est associé à la définition « le lieu opposé à la banlieue dans les descriptions » ?",
+          "choices": [
+            "centre-ville",
+            "deux étages",
+            "immeuble"
+          ],
+          "answer": "centre-ville",
+          "explanation": "? centre-ville ? correspond ? ? le lieu opposé à la banlieue dans les descriptions ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « un type de logement décrit dans les activités ».",
+          "answer": "maison",
+          "explanation": "« maison » désigne « un type de logement décrit dans les activités »."
+        }
+      ]
     },
     {
-      id: 'clothing',
-      title: 'Les vêtements',
-      sourcePages: '88–91',
-      goal: 'Nommer des vêtements, des sous-vêtements et des accessoires.',
-      explanation: [
-        'Parmi les vêtements : une chemise, une jupe, une robe, une veste, un pantalon, un pull et un manteau.',
-        'Un slip, une culotte et des chaussettes sont des sous-vêtements ; une cravate ou un chapeau est un accessoire.',
+      "id": "page-30",
+      "title": "Téléphone et courriel · Découverte · page de leçon",
+      "sourcePages": "30",
+      "legacyProgressIds": [
+        "contacts"
       ],
-      cards: [
-        { title: 'une chemise · une veste', text: 'Des vêtements.', tone: 'lilac' },
-        { title: 'un pantalon · un pull', text: 'Des vêtements pour le quotidien.', tone: 'peach' },
-        { title: 'une cravate', text: 'Un accessoire.', tone: 'mint' },
+      "goal": "Identifier « portable », « fixe » et « 32 » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 30: « portable » est présenté comme le téléphone mobile.",
+        "Le vocabulaire de la page distingue aussi « fixe » (le téléphone non mobile) et « 32 » (l’indicatif téléphonique de la Belgique).",
+        "Pour réutiliser cette page, mémorisez « Bruxelles »: la ville belge du dialogue."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Quel mot désigne un accessoire ?', choices: ['Une cravate', 'Un slip', 'Un pull'], answer: 'Une cravate', explanation: 'La cravate est un accessoire.' },
-        { type: 'choice', prompt: 'Quel vêtement porte-t-on généralement sur une chemise quand il fait froid ?', choices: ['Un manteau', 'Une fourchette', 'Un oreiller'], answer: 'Un manteau', explanation: 'Le manteau est un vêtement porté pour se protéger du froid.' },
-        { type: 'choice', prompt: 'Lequel est un sous-vêtement ?', choices: ['Une culotte', 'Une veste', 'Un chapeau'], answer: 'Une culotte', explanation: 'La culotte est un sous-vêtement.' },
+      "cards": [
+        {
+          "title": "portable",
+          "text": "le téléphone mobile",
+          "tone": "lilac"
+        },
+        {
+          "title": "fixe",
+          "text": "le téléphone non mobile",
+          "tone": "peach"
+        },
+        {
+          "title": "32",
+          "text": "l’indicatif téléphonique de la Belgique",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 30 désigne précisément le téléphone mobile ?",
+          "choices": [
+            "portable",
+            "fixe",
+            "32"
+          ],
+          "answer": "portable",
+          "explanation": "? portable ? correspond ? ? le téléphone mobile ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: le téléphone non mobile.",
+          "answer": "fixe",
+          "explanation": "Le terme correspondant est « fixe »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 30, associez la définition « l’indicatif téléphonique de la Belgique » au bon terme.",
+          "choices": [
+            "32",
+            "portable",
+            "Bruxelles"
+          ],
+          "answer": "32",
+          "explanation": "? 32 ? correspond ? ? l’indicatif téléphonique de la Belgique ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour la ville belge du dialogue.",
+          "answer": "Bruxelles",
+          "explanation": "Le terme exact est « Bruxelles »."
+        }
+      ]
     },
     {
-      id: 'health',
-      title: 'La santé',
-      sourcePages: '92–95',
-      goal: 'Nommer quelques parties du corps, symptômes et produits de santé.',
-      explanation: [
-        'Pour parler d’une douleur, on peut dire « J’ai mal à la tête », « au ventre » ou « à la jambe ».',
-        'À la pharmacie, on trouve des médicaments, des comprimés, du sirop et des pastilles. Le médecin peut rédiger une ordonnance.',
+      "id": "page-31",
+      "title": "Téléphone et courriel · Entraînement · page d’exercices",
+      "sourcePages": "31",
+      "legacyProgressIds": [
+        "contacts"
       ],
-      cards: [
-        { title: 'la tête · le ventre', text: 'Des parties du corps.', tone: 'lilac' },
-        { title: 'J’ai mal à…', text: 'Pour exprimer une douleur.', tone: 'peach' },
-        { title: 'du sirop · des comprimés', text: 'Des produits de santé.', tone: 'mint' },
+      "goal": "Identifier « 06 », « 514 » et « Malika » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 31: « 06 » est présenté comme le début d’un numéro français de portable dans l’activité.",
+        "Le vocabulaire de la page distingue aussi « 514 » (le début d’un numéro canadien proposé) et « Malika » (une personne à relier à un numéro).",
+        "Pour réutiliser cette page, mémorisez « lire »: l’action demandée avec les numéros."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Quel produit peut-on trouver à la pharmacie ?', choices: ['Du sirop', 'Un billet de train', 'Un croissant'], answer: 'Du sirop', explanation: 'Le sirop est un produit de santé vendu en pharmacie.' },
-        { type: 'text', prompt: 'Complétez : J’ai mal à la ___.', answer: 'tête', explanation: '« J’ai mal à la tête » exprime une douleur à la tête.' },
-        { type: 'choice', prompt: 'Quel document peut-on présenter à la pharmacie pour obtenir un traitement ?', choices: ['Une ordonnance', 'Un menu', 'Un billet de train'], answer: 'Une ordonnance', explanation: 'Le médecin peut rédiger une ordonnance pour les médicaments.' },
+      "cards": [
+        {
+          "title": "06",
+          "text": "le début d’un numéro français de portable dans l’activité",
+          "tone": "lilac"
+        },
+        {
+          "title": "514",
+          "text": "le début d’un numéro canadien proposé",
+          "tone": "peach"
+        },
+        {
+          "title": "Malika",
+          "text": "une personne à relier à un numéro",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 31, lequel correspond à cette définition : le début d’un numéro français de portable dans l’activité ?",
+          "choices": [
+            "06",
+            "514",
+            "lire"
+          ],
+          "answer": "06",
+          "explanation": "? 06 ? correspond ? ? le début d’un numéro français de portable dans l’activité ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 31: « le début d’un numéro canadien proposé » → ___.",
+          "answer": "514",
+          "explanation": "Il faut écrire « 514 »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 31 est associé à la définition « une personne à relier à un numéro » ?",
+          "choices": [
+            "Malika",
+            "06",
+            "514"
+          ],
+          "answer": "Malika",
+          "explanation": "? Malika ? correspond ? ? une personne à relier à un numéro ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « l’action demandée avec les numéros ».",
+          "answer": "lire",
+          "explanation": "« lire » désigne « l’action demandée avec les numéros »."
+        }
+      ]
     },
     {
-      id: 'emotions',
-      title: 'Les émotions',
-      sourcePages: '96–97',
-      goal: 'Exprimer un état ou un sentiment simple.',
-      explanation: [
-        'Pour exprimer un sentiment, on peut dire « Je suis heureux », « Je suis triste », « Je suis content » ou « Je suis en colère ».',
-        'Pour parler de température ressentie, on dit « J’ai chaud » ou « J’ai froid ».',
+      "id": "page-32",
+      "title": "Téléphone et courriel · Découverte · page de leçon",
+      "sourcePages": "32",
+      "legacyProgressIds": [
+        "contacts"
       ],
-      cards: [
-        { title: 'heureux · content', text: 'Des états positifs.', tone: 'lilac' },
-        { title: 'triste', text: 'Un sentiment de peine.', tone: 'peach' },
-        { title: 'J’ai froid.', text: 'Une sensation de température.', tone: 'mint' },
+      "goal": "Identifier « arobase », « point » et « tiret du bas » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 32: « arobase » est présenté comme la façon de lire le signe @.",
+        "Le vocabulaire de la page distingue aussi « point » (la façon de lire le signe .) et « tiret du bas » (la façon de lire le signe _).",
+        "Pour réutiliser cette page, mémorisez « courriel »: un autre nom pour une adresse électronique."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Quelle phrase exprime une sensation de température ?', choices: ['J’ai froid.', 'Je suis une gare.', 'Je m’appelle froid.'], answer: 'J’ai froid.', explanation: 'On dit « J’ai froid » pour exprimer cette sensation.' },
-        { type: 'choice', prompt: 'Quel mot exprime un sentiment positif ?', choices: ['Heureux', 'En colère', 'Triste'], answer: 'Heureux', explanation: '« Heureux » exprime un état positif.' },
-        { type: 'choice', prompt: 'Quel mot exprime un sentiment de peine ?', choices: ['Triste', 'Content', 'Heureux'], answer: 'Triste', explanation: '« Triste » exprime un sentiment de peine.' },
+      "cards": [
+        {
+          "title": "arobase",
+          "text": "la façon de lire le signe @",
+          "tone": "lilac"
+        },
+        {
+          "title": "point",
+          "text": "la façon de lire le signe .",
+          "tone": "peach"
+        },
+        {
+          "title": "tiret du bas",
+          "text": "la façon de lire le signe _",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 32 désigne précisément la façon de lire le signe @ ?",
+          "choices": [
+            "arobase",
+            "point",
+            "tiret du bas"
+          ],
+          "answer": "arobase",
+          "explanation": "? arobase ? correspond ? ? la façon de lire le signe @ ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: la façon de lire le signe ..",
+          "answer": "point",
+          "explanation": "Le terme correspondant est « point »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 32, associez la définition « la façon de lire le signe _ » au bon terme.",
+          "choices": [
+            "tiret du bas",
+            "arobase",
+            "courriel"
+          ],
+          "answer": "tiret du bas",
+          "explanation": "? tiret du bas ? correspond ? ? la façon de lire le signe _ ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour un autre nom pour une adresse électronique.",
+          "answer": "courriel",
+          "explanation": "Le terme exact est « courriel »."
+        }
+      ]
     },
     {
-      id: 'preferences',
-      title: 'Les goûts et les préférences',
-      sourcePages: '98–99',
-      goal: 'Dire ce que l’on aime, préfère ou n’aime pas.',
-      explanation: [
-        'Pour exprimer ses goûts, on dit « J’aime… », « J’aime beaucoup… » ou « J’adore… ».',
-        'Pour exprimer un avis négatif ou une préférence, on peut dire « Je n’aime pas… », « Je déteste… » ou « Je préfère… ».',
-        'Pour parler du caractère, la fiche emploie aussi des adjectifs comme drôle et sympathique.',
+      "id": "page-33",
+      "title": "Téléphone et courriel · Entraînement · page d’exercices",
+      "sourcePages": "33",
+      "legacyProgressIds": [
+        "contacts"
       ],
-      cards: [
-        { title: 'J’aime…', text: 'Exprimer un goût positif.', tone: 'lilac' },
-        { title: 'Je préfère…', text: 'Choisir une option plutôt qu’une autre.', tone: 'peach' },
-        { title: 'Je déteste…', text: 'Exprimer un goût très négatif.', tone: 'mint' },
+      "goal": "Identifier « tiret du haut », « tiret du bas » et « adresse mail » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 33: « tiret du haut » est présenté comme le nom donné au signe -.",
+        "Le vocabulaire de la page distingue aussi « tiret du bas » (le nom donné au signe _) et « adresse mail » (une information demandée dans un dialogue).",
+        "Pour réutiliser cette page, mémorisez « Lucas »: le prénom utilisé dans l’adresse d’exemple."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Quelle phrase exprime un goût très positif ?', choices: ['J’adore la pizza.', 'Je déteste la pizza.', 'Je n’aime pas la pizza.'], answer: 'J’adore la pizza.', explanation: '« J’adore » exprime un goût très positif.' },
-        { type: 'text', prompt: 'Complétez : Je ___ le thé au café.', answer: 'préfère', explanation: '« Je préfère… » exprime un choix entre deux possibilités.' },
-        { type: 'choice', prompt: 'Quelle phrase exprime un goût négatif ?', choices: ['Je n’aime pas les légumes.', 'J’adore les légumes.', 'J’aime beaucoup les légumes.'], answer: 'Je n’aime pas les légumes.', explanation: '« Je n’aime pas… » exprime un goût négatif.' },
+      "cards": [
+        {
+          "title": "tiret du haut",
+          "text": "le nom donné au signe -",
+          "tone": "lilac"
+        },
+        {
+          "title": "tiret du bas",
+          "text": "le nom donné au signe _",
+          "tone": "peach"
+        },
+        {
+          "title": "adresse mail",
+          "text": "une information demandée dans un dialogue",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 33, lequel correspond à cette définition : le nom donné au signe - ?",
+          "choices": [
+            "tiret du haut",
+            "tiret du bas",
+            "Lucas"
+          ],
+          "answer": "tiret du haut",
+          "explanation": "? tiret du haut ? correspond ? ? le nom donné au signe - ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 33: « le nom donné au signe _ » → ___.",
+          "answer": "tiret du bas",
+          "explanation": "Il faut écrire « tiret du bas »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 33 est associé à la définition « une information demandée dans un dialogue » ?",
+          "choices": [
+            "adresse mail",
+            "tiret du haut",
+            "tiret du bas"
+          ],
+          "answer": "adresse mail",
+          "explanation": "? adresse mail ? correspond ? ? une information demandée dans un dialogue ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « le prénom utilisé dans l’adresse d’exemple ».",
+          "answer": "Lucas",
+          "explanation": "« Lucas » désigne « le prénom utilisé dans l’adresse d’exemple »."
+        }
+      ]
     },
     {
-      id: 'housing',
-      title: 'Le logement',
-      sourcePages: '100–103',
-      goal: 'Nommer les pièces et les espaces d’un logement.',
-      explanation: [
-        'Un logement peut comprendre une chambre, un salon, une salle à manger, une cuisine et une salle de bains.',
-        'Une maison peut aussi avoir un jardin ou un garage ; un appartement se trouve souvent dans un immeuble.',
+      "id": "page-34",
+      "title": "Les professions · Découverte · page de leçon",
+      "sourcePages": "34",
+      "legacyProgressIds": [
+        "professions"
       ],
-      cards: [
-        { title: 'une chambre · un salon', text: 'Des pièces du logement.', tone: 'lilac' },
-        { title: 'une salle de bains', text: 'Une pièce pour se laver.', tone: 'peach' },
-        { title: 'un jardin · un garage', text: 'Des espaces possibles autour ou dans une maison.', tone: 'mint' },
+      "goal": "Identifier « médecin », « avocate » et « facteur » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 34: « médecin » est présenté comme un métier de santé.",
+        "Le vocabulaire de la page distingue aussi « avocate » (la forme féminine du métier avocat) et « facteur » (la personne qui distribue le courrier).",
+        "Pour réutiliser cette page, mémorisez « serveuse »: la forme féminine de serveur."
       ],
-      questions: [
-        { type: 'choice', prompt: 'Dans quelle pièce trouve-t-on généralement un lit ?', choices: ['Dans une chambre', 'Dans un garage', 'Dans un jardin'], answer: 'Dans une chambre', explanation: 'La chambre est la pièce où l’on dort.' },
-        { type: 'choice', prompt: 'Quel espace peut servir à garer une voiture ?', choices: ['Un garage', 'Une salle à manger', 'Une salle de bains'], answer: 'Un garage', explanation: 'Le garage sert notamment à garer une voiture.' },
-        { type: 'choice', prompt: 'Dans quelle pièce peut-on prendre un bain ou une douche ?', choices: ['Dans une salle de bains', 'Dans une chambre', 'Dans un garage'], answer: 'Dans une salle de bains', explanation: 'La salle de bains est la pièce où l’on se lave.' },
+      "cards": [
+        {
+          "title": "médecin",
+          "text": "un métier de santé",
+          "tone": "lilac"
+        },
+        {
+          "title": "avocate",
+          "text": "la forme féminine du métier avocat",
+          "tone": "peach"
+        },
+        {
+          "title": "facteur",
+          "text": "la personne qui distribue le courrier",
+          "tone": "mint"
+        }
       ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 34 désigne précisément un métier de santé ?",
+          "choices": [
+            "médecin",
+            "avocate",
+            "facteur"
+          ],
+          "answer": "médecin",
+          "explanation": "? médecin ? correspond ? ? un métier de santé ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: la forme féminine du métier avocat.",
+          "answer": "avocate",
+          "explanation": "Le terme correspondant est « avocate »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 34, associez la définition « la personne qui distribue le courrier » au bon terme.",
+          "choices": [
+            "facteur",
+            "médecin",
+            "serveuse"
+          ],
+          "answer": "facteur",
+          "explanation": "? facteur ? correspond ? ? la personne qui distribue le courrier ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour la forme féminine de serveur.",
+          "answer": "serveuse",
+          "explanation": "Le terme exact est « serveuse »."
+        }
+      ]
     },
+    {
+      "id": "page-35",
+      "title": "Les professions · Entraînement · page d’exercices",
+      "sourcePages": "35",
+      "legacyProgressIds": [
+        "professions"
+      ],
+      "goal": "Identifier « pompier », « infirmière » et « professeur » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 35: « pompier » est présenté comme un métier proposé pour Sébastien.",
+        "Le vocabulaire de la page distingue aussi « infirmière » (un métier féminin proposé pour Ayako) et « professeur » (un métier proposé pour Mohammed).",
+        "Pour réutiliser cette page, mémorisez « boulanger »: un métier proposé pour Simon."
+      ],
+      "cards": [
+        {
+          "title": "pompier",
+          "text": "un métier proposé pour Sébastien",
+          "tone": "lilac"
+        },
+        {
+          "title": "infirmière",
+          "text": "un métier féminin proposé pour Ayako",
+          "tone": "peach"
+        },
+        {
+          "title": "professeur",
+          "text": "un métier proposé pour Mohammed",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 35, lequel correspond à cette définition : un métier proposé pour Sébastien ?",
+          "choices": [
+            "pompier",
+            "infirmière",
+            "boulanger"
+          ],
+          "answer": "pompier",
+          "explanation": "? pompier ? correspond ? ? un métier proposé pour Sébastien ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 35: « un métier féminin proposé pour Ayako » → ___.",
+          "answer": "infirmière",
+          "explanation": "Il faut écrire « infirmière »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 35 est associé à la définition « un métier proposé pour Mohammed » ?",
+          "choices": [
+            "professeur",
+            "pompier",
+            "infirmière"
+          ],
+          "answer": "professeur",
+          "explanation": "? professeur ? correspond ? ? un métier proposé pour Mohammed ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « un métier proposé pour Simon ».",
+          "answer": "boulanger",
+          "explanation": "« boulanger » désigne « un métier proposé pour Simon »."
+        }
+      ]
+    },
+    {
+      "id": "page-36",
+      "title": "Les professions · Découverte · page de leçon",
+      "sourcePages": "36",
+      "legacyProgressIds": [
+        "professions"
+      ],
+      "goal": "Identifier « entreprise », « banque » et « métier » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 36: « entreprise » est présenté comme un lieu de travail cité dans le dialogue.",
+        "Le vocabulaire de la page distingue aussi « banque » (un lieu de travail représenté) et « métier » (un autre mot pour le travail professionnel).",
+        "Pour réutiliser cette page, mémorisez « profession »: un terme servant à demander l’activité professionnelle."
+      ],
+      "cards": [
+        {
+          "title": "entreprise",
+          "text": "un lieu de travail cité dans le dialogue",
+          "tone": "lilac"
+        },
+        {
+          "title": "banque",
+          "text": "un lieu de travail représenté",
+          "tone": "peach"
+        },
+        {
+          "title": "métier",
+          "text": "un autre mot pour le travail professionnel",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 36 désigne précisément un lieu de travail cité dans le dialogue ?",
+          "choices": [
+            "entreprise",
+            "banque",
+            "métier"
+          ],
+          "answer": "entreprise",
+          "explanation": "? entreprise ? correspond ? ? un lieu de travail cité dans le dialogue ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: un lieu de travail représenté.",
+          "answer": "banque",
+          "explanation": "Le terme correspondant est « banque »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 36, associez la définition « un autre mot pour le travail professionnel » au bon terme.",
+          "choices": [
+            "métier",
+            "entreprise",
+            "profession"
+          ],
+          "answer": "métier",
+          "explanation": "? métier ? correspond ? ? un autre mot pour le travail professionnel ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour un terme servant à demander l’activité professionnelle.",
+          "answer": "profession",
+          "explanation": "Le terme exact est « profession »."
+        }
+      ]
+    },
+    {
+      "id": "page-37",
+      "title": "Les professions · Entraînement · page d’exercices",
+      "sourcePages": "37",
+      "legacyProgressIds": [
+        "professions"
+      ],
+      "goal": "Identifier « usine », « hôpital » et « école » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 37: « usine » est présenté comme un lieu de travail associé à des ouvriers.",
+        "Le vocabulaire de la page distingue aussi « hôpital » (un lieu de travail pour médecins) et « école » (un lieu de travail pour professeurs).",
+        "Pour réutiliser cette page, mémorisez « pharmacie »: un lieu de travail pour pharmacien."
+      ],
+      "cards": [
+        {
+          "title": "usine",
+          "text": "un lieu de travail associé à des ouvriers",
+          "tone": "lilac"
+        },
+        {
+          "title": "hôpital",
+          "text": "un lieu de travail pour médecins",
+          "tone": "peach"
+        },
+        {
+          "title": "école",
+          "text": "un lieu de travail pour professeurs",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 37, lequel correspond à cette définition : un lieu de travail associé à des ouvriers ?",
+          "choices": [
+            "usine",
+            "hôpital",
+            "pharmacie"
+          ],
+          "answer": "usine",
+          "explanation": "? usine ? correspond ? ? un lieu de travail associé à des ouvriers ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 37: « un lieu de travail pour médecins » → ___.",
+          "answer": "hôpital",
+          "explanation": "Il faut écrire « hôpital »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 37 est associé à la définition « un lieu de travail pour professeurs » ?",
+          "choices": [
+            "école",
+            "usine",
+            "hôpital"
+          ],
+          "answer": "école",
+          "explanation": "? école ? correspond ? ? un lieu de travail pour professeurs ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « un lieu de travail pour pharmacien ».",
+          "answer": "pharmacie",
+          "explanation": "« pharmacie » désigne « un lieu de travail pour pharmacien »."
+        }
+      ]
+    },
+    {
+      "id": "page-38",
+      "title": "Activités et loisirs · Découverte · page de leçon",
+      "sourcePages": "38",
+      "legacyProgressIds": [
+        "activities"
+      ],
+      "goal": "Identifier « boxe », « badminton » et « yoga » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 38: « boxe » est présenté comme un sport pratiqué par la personne qui parle.",
+        "Le vocabulaire de la page distingue aussi « badminton » (un sport cité dans le dialogue) et « yoga » (le sport préféré de la personne interrogée).",
+        "Pour réutiliser cette page, mémorisez « natation »: un sport introduit avec « faire de la »."
+      ],
+      "cards": [
+        {
+          "title": "boxe",
+          "text": "un sport pratiqué par la personne qui parle",
+          "tone": "lilac"
+        },
+        {
+          "title": "badminton",
+          "text": "un sport cité dans le dialogue",
+          "tone": "peach"
+        },
+        {
+          "title": "yoga",
+          "text": "le sport préféré de la personne interrogée",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 38 désigne précisément un sport pratiqué par la personne qui parle ?",
+          "choices": [
+            "boxe",
+            "badminton",
+            "yoga"
+          ],
+          "answer": "boxe",
+          "explanation": "? boxe ? correspond ? ? un sport pratiqué par la personne qui parle ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: un sport cité dans le dialogue.",
+          "answer": "badminton",
+          "explanation": "Le terme correspondant est « badminton »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 38, associez la définition « le sport préféré de la personne interrogée » au bon terme.",
+          "choices": [
+            "yoga",
+            "boxe",
+            "natation"
+          ],
+          "answer": "yoga",
+          "explanation": "? yoga ? correspond ? ? le sport préféré de la personne interrogée ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour un sport introduit avec « faire de la ».",
+          "answer": "natation",
+          "explanation": "Le terme exact est « natation »."
+        }
+      ]
+    },
+    {
+      "id": "page-39",
+      "title": "Activités et loisirs · Entraînement · page d’exercices",
+      "sourcePages": "39",
+      "legacyProgressIds": [
+        "activities"
+      ],
+      "goal": "Identifier « danse », « badminton » et « patinage » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 39: « danse » est présenté comme un des noms de sport à retrouver.",
+        "Le vocabulaire de la page distingue aussi « badminton » (un sport présent dans la grille) et « patinage » (un sport de la grille).",
+        "Pour réutiliser cette page, mémorisez « vélo »: un moyen d’activité cité dans l’exercice."
+      ],
+      "cards": [
+        {
+          "title": "danse",
+          "text": "un des noms de sport à retrouver",
+          "tone": "lilac"
+        },
+        {
+          "title": "badminton",
+          "text": "un sport présent dans la grille",
+          "tone": "peach"
+        },
+        {
+          "title": "patinage",
+          "text": "un sport de la grille",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 39, lequel correspond à cette définition : un des noms de sport à retrouver ?",
+          "choices": [
+            "danse",
+            "badminton",
+            "vélo"
+          ],
+          "answer": "danse",
+          "explanation": "? danse ? correspond ? ? un des noms de sport à retrouver ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 39: « un sport présent dans la grille » → ___.",
+          "answer": "badminton",
+          "explanation": "Il faut écrire « badminton »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 39 est associé à la définition « un sport de la grille » ?",
+          "choices": [
+            "patinage",
+            "danse",
+            "badminton"
+          ],
+          "answer": "patinage",
+          "explanation": "? patinage ? correspond ? ? un sport de la grille ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « un moyen d’activité cité dans l’exercice ».",
+          "answer": "vélo",
+          "explanation": "« vélo » désigne « un moyen d’activité cité dans l’exercice »."
+        }
+      ]
+    },
+    {
+      "id": "page-40",
+      "title": "Activités et loisirs · Découverte · page de leçon",
+      "sourcePages": "40",
+      "legacyProgressIds": [
+        "activities"
+      ],
+      "goal": "Identifier « batterie », « guitare » et « mots croisés » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 40: « batterie » est présenté comme un instrument de musique.",
+        "Le vocabulaire de la page distingue aussi « guitare » (un instrument aimé dans la leçon) et « mots croisés » (un jeu présenté dans les loisirs).",
+        "Pour réutiliser cette page, mémorisez « photographie »: une activité que l’on peut faire."
+      ],
+      "cards": [
+        {
+          "title": "batterie",
+          "text": "un instrument de musique",
+          "tone": "lilac"
+        },
+        {
+          "title": "guitare",
+          "text": "un instrument aimé dans la leçon",
+          "tone": "peach"
+        },
+        {
+          "title": "mots croisés",
+          "text": "un jeu présenté dans les loisirs",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 40 désigne précisément un instrument de musique ?",
+          "choices": [
+            "batterie",
+            "guitare",
+            "mots croisés"
+          ],
+          "answer": "batterie",
+          "explanation": "? batterie ? correspond ? ? un instrument de musique ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: un instrument aimé dans la leçon.",
+          "answer": "guitare",
+          "explanation": "Le terme correspondant est « guitare »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 40, associez la définition « un jeu présenté dans les loisirs » au bon terme.",
+          "choices": [
+            "mots croisés",
+            "batterie",
+            "photographie"
+          ],
+          "answer": "mots croisés",
+          "explanation": "? mots croisés ? correspond ? ? un jeu présenté dans les loisirs ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour une activité que l’on peut faire.",
+          "answer": "photographie",
+          "explanation": "Le terme exact est « photographie »."
+        }
+      ]
+    },
+    {
+      "id": "page-41",
+      "title": "Activités et loisirs · Entraînement · page d’exercices",
+      "sourcePages": "41",
+      "legacyProgressIds": [
+        "activities"
+      ],
+      "goal": "Identifier « chant », « cartes » et « lecture » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 41: « chant » est présenté comme une activité de loisir à compléter.",
+        "Le vocabulaire de la page distingue aussi « cartes » (un jeu mentionné dans les phrases) et « lecture » (une activité à exprimer avec aimer).",
+        "Pour réutiliser cette page, mémorisez « photo »: une activité dans les exemples personnels."
+      ],
+      "cards": [
+        {
+          "title": "chant",
+          "text": "une activité de loisir à compléter",
+          "tone": "lilac"
+        },
+        {
+          "title": "cartes",
+          "text": "un jeu mentionné dans les phrases",
+          "tone": "peach"
+        },
+        {
+          "title": "lecture",
+          "text": "une activité à exprimer avec aimer",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 41, lequel correspond à cette définition : une activité de loisir à compléter ?",
+          "choices": [
+            "chant",
+            "cartes",
+            "photo"
+          ],
+          "answer": "chant",
+          "explanation": "? chant ? correspond ? ? une activité de loisir à compléter ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 41: « un jeu mentionné dans les phrases » → ___.",
+          "answer": "cartes",
+          "explanation": "Il faut écrire « cartes »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 41 est associé à la définition « une activité à exprimer avec aimer » ?",
+          "choices": [
+            "lecture",
+            "chant",
+            "cartes"
+          ],
+          "answer": "lecture",
+          "explanation": "? lecture ? correspond ? ? une activité à exprimer avec aimer ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « une activité dans les exemples personnels ».",
+          "answer": "photo",
+          "explanation": "« photo » désigne « une activité dans les exemples personnels »."
+        }
+      ]
+    },
+    {
+      "id": "page-42",
+      "title": "La famille · Découverte · page de leçon",
+      "sourcePages": "42",
+      "legacyProgressIds": [
+        "family"
+      ],
+      "goal": "Identifier « Damien », « Mila » et « Laurent » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 42: « Damien » est présenté comme le frère de Léna.",
+        "Le vocabulaire de la page distingue aussi « Mila » (la petite sœur de Léna) et « Laurent » (le père de Léna).",
+        "Pour réutiliser cette page, mémorisez « Catherine »: la grand-mère de Léna."
+      ],
+      "cards": [
+        {
+          "title": "Damien",
+          "text": "le frère de Léna",
+          "tone": "lilac"
+        },
+        {
+          "title": "Mila",
+          "text": "la petite sœur de Léna",
+          "tone": "peach"
+        },
+        {
+          "title": "Laurent",
+          "text": "le père de Léna",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 42 désigne précisément le frère de Léna ?",
+          "choices": [
+            "Damien",
+            "Mila",
+            "Laurent"
+          ],
+          "answer": "Damien",
+          "explanation": "? Damien ? correspond ? ? le frère de Léna ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: la petite sœur de Léna.",
+          "answer": "Mila",
+          "explanation": "Le terme correspondant est « Mila »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 42, associez la définition « le père de Léna » au bon terme.",
+          "choices": [
+            "Laurent",
+            "Damien",
+            "Catherine"
+          ],
+          "answer": "Laurent",
+          "explanation": "? Laurent ? correspond ? ? le père de Léna ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour la grand-mère de Léna.",
+          "answer": "Catherine",
+          "explanation": "Le terme exact est « Catherine »."
+        }
+      ]
+    },
+    {
+      "id": "page-43",
+      "title": "La famille · Entraînement · page d’exercices",
+      "sourcePages": "43",
+      "legacyProgressIds": [
+        "family"
+      ],
+      "goal": "Identifier « une petite sœur », « un frère et une sœur » et « mariés » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 43: « une petite sœur » est présenté comme le lien familial de Mila avec Léna.",
+        "Le vocabulaire de la page distingue aussi « un frère et une sœur » (ce que le texte confirme au sujet des enfants de Léna) et « mariés » (l’état des parents de Léna).",
+        "Pour réutiliser cette page, mémorisez « trois enfants »: le nombre d’enfants des parents de Léna."
+      ],
+      "cards": [
+        {
+          "title": "une petite sœur",
+          "text": "le lien familial de Mila avec Léna",
+          "tone": "lilac"
+        },
+        {
+          "title": "un frère et une sœur",
+          "text": "ce que le texte confirme au sujet des enfants de Léna",
+          "tone": "peach"
+        },
+        {
+          "title": "mariés",
+          "text": "l’état des parents de Léna",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 43, lequel correspond à cette définition : le lien familial de Mila avec Léna ?",
+          "choices": [
+            "une petite sœur",
+            "un frère et une sœur",
+            "trois enfants"
+          ],
+          "answer": "une petite sœur",
+          "explanation": "? une petite sœur ? correspond ? ? le lien familial de Mila avec Léna ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 43: « ce que le texte confirme au sujet des enfants de Léna » → ___.",
+          "answer": "un frère et une sœur",
+          "explanation": "Il faut écrire « un frère et une sœur »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 43 est associé à la définition « l’état des parents de Léna » ?",
+          "choices": [
+            "mariés",
+            "une petite sœur",
+            "un frère et une sœur"
+          ],
+          "answer": "mariés",
+          "explanation": "? mariés ? correspond ? ? l’état des parents de Léna ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « le nombre d’enfants des parents de Léna ».",
+          "answer": "trois enfants",
+          "explanation": "« trois enfants » désigne « le nombre d’enfants des parents de Léna »."
+        }
+      ]
+    },
+    {
+      "id": "page-44",
+      "title": "La famille · Découverte · page de leçon",
+      "sourcePages": "44",
+      "legacyProgressIds": [
+        "family"
+      ],
+      "goal": "Identifier « mari », « femme » et « 18 mai 2007 » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 44: « mari » est présenté comme le rôle de papa dans le couple.",
+        "Le vocabulaire de la page distingue aussi « femme » (le rôle de maman dans le couple) et « 18 mai 2007 » (la date de naissance donnée).",
+        "Pour réutiliser cette page, mémorisez « décembre »: le dernier mois de l’année."
+      ],
+      "cards": [
+        {
+          "title": "mari",
+          "text": "le rôle de papa dans le couple",
+          "tone": "lilac"
+        },
+        {
+          "title": "femme",
+          "text": "le rôle de maman dans le couple",
+          "tone": "peach"
+        },
+        {
+          "title": "18 mai 2007",
+          "text": "la date de naissance donnée",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 44 désigne précisément le rôle de papa dans le couple ?",
+          "choices": [
+            "mari",
+            "femme",
+            "18 mai 2007"
+          ],
+          "answer": "mari",
+          "explanation": "? mari ? correspond ? ? le rôle de papa dans le couple ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: le rôle de maman dans le couple.",
+          "answer": "femme",
+          "explanation": "Le terme correspondant est « femme »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 44, associez la définition « la date de naissance donnée » au bon terme.",
+          "choices": [
+            "18 mai 2007",
+            "mari",
+            "décembre"
+          ],
+          "answer": "18 mai 2007",
+          "explanation": "? 18 mai 2007 ? correspond ? ? la date de naissance donnée ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour le dernier mois de l’année.",
+          "answer": "décembre",
+          "explanation": "Le terme exact est « décembre »."
+        }
+      ]
+    },
+    {
+      "id": "page-45",
+      "title": "La famille · Entraînement · page d’exercices",
+      "sourcePages": "45",
+      "legacyProgressIds": [
+        "family"
+      ],
+      "goal": "Identifier « mariés », « couple » et « fils » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 45: « mariés » est présenté comme l’état de Benoît et Anne dans la correction.",
+        "Le vocabulaire de la page distingue aussi « couple » (le lien de deux personnes mariées) et « fils » (un mot pour un enfant de sexe masculin).",
+        "Pour réutiliser cette page, mémorisez « mariage »: l’événement photographié."
+      ],
+      "cards": [
+        {
+          "title": "mariés",
+          "text": "l’état de Benoît et Anne dans la correction",
+          "tone": "lilac"
+        },
+        {
+          "title": "couple",
+          "text": "le lien de deux personnes mariées",
+          "tone": "peach"
+        },
+        {
+          "title": "fils",
+          "text": "un mot pour un enfant de sexe masculin",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 45, lequel correspond à cette définition : l’état de Benoît et Anne dans la correction ?",
+          "choices": [
+            "mariés",
+            "couple",
+            "mariage"
+          ],
+          "answer": "mariés",
+          "explanation": "? mariés ? correspond ? ? l’état de Benoît et Anne dans la correction ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 45: « le lien de deux personnes mariées » → ___.",
+          "answer": "couple",
+          "explanation": "Il faut écrire « couple »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 45 est associé à la définition « un mot pour un enfant de sexe masculin » ?",
+          "choices": [
+            "fils",
+            "mariés",
+            "couple"
+          ],
+          "answer": "fils",
+          "explanation": "? fils ? correspond ? ? un mot pour un enfant de sexe masculin ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « l’événement photographié ».",
+          "answer": "mariage",
+          "explanation": "« mariage » désigne « l’événement photographié »."
+        }
+      ]
+    },
+    {
+      "id": "page-46",
+      "title": "Bilan 1 · Les premières rencontres",
+      "sourcePages": "46",
+      "legacyProgressIds": [
+        "bilan-family"
+      ],
+      "goal": "Identifier « Marina », « 18 ans » et « Tours » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 46: « Marina » est présenté comme le prénom à donner dans la présentation du bilan.",
+        "Le vocabulaire de la page distingue aussi « 18 ans » (l’âge de Marina indiqué dans l’activité) et « Tours » (la ville d’origine mentionnée).",
+        "Pour réutiliser cette page, mémorisez « allemande »: la nationalité à reprendre dans le bilan."
+      ],
+      "cards": [
+        {
+          "title": "Marina",
+          "text": "le prénom à donner dans la présentation du bilan",
+          "tone": "lilac"
+        },
+        {
+          "title": "18 ans",
+          "text": "l’âge de Marina indiqué dans l’activité",
+          "tone": "peach"
+        },
+        {
+          "title": "Tours",
+          "text": "la ville d’origine mentionnée",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 46 désigne précisément le prénom à donner dans la présentation du bilan ?",
+          "choices": [
+            "Marina",
+            "18 ans",
+            "Tours"
+          ],
+          "answer": "Marina",
+          "explanation": "? Marina ? correspond ? ? le prénom à donner dans la présentation du bilan ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: l’âge de Marina indiqué dans l’activité.",
+          "answer": "18 ans",
+          "explanation": "Le terme correspondant est « 18 ans »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 46, associez la définition « la ville d’origine mentionnée » au bon terme.",
+          "choices": [
+            "Tours",
+            "Marina",
+            "allemande"
+          ],
+          "answer": "Tours",
+          "explanation": "? Tours ? correspond ? ? la ville d’origine mentionnée ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour la nationalité à reprendre dans le bilan.",
+          "answer": "allemande",
+          "explanation": "Le terme exact est « allemande »."
+        }
+      ]
+    },
+    {
+      "id": "page-47",
+      "title": "Bilan 1 · Les achats courants",
+      "sourcePages": "47",
+      "legacyProgressIds": [
+        "bilan-family"
+      ],
+      "goal": "Identifier « Pauline », « 1990 » et « 06 79 72 63 28 » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 47: « Pauline » est présenté comme le prénom indiqué sur la fiche de contact.",
+        "Le vocabulaire de la page distingue aussi « 1990 » (l’année de naissance de l’exemple) et « 06 79 72 63 28 » (le numéro de téléphone de l’exemple).",
+        "Pour réutiliser cette page, mémorisez « Paris »: la ville de l’adresse à compléter."
+      ],
+      "cards": [
+        {
+          "title": "Pauline",
+          "text": "le prénom indiqué sur la fiche de contact",
+          "tone": "lilac"
+        },
+        {
+          "title": "1990",
+          "text": "l’année de naissance de l’exemple",
+          "tone": "peach"
+        },
+        {
+          "title": "06 79 72 63 28",
+          "text": "le numéro de téléphone de l’exemple",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 47, lequel correspond à cette définition : le prénom indiqué sur la fiche de contact ?",
+          "choices": [
+            "Pauline",
+            "1990",
+            "Paris"
+          ],
+          "answer": "Pauline",
+          "explanation": "? Pauline ? correspond ? ? le prénom indiqué sur la fiche de contact ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 47: « l’année de naissance de l’exemple » → ___.",
+          "answer": "1990",
+          "explanation": "Il faut écrire « 1990 »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 47 est associé à la définition « le numéro de téléphone de l’exemple » ?",
+          "choices": [
+            "06 79 72 63 28",
+            "Pauline",
+            "1990"
+          ],
+          "answer": "06 79 72 63 28",
+          "explanation": "? 06 79 72 63 28 ? correspond ? ? le numéro de téléphone de l’exemple ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « la ville de l’adresse à compléter ».",
+          "answer": "Paris",
+          "explanation": "« Paris » désigne « la ville de l’adresse à compléter »."
+        }
+      ]
+    },
+    {
+      "id": "page-48",
+      "title": "Fruits et légumes · Découverte · page de leçon",
+      "sourcePages": "48",
+      "legacyProgressIds": [
+        "fruits-vegetables"
+      ],
+      "goal": "Identifier « pamplemousse », « poivron rouge » et « pommes de terre » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 48: « pamplemousse » est présenté comme un fruit présenté dans la leçon.",
+        "Le vocabulaire de la page distingue aussi « poivron rouge » (un légume de couleur rouge) et « pommes de terre » (un légume vendu au marché).",
+        "Pour réutiliser cette page, mémorisez « haricots verts »: un légume présenté en paire de mots."
+      ],
+      "cards": [
+        {
+          "title": "pamplemousse",
+          "text": "un fruit présenté dans la leçon",
+          "tone": "lilac"
+        },
+        {
+          "title": "poivron rouge",
+          "text": "un légume de couleur rouge",
+          "tone": "peach"
+        },
+        {
+          "title": "pommes de terre",
+          "text": "un légume vendu au marché",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 48 désigne précisément un fruit présenté dans la leçon ?",
+          "choices": [
+            "pamplemousse",
+            "poivron rouge",
+            "pommes de terre"
+          ],
+          "answer": "pamplemousse",
+          "explanation": "? pamplemousse ? correspond ? ? un fruit présenté dans la leçon ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: un légume de couleur rouge.",
+          "answer": "poivron rouge",
+          "explanation": "Le terme correspondant est « poivron rouge »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 48, associez la définition « un légume vendu au marché » au bon terme.",
+          "choices": [
+            "pommes de terre",
+            "pamplemousse",
+            "haricots verts"
+          ],
+          "answer": "pommes de terre",
+          "explanation": "? pommes de terre ? correspond ? ? un légume vendu au marché ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour un légume présenté en paire de mots.",
+          "answer": "haricots verts",
+          "explanation": "Le terme exact est « haricots verts »."
+        }
+      ]
+    },
+    {
+      "id": "page-49",
+      "title": "Fruits et légumes · Entraînement · page d’exercices",
+      "sourcePages": "49",
+      "legacyProgressIds": [
+        "fruits-vegetables"
+      ],
+      "goal": "Identifier « cerises », « oignons » et « courgettes » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 49: « cerises » est présenté comme un fruit à relier à son image.",
+        "Le vocabulaire de la page distingue aussi « oignons » (un légume à compléter) et « courgettes » (un légume dont le nom est donné).",
+        "Pour réutiliser cette page, mémorisez « tomates »: un légume à retrouver dans la grille."
+      ],
+      "cards": [
+        {
+          "title": "cerises",
+          "text": "un fruit à relier à son image",
+          "tone": "lilac"
+        },
+        {
+          "title": "oignons",
+          "text": "un légume à compléter",
+          "tone": "peach"
+        },
+        {
+          "title": "courgettes",
+          "text": "un légume dont le nom est donné",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 49, lequel correspond à cette définition : un fruit à relier à son image ?",
+          "choices": [
+            "cerises",
+            "oignons",
+            "tomates"
+          ],
+          "answer": "cerises",
+          "explanation": "? cerises ? correspond ? ? un fruit à relier à son image ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 49: « un légume à compléter » → ___.",
+          "answer": "oignons",
+          "explanation": "Il faut écrire « oignons »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 49 est associé à la définition « un légume dont le nom est donné » ?",
+          "choices": [
+            "courgettes",
+            "cerises",
+            "oignons"
+          ],
+          "answer": "courgettes",
+          "explanation": "? courgettes ? correspond ? ? un légume dont le nom est donné ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « un légume à retrouver dans la grille ».",
+          "answer": "tomates",
+          "explanation": "« tomates » désigne « un légume à retrouver dans la grille »."
+        }
+      ]
+    },
+    {
+      "id": "page-50",
+      "title": "Fruits et légumes · Découverte · page de leçon",
+      "sourcePages": "50",
+      "legacyProgressIds": [
+        "fruits-vegetables"
+      ],
+      "goal": "Identifier « 300 grammes », « 500 grammes » et « 20 euros » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 50: « 300 grammes » est présenté comme la quantité de carottes demandée.",
+        "Le vocabulaire de la page distingue aussi « 500 grammes » (une quantité d’oignons demandée) et « 20 euros » (le prix annoncé par la marchande).",
+        "Pour réutiliser cette page, mémorisez « combien »: le mot qui demande le montant à payer."
+      ],
+      "cards": [
+        {
+          "title": "300 grammes",
+          "text": "la quantité de carottes demandée",
+          "tone": "lilac"
+        },
+        {
+          "title": "500 grammes",
+          "text": "une quantité d’oignons demandée",
+          "tone": "peach"
+        },
+        {
+          "title": "20 euros",
+          "text": "le prix annoncé par la marchande",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 50 désigne précisément la quantité de carottes demandée ?",
+          "choices": [
+            "300 grammes",
+            "500 grammes",
+            "20 euros"
+          ],
+          "answer": "300 grammes",
+          "explanation": "? 300 grammes ? correspond ? ? la quantité de carottes demandée ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: une quantité d’oignons demandée.",
+          "answer": "500 grammes",
+          "explanation": "Le terme correspondant est « 500 grammes »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 50, associez la définition « le prix annoncé par la marchande » au bon terme.",
+          "choices": [
+            "20 euros",
+            "300 grammes",
+            "combien"
+          ],
+          "answer": "20 euros",
+          "explanation": "? 20 euros ? correspond ? ? le prix annoncé par la marchande ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour le mot qui demande le montant à payer.",
+          "answer": "combien",
+          "explanation": "Le terme exact est « combien »."
+        }
+      ]
+    },
+    {
+      "id": "page-51",
+      "title": "Fruits et légumes · Entraînement · page d’exercices",
+      "sourcePages": "51",
+      "legacyProgressIds": [
+        "fruits-vegetables"
+      ],
+      "goal": "Identifier « un kilo », « poivron vert » et « pêches » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 51: « un kilo » est présenté comme une quantité demandée pour des pommes.",
+        "Le vocabulaire de la page distingue aussi « poivron vert » (un légume demandé dans l’activité) et « pêches » (un fruit dont on demande le prix au kilo).",
+        "Pour réutiliser cette page, mémorisez « 600 grammes »: une quantité de bananes dans le dialogue."
+      ],
+      "cards": [
+        {
+          "title": "un kilo",
+          "text": "une quantité demandée pour des pommes",
+          "tone": "lilac"
+        },
+        {
+          "title": "poivron vert",
+          "text": "un légume demandé dans l’activité",
+          "tone": "peach"
+        },
+        {
+          "title": "pêches",
+          "text": "un fruit dont on demande le prix au kilo",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 51, lequel correspond à cette définition : une quantité demandée pour des pommes ?",
+          "choices": [
+            "un kilo",
+            "poivron vert",
+            "600 grammes"
+          ],
+          "answer": "un kilo",
+          "explanation": "? un kilo ? correspond ? ? une quantité demandée pour des pommes ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 51: « un légume demandé dans l’activité » → ___.",
+          "answer": "poivron vert",
+          "explanation": "Il faut écrire « poivron vert »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 51 est associé à la définition « un fruit dont on demande le prix au kilo » ?",
+          "choices": [
+            "pêches",
+            "un kilo",
+            "poivron vert"
+          ],
+          "answer": "pêches",
+          "explanation": "? pêches ? correspond ? ? un fruit dont on demande le prix au kilo ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « une quantité de bananes dans le dialogue ».",
+          "answer": "600 grammes",
+          "explanation": "« 600 grammes » désigne « une quantité de bananes dans le dialogue »."
+        }
+      ]
+    },
+    {
+      "id": "page-52",
+      "title": "Les aliments · Découverte · page de leçon",
+      "sourcePages": "52",
+      "legacyProgressIds": [
+        "food"
+      ],
+      "goal": "Identifier « viande hachée », « filet de poisson » et « moule » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 52: « viande hachée » est présenté comme un produit du rayon boucherie.",
+        "Le vocabulaire de la page distingue aussi « filet de poisson » (un produit du rayon poissonnerie) et « moule » (un fruit de mer).",
+        "Pour réutiliser cette page, mémorisez « crevette »: un autre fruit de mer."
+      ],
+      "cards": [
+        {
+          "title": "viande hachée",
+          "text": "un produit du rayon boucherie",
+          "tone": "lilac"
+        },
+        {
+          "title": "filet de poisson",
+          "text": "un produit du rayon poissonnerie",
+          "tone": "peach"
+        },
+        {
+          "title": "moule",
+          "text": "un fruit de mer",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 52 désigne précisément un produit du rayon boucherie ?",
+          "choices": [
+            "viande hachée",
+            "filet de poisson",
+            "moule"
+          ],
+          "answer": "viande hachée",
+          "explanation": "? viande hachée ? correspond ? ? un produit du rayon boucherie ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: un produit du rayon poissonnerie.",
+          "answer": "filet de poisson",
+          "explanation": "Le terme correspondant est « filet de poisson »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 52, associez la définition « un fruit de mer » au bon terme.",
+          "choices": [
+            "moule",
+            "viande hachée",
+            "crevette"
+          ],
+          "answer": "moule",
+          "explanation": "? moule ? correspond ? ? un fruit de mer ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour un autre fruit de mer.",
+          "answer": "crevette",
+          "explanation": "Le terme exact est « crevette »."
+        }
+      ]
+    },
+    {
+      "id": "page-53",
+      "title": "Les aliments · Entraînement · page d’exercices",
+      "sourcePages": "53",
+      "legacyProgressIds": [
+        "food"
+      ],
+      "goal": "Identifier « rôti », « huitre » et « poulet » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 53: « rôti » est présenté comme un produit à classer en boucherie.",
+        "Le vocabulaire de la page distingue aussi « huitre » (un produit à classer en poissonnerie) et « poulet » (une viande de volaille).",
+        "Pour réutiliser cette page, mémorisez « saucisse »: un produit de boucherie."
+      ],
+      "cards": [
+        {
+          "title": "rôti",
+          "text": "un produit à classer en boucherie",
+          "tone": "lilac"
+        },
+        {
+          "title": "huitre",
+          "text": "un produit à classer en poissonnerie",
+          "tone": "peach"
+        },
+        {
+          "title": "poulet",
+          "text": "une viande de volaille",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 53, lequel correspond à cette définition : un produit à classer en boucherie ?",
+          "choices": [
+            "rôti",
+            "huitre",
+            "saucisse"
+          ],
+          "answer": "rôti",
+          "explanation": "? rôti ? correspond ? ? un produit à classer en boucherie ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 53: « un produit à classer en poissonnerie » → ___.",
+          "answer": "huitre",
+          "explanation": "Il faut écrire « huitre »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 53 est associé à la définition « une viande de volaille » ?",
+          "choices": [
+            "poulet",
+            "rôti",
+            "huitre"
+          ],
+          "answer": "poulet",
+          "explanation": "? poulet ? correspond ? ? une viande de volaille ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « un produit de boucherie ».",
+          "answer": "saucisse",
+          "explanation": "« saucisse » désigne « un produit de boucherie »."
+        }
+      ]
+    },
+    {
+      "id": "page-54",
+      "title": "Les aliments · Découverte · page de leçon",
+      "sourcePages": "54",
+      "legacyProgressIds": [
+        "food"
+      ],
+      "goal": "Identifier « camembert », « farine » et « vinaigre » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 54: « camembert » est présenté comme un fromage présenté au rayon laitier.",
+        "Le vocabulaire de la page distingue aussi « farine » (un produit d’épicerie) et « vinaigre » (un produit vendu à l’épicerie).",
+        "Pour réutiliser cette page, mémorisez « douzaine d’œufs »: une quantité d’œufs proposée."
+      ],
+      "cards": [
+        {
+          "title": "camembert",
+          "text": "un fromage présenté au rayon laitier",
+          "tone": "lilac"
+        },
+        {
+          "title": "farine",
+          "text": "un produit d’épicerie",
+          "tone": "peach"
+        },
+        {
+          "title": "vinaigre",
+          "text": "un produit vendu à l’épicerie",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 54 désigne précisément un fromage présenté au rayon laitier ?",
+          "choices": [
+            "camembert",
+            "farine",
+            "vinaigre"
+          ],
+          "answer": "camembert",
+          "explanation": "? camembert ? correspond ? ? un fromage présenté au rayon laitier ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: un produit d’épicerie.",
+          "answer": "farine",
+          "explanation": "Le terme correspondant est « farine »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 54, associez la définition « un produit vendu à l’épicerie » au bon terme.",
+          "choices": [
+            "vinaigre",
+            "camembert",
+            "douzaine d’œufs"
+          ],
+          "answer": "vinaigre",
+          "explanation": "? vinaigre ? correspond ? ? un produit vendu à l’épicerie ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour une quantité d’œufs proposée.",
+          "answer": "douzaine d’œufs",
+          "explanation": "Le terme exact est « douzaine d’œufs »."
+        }
+      ]
+    },
+    {
+      "id": "page-55",
+      "title": "Les aliments · Entraînement · page d’exercices",
+      "sourcePages": "55",
+      "legacyProgressIds": [
+        "food"
+      ],
+      "goal": "Identifier « yaourt », « riz » et « bouteille d’huile » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 55: « yaourt » est présenté comme un produit laitier à reconnaître.",
+        "Le vocabulaire de la page distingue aussi « riz » (l’intrus dans une liste de produits laitiers) et « bouteille d’huile » (un contenant à distinguer du lait).",
+        "Pour réutiliser cette page, mémorisez « sucre en poudre »: une forme de sucre à l’épicerie."
+      ],
+      "cards": [
+        {
+          "title": "yaourt",
+          "text": "un produit laitier à reconnaître",
+          "tone": "lilac"
+        },
+        {
+          "title": "riz",
+          "text": "l’intrus dans une liste de produits laitiers",
+          "tone": "peach"
+        },
+        {
+          "title": "bouteille d’huile",
+          "text": "un contenant à distinguer du lait",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 55, lequel correspond à cette définition : un produit laitier à reconnaître ?",
+          "choices": [
+            "yaourt",
+            "riz",
+            "sucre en poudre"
+          ],
+          "answer": "yaourt",
+          "explanation": "? yaourt ? correspond ? ? un produit laitier à reconnaître ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 55: « l’intrus dans une liste de produits laitiers » → ___.",
+          "answer": "riz",
+          "explanation": "Il faut écrire « riz »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 55 est associé à la définition « un contenant à distinguer du lait » ?",
+          "choices": [
+            "bouteille d’huile",
+            "yaourt",
+            "riz"
+          ],
+          "answer": "bouteille d’huile",
+          "explanation": "? bouteille d’huile ? correspond ? ? un contenant à distinguer du lait ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « une forme de sucre à l’épicerie ».",
+          "answer": "sucre en poudre",
+          "explanation": "« sucre en poudre » désigne « une forme de sucre à l’épicerie »."
+        }
+      ]
+    },
+    {
+      "id": "page-56",
+      "title": "À la boulangerie · Découverte · page de leçon",
+      "sourcePages": "56",
+      "legacyProgressIds": [
+        "bakery"
+      ],
+      "goal": "Identifier « pain de campagne », « pain aux raisins » et « chausson aux pommes » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 56: « pain de campagne » est présenté comme un type de pain.",
+        "Le vocabulaire de la page distingue aussi « pain aux raisins » (une viennoiserie) et « chausson aux pommes » (une pâtisserie à la pomme).",
+        "Pour réutiliser cette page, mémorisez « éclair au chocolat »: une pâtisserie au chocolat."
+      ],
+      "cards": [
+        {
+          "title": "pain de campagne",
+          "text": "un type de pain",
+          "tone": "lilac"
+        },
+        {
+          "title": "pain aux raisins",
+          "text": "une viennoiserie",
+          "tone": "peach"
+        },
+        {
+          "title": "chausson aux pommes",
+          "text": "une pâtisserie à la pomme",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 56 désigne précisément un type de pain ?",
+          "choices": [
+            "pain de campagne",
+            "pain aux raisins",
+            "chausson aux pommes"
+          ],
+          "answer": "pain de campagne",
+          "explanation": "? pain de campagne ? correspond ? ? un type de pain ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: une viennoiserie.",
+          "answer": "pain aux raisins",
+          "explanation": "Le terme correspondant est « pain aux raisins »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 56, associez la définition « une pâtisserie à la pomme » au bon terme.",
+          "choices": [
+            "chausson aux pommes",
+            "pain de campagne",
+            "éclair au chocolat"
+          ],
+          "answer": "chausson aux pommes",
+          "explanation": "? chausson aux pommes ? correspond ? ? une pâtisserie à la pomme ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour une pâtisserie au chocolat.",
+          "answer": "éclair au chocolat",
+          "explanation": "Le terme exact est « éclair au chocolat »."
+        }
+      ]
+    },
+    {
+      "id": "page-57",
+      "title": "À la boulangerie · Entraînement · page d’exercices",
+      "sourcePages": "57",
+      "legacyProgressIds": [
+        "bakery"
+      ],
+      "goal": "Identifier « tarte aux pommes », « pain de mie » et « croissant » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 57: « tarte aux pommes » est présenté comme une pâtisserie à identifier.",
+        "Le vocabulaire de la page distingue aussi « pain de mie » (un pain à distinguer des gâteaux) et « croissant » (une viennoiserie à reconnaître).",
+        "Pour réutiliser cette page, mémorisez « glace »: un dessert proposé."
+      ],
+      "cards": [
+        {
+          "title": "tarte aux pommes",
+          "text": "une pâtisserie à identifier",
+          "tone": "lilac"
+        },
+        {
+          "title": "pain de mie",
+          "text": "un pain à distinguer des gâteaux",
+          "tone": "peach"
+        },
+        {
+          "title": "croissant",
+          "text": "une viennoiserie à reconnaître",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 57, lequel correspond à cette définition : une pâtisserie à identifier ?",
+          "choices": [
+            "tarte aux pommes",
+            "pain de mie",
+            "glace"
+          ],
+          "answer": "tarte aux pommes",
+          "explanation": "? tarte aux pommes ? correspond ? ? une pâtisserie à identifier ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 57: « un pain à distinguer des gâteaux » → ___.",
+          "answer": "pain de mie",
+          "explanation": "Il faut écrire « pain de mie »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 57 est associé à la définition « une viennoiserie à reconnaître » ?",
+          "choices": [
+            "croissant",
+            "tarte aux pommes",
+            "pain de mie"
+          ],
+          "answer": "croissant",
+          "explanation": "? croissant ? correspond ? ? une viennoiserie à reconnaître ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « un dessert proposé ».",
+          "answer": "glace",
+          "explanation": "« glace » désigne « un dessert proposé »."
+        }
+      ]
+    },
+    {
+      "id": "page-58",
+      "title": "À la boulangerie · Découverte · page de leçon",
+      "sourcePages": "58",
+      "legacyProgressIds": [
+        "bakery"
+      ],
+      "goal": "Identifier « une baguette », « pain de campagne tranché » et « une part » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 58: « une baguette » est présenté comme le premier achat demandé au boulanger.",
+        "Le vocabulaire de la page distingue aussi « pain de campagne tranché » (le pain demandé en tranches) et « une part » (la quantité de tarte commandée).",
+        "Pour réutiliser cette page, mémorisez « 4,70 euros »: le montant de la commande."
+      ],
+      "cards": [
+        {
+          "title": "une baguette",
+          "text": "le premier achat demandé au boulanger",
+          "tone": "lilac"
+        },
+        {
+          "title": "pain de campagne tranché",
+          "text": "le pain demandé en tranches",
+          "tone": "peach"
+        },
+        {
+          "title": "une part",
+          "text": "la quantité de tarte commandée",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 58 désigne précisément le premier achat demandé au boulanger ?",
+          "choices": [
+            "une baguette",
+            "pain de campagne tranché",
+            "une part"
+          ],
+          "answer": "une baguette",
+          "explanation": "? une baguette ? correspond ? ? le premier achat demandé au boulanger ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: le pain demandé en tranches.",
+          "answer": "pain de campagne tranché",
+          "explanation": "Le terme correspondant est « pain de campagne tranché »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 58, associez la définition « la quantité de tarte commandée » au bon terme.",
+          "choices": [
+            "une part",
+            "une baguette",
+            "4,70 euros"
+          ],
+          "answer": "une part",
+          "explanation": "? une part ? correspond ? ? la quantité de tarte commandée ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour le montant de la commande.",
+          "answer": "4,70 euros",
+          "explanation": "Le terme exact est « 4,70 euros »."
+        }
+      ]
+    },
+    {
+      "id": "page-59",
+      "title": "À la boulangerie · Entraînement · page d’exercices",
+      "sourcePages": "59",
+      "legacyProgressIds": [
+        "bakery"
+      ],
+      "goal": "Identifier « pain au chocolat », « tarte aux pommes » et « baguette » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 59: « pain au chocolat » est présenté comme un choix du client dans l’exercice.",
+        "Le vocabulaire de la page distingue aussi « tarte aux pommes » (une commande possible) et « baguette » (un pain commandé par un client).",
+        "Pour réutiliser cette page, mémorisez « éclair au chocolat »: une pâtisserie choisie."
+      ],
+      "cards": [
+        {
+          "title": "pain au chocolat",
+          "text": "un choix du client dans l’exercice",
+          "tone": "lilac"
+        },
+        {
+          "title": "tarte aux pommes",
+          "text": "une commande possible",
+          "tone": "peach"
+        },
+        {
+          "title": "baguette",
+          "text": "un pain commandé par un client",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 59, lequel correspond à cette définition : un choix du client dans l’exercice ?",
+          "choices": [
+            "pain au chocolat",
+            "tarte aux pommes",
+            "éclair au chocolat"
+          ],
+          "answer": "pain au chocolat",
+          "explanation": "? pain au chocolat ? correspond ? ? un choix du client dans l’exercice ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 59: « une commande possible » → ___.",
+          "answer": "tarte aux pommes",
+          "explanation": "Il faut écrire « tarte aux pommes »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 59 est associé à la définition « un pain commandé par un client » ?",
+          "choices": [
+            "baguette",
+            "pain au chocolat",
+            "tarte aux pommes"
+          ],
+          "answer": "baguette",
+          "explanation": "? baguette ? correspond ? ? un pain commandé par un client ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « une pâtisserie choisie ».",
+          "answer": "éclair au chocolat",
+          "explanation": "« éclair au chocolat » désigne « une pâtisserie choisie »."
+        }
+      ]
+    },
+    {
+      "id": "page-60",
+      "title": "Les couverts · Découverte · page de leçon",
+      "sourcePages": "60",
+      "legacyProgressIds": [
+        "cutlery"
+      ],
+      "goal": "Identifier « fourchette », « couteau » et « petite cuillère » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 60: « fourchette » est présenté comme un couvert pour piquer les aliments.",
+        "Le vocabulaire de la page distingue aussi « couteau » (un couvert pour couper) et « petite cuillère » (une cuillère à café).",
+        "Pour réutiliser cette page, mémorisez « déjeuner »: le repas de midi en France."
+      ],
+      "cards": [
+        {
+          "title": "fourchette",
+          "text": "un couvert pour piquer les aliments",
+          "tone": "lilac"
+        },
+        {
+          "title": "couteau",
+          "text": "un couvert pour couper",
+          "tone": "peach"
+        },
+        {
+          "title": "petite cuillère",
+          "text": "une cuillère à café",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 60 désigne précisément un couvert pour piquer les aliments ?",
+          "choices": [
+            "fourchette",
+            "couteau",
+            "petite cuillère"
+          ],
+          "answer": "fourchette",
+          "explanation": "? fourchette ? correspond ? ? un couvert pour piquer les aliments ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: un couvert pour couper.",
+          "answer": "couteau",
+          "explanation": "Le terme correspondant est « couteau »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 60, associez la définition « une cuillère à café » au bon terme.",
+          "choices": [
+            "petite cuillère",
+            "fourchette",
+            "déjeuner"
+          ],
+          "answer": "petite cuillère",
+          "explanation": "? petite cuillère ? correspond ? ? une cuillère à café ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour le repas de midi en France.",
+          "answer": "déjeuner",
+          "explanation": "Le terme exact est « déjeuner »."
+        }
+      ]
+    },
+    {
+      "id": "page-61",
+      "title": "Les couverts · Entraînement · page d’exercices",
+      "sourcePages": "61",
+      "legacyProgressIds": [
+        "cutlery"
+      ],
+      "goal": "Identifier « petit-déjeuner », « souper » et « déjeuner » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 61: « petit-déjeuner » est présenté comme le repas du matin en France.",
+        "Le vocabulaire de la page distingue aussi « souper » (le repas du soir au Canada) et « déjeuner » (le repas du matin en Belgique).",
+        "Pour réutiliser cette page, mémorisez « dîner »: le repas du soir en France."
+      ],
+      "cards": [
+        {
+          "title": "petit-déjeuner",
+          "text": "le repas du matin en France",
+          "tone": "lilac"
+        },
+        {
+          "title": "souper",
+          "text": "le repas du soir au Canada",
+          "tone": "peach"
+        },
+        {
+          "title": "déjeuner",
+          "text": "le repas du matin en Belgique",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 61, lequel correspond à cette définition : le repas du matin en France ?",
+          "choices": [
+            "petit-déjeuner",
+            "souper",
+            "dîner"
+          ],
+          "answer": "petit-déjeuner",
+          "explanation": "? petit-déjeuner ? correspond ? ? le repas du matin en France ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 61: « le repas du soir au Canada » → ___.",
+          "answer": "souper",
+          "explanation": "Il faut écrire « souper »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 61 est associé à la définition « le repas du matin en Belgique » ?",
+          "choices": [
+            "déjeuner",
+            "petit-déjeuner",
+            "souper"
+          ],
+          "answer": "déjeuner",
+          "explanation": "? déjeuner ? correspond ? ? le repas du matin en Belgique ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « le repas du soir en France ».",
+          "answer": "dîner",
+          "explanation": "« dîner » désigne « le repas du soir en France »."
+        }
+      ]
+    },
+    {
+      "id": "page-62",
+      "title": "Menu et restaurant · Découverte · page de leçon",
+      "sourcePages": "62",
+      "legacyProgressIds": [
+        "menu"
+      ],
+      "goal": "Identifier « entrée », « filet de poisson » et « formule » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 62: « entrée » est présenté comme la première partie du menu.",
+        "Le vocabulaire de la page distingue aussi « filet de poisson » (un plat proposé au restaurant) et « formule » (une combinaison de plats).",
+        "Pour réutiliser cette page, mémorisez « déjeuner »: le repas auquel le client est invité."
+      ],
+      "cards": [
+        {
+          "title": "entrée",
+          "text": "la première partie du menu",
+          "tone": "lilac"
+        },
+        {
+          "title": "filet de poisson",
+          "text": "un plat proposé au restaurant",
+          "tone": "peach"
+        },
+        {
+          "title": "formule",
+          "text": "une combinaison de plats",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 62 désigne précisément la première partie du menu ?",
+          "choices": [
+            "entrée",
+            "filet de poisson",
+            "formule"
+          ],
+          "answer": "entrée",
+          "explanation": "? entrée ? correspond ? ? la première partie du menu ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: un plat proposé au restaurant.",
+          "answer": "filet de poisson",
+          "explanation": "Le terme correspondant est « filet de poisson »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 62, associez la définition « une combinaison de plats » au bon terme.",
+          "choices": [
+            "formule",
+            "entrée",
+            "déjeuner"
+          ],
+          "answer": "formule",
+          "explanation": "? formule ? correspond ? ? une combinaison de plats ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour le repas auquel le client est invité.",
+          "answer": "déjeuner",
+          "explanation": "Le terme exact est « déjeuner »."
+        }
+      ]
+    },
+    {
+      "id": "page-63",
+      "title": "Menu et restaurant · Entraînement · page d’exercices",
+      "sourcePages": "63",
+      "legacyProgressIds": [
+        "menu"
+      ],
+      "goal": "Identifier « crème brûlée », « poulet au citron » et « salade de tomates » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 63: « crème brûlée » est présenté comme un dessert à reconnaître dans la carte.",
+        "Le vocabulaire de la page distingue aussi « poulet au citron » (un plat de la liste) et « salade de tomates » (une entrée de la carte).",
+        "Pour réutiliser cette page, mémorisez « mousse au chocolat »: un dessert indiqué dans le menu."
+      ],
+      "cards": [
+        {
+          "title": "crème brûlée",
+          "text": "un dessert à reconnaître dans la carte",
+          "tone": "lilac"
+        },
+        {
+          "title": "poulet au citron",
+          "text": "un plat de la liste",
+          "tone": "peach"
+        },
+        {
+          "title": "salade de tomates",
+          "text": "une entrée de la carte",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 63, lequel correspond à cette définition : un dessert à reconnaître dans la carte ?",
+          "choices": [
+            "crème brûlée",
+            "poulet au citron",
+            "mousse au chocolat"
+          ],
+          "answer": "crème brûlée",
+          "explanation": "? crème brûlée ? correspond ? ? un dessert à reconnaître dans la carte ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 63: « un plat de la liste » → ___.",
+          "answer": "poulet au citron",
+          "explanation": "Il faut écrire « poulet au citron »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 63 est associé à la définition « une entrée de la carte » ?",
+          "choices": [
+            "salade de tomates",
+            "crème brûlée",
+            "poulet au citron"
+          ],
+          "answer": "salade de tomates",
+          "explanation": "? salade de tomates ? correspond ? ? une entrée de la carte ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « un dessert indiqué dans le menu ».",
+          "answer": "mousse au chocolat",
+          "explanation": "« mousse au chocolat » désigne « un dessert indiqué dans le menu »."
+        }
+      ]
+    },
+    {
+      "id": "page-64",
+      "title": "Menu et restaurant · Découverte · page de leçon",
+      "sourcePages": "64",
+      "legacyProgressIds": [
+        "menu"
+      ],
+      "goal": "Identifier « réserver », « deux personnes » et « 21 h » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 64: « réserver » est présenté comme l’action demandée pour obtenir une table.",
+        "Le vocabulaire de la page distingue aussi « deux personnes » (le nombre de clients dans le dialogue) et « 21 h » (l’heure proposée par le restaurant).",
+        "Pour réutiliser cette page, mémorisez « addition »: le document demandé pour régler."
+      ],
+      "cards": [
+        {
+          "title": "réserver",
+          "text": "l’action demandée pour obtenir une table",
+          "tone": "lilac"
+        },
+        {
+          "title": "deux personnes",
+          "text": "le nombre de clients dans le dialogue",
+          "tone": "peach"
+        },
+        {
+          "title": "21 h",
+          "text": "l’heure proposée par le restaurant",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 64 désigne précisément l’action demandée pour obtenir une table ?",
+          "choices": [
+            "réserver",
+            "deux personnes",
+            "21 h"
+          ],
+          "answer": "réserver",
+          "explanation": "? réserver ? correspond ? ? l’action demandée pour obtenir une table ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: le nombre de clients dans le dialogue.",
+          "answer": "deux personnes",
+          "explanation": "Le terme correspondant est « deux personnes »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 64, associez la définition « l’heure proposée par le restaurant » au bon terme.",
+          "choices": [
+            "21 h",
+            "réserver",
+            "addition"
+          ],
+          "answer": "21 h",
+          "explanation": "? 21 h ? correspond ? ? l’heure proposée par le restaurant ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour le document demandé pour régler.",
+          "answer": "addition",
+          "explanation": "Le terme exact est « addition »."
+        }
+      ]
+    },
+    {
+      "id": "page-65",
+      "title": "Menu et restaurant · Entraînement · page d’exercices",
+      "sourcePages": "65",
+      "legacyProgressIds": [
+        "menu"
+      ],
+      "goal": "Identifier « 20 h 30 », « Durand » et « réserver une table » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 65: « 20 h 30 » est présenté comme l’heure de réservation à compléter.",
+        "Le vocabulaire de la page distingue aussi « Durand » (le nom donné pour réserver la table) et « réserver une table » (la demande faite au restaurant).",
+        "Pour réutiliser cette page, mémorisez « ce soir »: le moment choisi dans le dialogue."
+      ],
+      "cards": [
+        {
+          "title": "20 h 30",
+          "text": "l’heure de réservation à compléter",
+          "tone": "lilac"
+        },
+        {
+          "title": "Durand",
+          "text": "le nom donné pour réserver la table",
+          "tone": "peach"
+        },
+        {
+          "title": "réserver une table",
+          "text": "la demande faite au restaurant",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 65, lequel correspond à cette définition : l’heure de réservation à compléter ?",
+          "choices": [
+            "20 h 30",
+            "Durand",
+            "ce soir"
+          ],
+          "answer": "20 h 30",
+          "explanation": "? 20 h 30 ? correspond ? ? l’heure de réservation à compléter ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 65: « le nom donné pour réserver la table » → ___.",
+          "answer": "Durand",
+          "explanation": "Il faut écrire « Durand »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 65 est associé à la définition « la demande faite au restaurant » ?",
+          "choices": [
+            "réserver une table",
+            "20 h 30",
+            "Durand"
+          ],
+          "answer": "réserver une table",
+          "explanation": "? réserver une table ? correspond ? ? la demande faite au restaurant ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « le moment choisi dans le dialogue ».",
+          "answer": "ce soir",
+          "explanation": "« ce soir » désigne « le moment choisi dans le dialogue »."
+        }
+      ]
+    },
+    {
+      "id": "page-66",
+      "title": "La gastronomie française · Découverte · page de leçon",
+      "sourcePages": "66",
+      "legacyProgressIds": [
+        "gastronomy"
+      ],
+      "goal": "Identifier « soupe à l’oignon », « fondue savoyarde » et « poulet yassa » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 66: « soupe à l’oignon » est présenté comme un plat français cité.",
+        "Le vocabulaire de la page distingue aussi « fondue savoyarde » (un plat associé à la Savoie) et « poulet yassa » (un plat sénégalais cité).",
+        "Pour réutiliser cette page, mémorisez « couscous »: un plat associé au Maroc dans la leçon."
+      ],
+      "cards": [
+        {
+          "title": "soupe à l’oignon",
+          "text": "un plat français cité",
+          "tone": "lilac"
+        },
+        {
+          "title": "fondue savoyarde",
+          "text": "un plat associé à la Savoie",
+          "tone": "peach"
+        },
+        {
+          "title": "poulet yassa",
+          "text": "un plat sénégalais cité",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 66 désigne précisément un plat français cité ?",
+          "choices": [
+            "soupe à l’oignon",
+            "fondue savoyarde",
+            "poulet yassa"
+          ],
+          "answer": "soupe à l’oignon",
+          "explanation": "? soupe à l’oignon ? correspond ? ? un plat français cité ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: un plat associé à la Savoie.",
+          "answer": "fondue savoyarde",
+          "explanation": "Le terme correspondant est « fondue savoyarde »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 66, associez la définition « un plat sénégalais cité » au bon terme.",
+          "choices": [
+            "poulet yassa",
+            "soupe à l’oignon",
+            "couscous"
+          ],
+          "answer": "poulet yassa",
+          "explanation": "? poulet yassa ? correspond ? ? un plat sénégalais cité ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour un plat associé au Maroc dans la leçon.",
+          "answer": "couscous",
+          "explanation": "Le terme exact est « couscous »."
+        }
+      ]
+    },
+    {
+      "id": "page-67",
+      "title": "La gastronomie française · Entraînement · page d’exercices",
+      "sourcePages": "67",
+      "legacyProgressIds": [
+        "gastronomy"
+      ],
+      "goal": "Identifier « cassoulet », « quiche lorraine » et « choucroute » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 67: « cassoulet » est présenté comme un plat à reconnaître parmi les spécialités.",
+        "Le vocabulaire de la page distingue aussi « quiche lorraine » (un plat français cité) et « choucroute » (un plat proposé dans les choix).",
+        "Pour réutiliser cette page, mémorisez « escargots »: un plat proposé dans les choix."
+      ],
+      "cards": [
+        {
+          "title": "cassoulet",
+          "text": "un plat à reconnaître parmi les spécialités",
+          "tone": "lilac"
+        },
+        {
+          "title": "quiche lorraine",
+          "text": "un plat français cité",
+          "tone": "peach"
+        },
+        {
+          "title": "choucroute",
+          "text": "un plat proposé dans les choix",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 67, lequel correspond à cette définition : un plat à reconnaître parmi les spécialités ?",
+          "choices": [
+            "cassoulet",
+            "quiche lorraine",
+            "escargots"
+          ],
+          "answer": "cassoulet",
+          "explanation": "? cassoulet ? correspond ? ? un plat à reconnaître parmi les spécialités ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 67: « un plat français cité » → ___.",
+          "answer": "quiche lorraine",
+          "explanation": "Il faut écrire « quiche lorraine »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 67 est associé à la définition « un plat proposé dans les choix » ?",
+          "choices": [
+            "choucroute",
+            "cassoulet",
+            "quiche lorraine"
+          ],
+          "answer": "choucroute",
+          "explanation": "? choucroute ? correspond ? ? un plat proposé dans les choix ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « un plat proposé dans les choix ».",
+          "answer": "escargots",
+          "explanation": "« escargots » désigne « un plat proposé dans les choix »."
+        }
+      ]
+    },
+    {
+      "id": "page-68",
+      "title": "Prix et paiement · Découverte · page de leçon",
+      "sourcePages": "68",
+      "legacyProgressIds": [
+        "payment"
+      ],
+      "goal": "Identifier « pièce », « billet » et « chèque » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 68: « pièce » est présenté comme une monnaie métallique.",
+        "Le vocabulaire de la page distingue aussi « billet » (une monnaie en papier) et « chèque » (un moyen de paiement à signer).",
+        "Pour réutiliser cette page, mémorisez « carte bancaire »: un moyen de paiement électronique."
+      ],
+      "cards": [
+        {
+          "title": "pièce",
+          "text": "une monnaie métallique",
+          "tone": "lilac"
+        },
+        {
+          "title": "billet",
+          "text": "une monnaie en papier",
+          "tone": "peach"
+        },
+        {
+          "title": "chèque",
+          "text": "un moyen de paiement à signer",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 68 désigne précisément une monnaie métallique ?",
+          "choices": [
+            "pièce",
+            "billet",
+            "chèque"
+          ],
+          "answer": "pièce",
+          "explanation": "? pièce ? correspond ? ? une monnaie métallique ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: une monnaie en papier.",
+          "answer": "billet",
+          "explanation": "Le terme correspondant est « billet »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 68, associez la définition « un moyen de paiement à signer » au bon terme.",
+          "choices": [
+            "chèque",
+            "pièce",
+            "carte bancaire"
+          ],
+          "answer": "chèque",
+          "explanation": "? chèque ? correspond ? ? un moyen de paiement à signer ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour un moyen de paiement électronique.",
+          "answer": "carte bancaire",
+          "explanation": "Le terme exact est « carte bancaire »."
+        }
+      ]
+    },
+    {
+      "id": "page-69",
+      "title": "Prix et paiement · Entraînement · page d’exercices",
+      "sourcePages": "69",
+      "legacyProgressIds": [
+        "payment"
+      ],
+      "goal": "Identifier « montant », « date » et « signature » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 69: « montant » est présenté comme la somme à écrire sur le chèque.",
+        "Le vocabulaire de la page distingue aussi « date » (l’information à inscrire sur le chèque) et « signature » (le nom écrit pour valider le chèque).",
+        "Pour réutiliser cette page, mémorisez « en euros »: la devise du montant demandé."
+      ],
+      "cards": [
+        {
+          "title": "montant",
+          "text": "la somme à écrire sur le chèque",
+          "tone": "lilac"
+        },
+        {
+          "title": "date",
+          "text": "l’information à inscrire sur le chèque",
+          "tone": "peach"
+        },
+        {
+          "title": "signature",
+          "text": "le nom écrit pour valider le chèque",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 69, lequel correspond à cette définition : la somme à écrire sur le chèque ?",
+          "choices": [
+            "montant",
+            "date",
+            "en euros"
+          ],
+          "answer": "montant",
+          "explanation": "? montant ? correspond ? ? la somme à écrire sur le chèque ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 69: « l’information à inscrire sur le chèque » → ___.",
+          "answer": "date",
+          "explanation": "Il faut écrire « date »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 69 est associé à la définition « le nom écrit pour valider le chèque » ?",
+          "choices": [
+            "signature",
+            "montant",
+            "date"
+          ],
+          "answer": "signature",
+          "explanation": "? signature ? correspond ? ? le nom écrit pour valider le chèque ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « la devise du montant demandé ».",
+          "answer": "en euros",
+          "explanation": "« en euros » désigne « la devise du montant demandé »."
+        }
+      ]
+    },
+    {
+      "id": "page-70",
+      "title": "Prix et paiement · Découverte · page de leçon",
+      "sourcePages": "70",
+      "legacyProgressIds": [
+        "payment"
+      ],
+      "goal": "Identifier « 4,70 euros », « 30 centimes » et « ticket » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 70: « 4,70 euros » est présenté comme le prix des fraises annoncé.",
+        "Le vocabulaire de la page distingue aussi « 30 centimes » (la monnaie rendue sur cinq euros) et « ticket » (le document remis après l’achat).",
+        "Pour réutiliser cette page, mémorisez « addition »: la note demandée au restaurant."
+      ],
+      "cards": [
+        {
+          "title": "4,70 euros",
+          "text": "le prix des fraises annoncé",
+          "tone": "lilac"
+        },
+        {
+          "title": "30 centimes",
+          "text": "la monnaie rendue sur cinq euros",
+          "tone": "peach"
+        },
+        {
+          "title": "ticket",
+          "text": "le document remis après l’achat",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 70 désigne précisément le prix des fraises annoncé ?",
+          "choices": [
+            "4,70 euros",
+            "30 centimes",
+            "ticket"
+          ],
+          "answer": "4,70 euros",
+          "explanation": "? 4,70 euros ? correspond ? ? le prix des fraises annoncé ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: la monnaie rendue sur cinq euros.",
+          "answer": "30 centimes",
+          "explanation": "Le terme correspondant est « 30 centimes »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 70, associez la définition « le document remis après l’achat » au bon terme.",
+          "choices": [
+            "ticket",
+            "4,70 euros",
+            "addition"
+          ],
+          "answer": "ticket",
+          "explanation": "? ticket ? correspond ? ? le document remis après l’achat ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour la note demandée au restaurant.",
+          "answer": "addition",
+          "explanation": "Le terme exact est « addition »."
+        }
+      ]
+    },
+    {
+      "id": "page-71",
+      "title": "Prix et paiement · Entraînement · page d’exercices",
+      "sourcePages": "71",
+      "legacyProgressIds": [
+        "payment"
+      ],
+      "goal": "Identifier « 7,60 euros », « abricots » et « formule » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 71: « 7,60 euros » est présenté comme le prix des courgettes cité.",
+        "Le vocabulaire de la page distingue aussi « abricots » (un produit dont le prix est demandé) et « formule » (un repas dont on demande le prix).",
+        "Pour réutiliser cette page, mémorisez « combien »: le mot interrogatif du dialogue de prix."
+      ],
+      "cards": [
+        {
+          "title": "7,60 euros",
+          "text": "le prix des courgettes cité",
+          "tone": "lilac"
+        },
+        {
+          "title": "abricots",
+          "text": "un produit dont le prix est demandé",
+          "tone": "peach"
+        },
+        {
+          "title": "formule",
+          "text": "un repas dont on demande le prix",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 71, lequel correspond à cette définition : le prix des courgettes cité ?",
+          "choices": [
+            "7,60 euros",
+            "abricots",
+            "combien"
+          ],
+          "answer": "7,60 euros",
+          "explanation": "? 7,60 euros ? correspond ? ? le prix des courgettes cité ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 71: « un produit dont le prix est demandé » → ___.",
+          "answer": "abricots",
+          "explanation": "Il faut écrire « abricots »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 71 est associé à la définition « un repas dont on demande le prix » ?",
+          "choices": [
+            "formule",
+            "7,60 euros",
+            "abricots"
+          ],
+          "answer": "formule",
+          "explanation": "? formule ? correspond ? ? un repas dont on demande le prix ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « le mot interrogatif du dialogue de prix ».",
+          "answer": "combien",
+          "explanation": "« combien » désigne « le mot interrogatif du dialogue de prix »."
+        }
+      ]
+    },
+    {
+      "id": "page-72",
+      "title": "La ville et les directions · Découverte · page de leçon",
+      "sourcePages": "72",
+      "legacyProgressIds": [
+        "directions"
+      ],
+      "goal": "Identifier « tout droit », « à droite » et « à gauche » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 72: « tout droit » est présenté comme l’instruction après la gare.",
+        "Le vocabulaire de la page distingue aussi « à droite » (la direction prise après la place) et « à gauche » (la direction prise après la poste).",
+        "Pour réutiliser cette page, mémorisez « devant »: la position de la gare et de l’école."
+      ],
+      "cards": [
+        {
+          "title": "tout droit",
+          "text": "l’instruction après la gare",
+          "tone": "lilac"
+        },
+        {
+          "title": "à droite",
+          "text": "la direction prise après la place",
+          "tone": "peach"
+        },
+        {
+          "title": "à gauche",
+          "text": "la direction prise après la poste",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 72 désigne précisément l’instruction après la gare ?",
+          "choices": [
+            "tout droit",
+            "à droite",
+            "à gauche"
+          ],
+          "answer": "tout droit",
+          "explanation": "? tout droit ? correspond ? ? l’instruction après la gare ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: la direction prise après la place.",
+          "answer": "à droite",
+          "explanation": "Le terme correspondant est « à droite »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 72, associez la définition « la direction prise après la poste » au bon terme.",
+          "choices": [
+            "à gauche",
+            "tout droit",
+            "devant"
+          ],
+          "answer": "à gauche",
+          "explanation": "? à gauche ? correspond ? ? la direction prise après la poste ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour la position de la gare et de l’école.",
+          "answer": "devant",
+          "explanation": "Le terme exact est « devant »."
+        }
+      ]
+    },
+    {
+      "id": "page-73",
+      "title": "La ville et les directions · Entraînement · page d’exercices",
+      "sourcePages": "73",
+      "legacyProgressIds": [
+        "directions"
+      ],
+      "goal": "Identifier « rue de l’Église », « rue des Écoles » et « numéro 13 » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 73: « rue de l’Église » est présenté comme la rue où l’on marche tout droit.",
+        "Le vocabulaire de la page distingue aussi « rue des Écoles » (la rue où se trouve l’adresse de Romain) et « numéro 13 » (le numéro de l’adresse de Romain).",
+        "Pour réutiliser cette page, mémorisez « poste »: le lieu devant lequel on passe."
+      ],
+      "cards": [
+        {
+          "title": "rue de l’Église",
+          "text": "la rue où l’on marche tout droit",
+          "tone": "lilac"
+        },
+        {
+          "title": "rue des Écoles",
+          "text": "la rue où se trouve l’adresse de Romain",
+          "tone": "peach"
+        },
+        {
+          "title": "numéro 13",
+          "text": "le numéro de l’adresse de Romain",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 73, lequel correspond à cette définition : la rue où l’on marche tout droit ?",
+          "choices": [
+            "rue de l’Église",
+            "rue des Écoles",
+            "poste"
+          ],
+          "answer": "rue de l’Église",
+          "explanation": "? rue de l’Église ? correspond ? ? la rue où l’on marche tout droit ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 73: « la rue où se trouve l’adresse de Romain » → ___.",
+          "answer": "rue des Écoles",
+          "explanation": "Il faut écrire « rue des Écoles »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 73 est associé à la définition « le numéro de l’adresse de Romain » ?",
+          "choices": [
+            "numéro 13",
+            "rue de l’Église",
+            "rue des Écoles"
+          ],
+          "answer": "numéro 13",
+          "explanation": "? numéro 13 ? correspond ? ? le numéro de l’adresse de Romain ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « le lieu devant lequel on passe ».",
+          "answer": "poste",
+          "explanation": "« poste » désigne « le lieu devant lequel on passe »."
+        }
+      ]
+    },
+    {
+      "id": "page-74",
+      "title": "La ville et les directions · Découverte · page de leçon",
+      "sourcePages": "74",
+      "legacyProgressIds": [
+        "directions"
+      ],
+      "goal": "Identifier « à l’ouest », « Nord-Est » et « près » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 74: « à l’ouest » est présenté comme la position de la Bretagne en France.",
+        "Le vocabulaire de la page distingue aussi « Nord-Est » (la région où habite le locuteur) et « près » (l’opposé de loin).",
+        "Pour réutiliser cette page, mémorisez « loin »: la distance de la gare dans la question."
+      ],
+      "cards": [
+        {
+          "title": "à l’ouest",
+          "text": "la position de la Bretagne en France",
+          "tone": "lilac"
+        },
+        {
+          "title": "Nord-Est",
+          "text": "la région où habite le locuteur",
+          "tone": "peach"
+        },
+        {
+          "title": "près",
+          "text": "l’opposé de loin",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 74 désigne précisément la position de la Bretagne en France ?",
+          "choices": [
+            "à l’ouest",
+            "Nord-Est",
+            "près"
+          ],
+          "answer": "à l’ouest",
+          "explanation": "? à l’ouest ? correspond ? ? la position de la Bretagne en France ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: la région où habite le locuteur.",
+          "answer": "Nord-Est",
+          "explanation": "Le terme correspondant est « Nord-Est »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 74, associez la définition « l’opposé de loin » au bon terme.",
+          "choices": [
+            "près",
+            "à l’ouest",
+            "loin"
+          ],
+          "answer": "près",
+          "explanation": "? près ? correspond ? ? l’opposé de loin ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour la distance de la gare dans la question.",
+          "answer": "loin",
+          "explanation": "Le terme exact est « loin »."
+        }
+      ]
+    },
+    {
+      "id": "page-75",
+      "title": "La ville et les directions · Entraînement · page d’exercices",
+      "sourcePages": "75",
+      "legacyProgressIds": [
+        "directions"
+      ],
+      "goal": "Identifier « cinéma », « à côté » et « tout droit » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 75: « cinéma » est présenté comme un lieu que l’on passe dans les indications.",
+        "Le vocabulaire de la page distingue aussi « à côté » (la position de la poste par rapport à l’école) et « tout droit » (l’instruction pour continuer dans la rue).",
+        "Pour réutiliser cette page, mémorisez « perdu »: l’état de la personne qui demande son chemin."
+      ],
+      "cards": [
+        {
+          "title": "cinéma",
+          "text": "un lieu que l’on passe dans les indications",
+          "tone": "lilac"
+        },
+        {
+          "title": "à côté",
+          "text": "la position de la poste par rapport à l’école",
+          "tone": "peach"
+        },
+        {
+          "title": "tout droit",
+          "text": "l’instruction pour continuer dans la rue",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 75, lequel correspond à cette définition : un lieu que l’on passe dans les indications ?",
+          "choices": [
+            "cinéma",
+            "à côté",
+            "perdu"
+          ],
+          "answer": "cinéma",
+          "explanation": "? cinéma ? correspond ? ? un lieu que l’on passe dans les indications ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 75: « la position de la poste par rapport à l’école » → ___.",
+          "answer": "à côté",
+          "explanation": "Il faut écrire « à côté »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 75 est associé à la définition « l’instruction pour continuer dans la rue » ?",
+          "choices": [
+            "tout droit",
+            "cinéma",
+            "à côté"
+          ],
+          "answer": "tout droit",
+          "explanation": "? tout droit ? correspond ? ? l’instruction pour continuer dans la rue ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « l’état de la personne qui demande son chemin ».",
+          "answer": "perdu",
+          "explanation": "« perdu » désigne « l’état de la personne qui demande son chemin »."
+        }
+      ]
+    },
+    {
+      "id": "page-76",
+      "title": "Les transports · Découverte · page de leçon",
+      "sourcePages": "76",
+      "legacyProgressIds": [
+        "transport"
+      ],
+      "goal": "Identifier « tramway », « billet » et « arrêt de bus » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 76: « tramway » est présenté comme un transport urbain sur rails.",
+        "Le vocabulaire de la page distingue aussi « billet » (un titre de transport) et « arrêt de bus » (le lieu où le bus prend les voyageurs).",
+        "Pour réutiliser cette page, mémorisez « voie »: l’endroit où arrive le train."
+      ],
+      "cards": [
+        {
+          "title": "tramway",
+          "text": "un transport urbain sur rails",
+          "tone": "lilac"
+        },
+        {
+          "title": "billet",
+          "text": "un titre de transport",
+          "tone": "peach"
+        },
+        {
+          "title": "arrêt de bus",
+          "text": "le lieu où le bus prend les voyageurs",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 76 désigne précisément un transport urbain sur rails ?",
+          "choices": [
+            "tramway",
+            "billet",
+            "arrêt de bus"
+          ],
+          "answer": "tramway",
+          "explanation": "? tramway ? correspond ? ? un transport urbain sur rails ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: un titre de transport.",
+          "answer": "billet",
+          "explanation": "Le terme correspondant est « billet »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 76, associez la définition « le lieu où le bus prend les voyageurs » au bon terme.",
+          "choices": [
+            "arrêt de bus",
+            "tramway",
+            "voie"
+          ],
+          "answer": "arrêt de bus",
+          "explanation": "? arrêt de bus ? correspond ? ? le lieu où le bus prend les voyageurs ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour l’endroit où arrive le train.",
+          "answer": "voie",
+          "explanation": "Le terme exact est « voie »."
+        }
+      ]
+    },
+    {
+      "id": "page-77",
+      "title": "Les transports · Entraînement · page d’exercices",
+      "sourcePages": "77",
+      "legacyProgressIds": [
+        "transport"
+      ],
+      "goal": "Identifier « station », « billet de train » et « arrêt de bus » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 77: « station » est présenté comme un lieu du réseau de métro.",
+        "Le vocabulaire de la page distingue aussi « billet de train » (un titre pour voyager en train) et « arrêt de bus » (un lieu desservi par le bus).",
+        "Pour réutiliser cette page, mémorisez « train »: un transport représenté sur le billet."
+      ],
+      "cards": [
+        {
+          "title": "station",
+          "text": "un lieu du réseau de métro",
+          "tone": "lilac"
+        },
+        {
+          "title": "billet de train",
+          "text": "un titre pour voyager en train",
+          "tone": "peach"
+        },
+        {
+          "title": "arrêt de bus",
+          "text": "un lieu desservi par le bus",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 77, lequel correspond à cette définition : un lieu du réseau de métro ?",
+          "choices": [
+            "station",
+            "billet de train",
+            "train"
+          ],
+          "answer": "station",
+          "explanation": "? station ? correspond ? ? un lieu du réseau de métro ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 77: « un titre pour voyager en train » → ___.",
+          "answer": "billet de train",
+          "explanation": "Il faut écrire « billet de train »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 77 est associé à la définition « un lieu desservi par le bus » ?",
+          "choices": [
+            "arrêt de bus",
+            "station",
+            "billet de train"
+          ],
+          "answer": "arrêt de bus",
+          "explanation": "? arrêt de bus ? correspond ? ? un lieu desservi par le bus ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « un transport représenté sur le billet ».",
+          "answer": "train",
+          "explanation": "« train » désigne « un transport représenté sur le billet »."
+        }
+      ]
+    },
+    {
+      "id": "page-78",
+      "title": "Les transports · Découverte · page de leçon",
+      "sourcePages": "78",
+      "legacyProgressIds": [
+        "transport"
+      ],
+      "goal": "Identifier « correspondance », « sortie » et « en direction de » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 78: « correspondance » est présenté comme le changement entre deux lignes.",
+        "Le vocabulaire de la page distingue aussi « sortie » (le passage pour quitter la station) et « en direction de » (les mots qui indiquent la destination).",
+        "Pour réutiliser cette page, mémorisez « ligne de métro »: un trajet d’une station à une autre."
+      ],
+      "cards": [
+        {
+          "title": "correspondance",
+          "text": "le changement entre deux lignes",
+          "tone": "lilac"
+        },
+        {
+          "title": "sortie",
+          "text": "le passage pour quitter la station",
+          "tone": "peach"
+        },
+        {
+          "title": "en direction de",
+          "text": "les mots qui indiquent la destination",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 78 désigne précisément le changement entre deux lignes ?",
+          "choices": [
+            "correspondance",
+            "sortie",
+            "en direction de"
+          ],
+          "answer": "correspondance",
+          "explanation": "? correspondance ? correspond ? ? le changement entre deux lignes ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: le passage pour quitter la station.",
+          "answer": "sortie",
+          "explanation": "Le terme correspondant est « sortie »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 78, associez la définition « les mots qui indiquent la destination » au bon terme.",
+          "choices": [
+            "en direction de",
+            "correspondance",
+            "ligne de métro"
+          ],
+          "answer": "en direction de",
+          "explanation": "? en direction de ? correspond ? ? les mots qui indiquent la destination ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour un trajet d’une station à une autre.",
+          "answer": "ligne de métro",
+          "explanation": "Le terme exact est « ligne de métro »."
+        }
+      ]
+    },
+    {
+      "id": "page-79",
+      "title": "Les transports · Entraînement · page d’exercices",
+      "sourcePages": "79",
+      "legacyProgressIds": [
+        "transport"
+      ],
+      "goal": "Identifier « Porte d’Orléans », « Père-Lachaise » et « Montparnasse-Bienvenüe » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 79: « Porte d’Orléans » est présenté comme la station de départ d’un itinéraire.",
+        "Le vocabulaire de la page distingue aussi « Père-Lachaise » (une station du plan) et « Montparnasse-Bienvenüe » (une station du réseau).",
+        "Pour réutiliser cette page, mémorisez « correspondance »: le changement de ligne demandé."
+      ],
+      "cards": [
+        {
+          "title": "Porte d’Orléans",
+          "text": "la station de départ d’un itinéraire",
+          "tone": "lilac"
+        },
+        {
+          "title": "Père-Lachaise",
+          "text": "une station du plan",
+          "tone": "peach"
+        },
+        {
+          "title": "Montparnasse-Bienvenüe",
+          "text": "une station du réseau",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 79, lequel correspond à cette définition : la station de départ d’un itinéraire ?",
+          "choices": [
+            "Porte d’Orléans",
+            "Père-Lachaise",
+            "correspondance"
+          ],
+          "answer": "Porte d’Orléans",
+          "explanation": "? Porte d’Orléans ? correspond ? ? la station de départ d’un itinéraire ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 79: « une station du plan » → ___.",
+          "answer": "Père-Lachaise",
+          "explanation": "Il faut écrire « Père-Lachaise »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 79 est associé à la définition « une station du réseau » ?",
+          "choices": [
+            "Montparnasse-Bienvenüe",
+            "Porte d’Orléans",
+            "Père-Lachaise"
+          ],
+          "answer": "Montparnasse-Bienvenüe",
+          "explanation": "? Montparnasse-Bienvenüe ? correspond ? ? une station du réseau ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « le changement de ligne demandé ».",
+          "answer": "correspondance",
+          "explanation": "« correspondance » désigne « le changement de ligne demandé »."
+        }
+      ]
+    },
+    {
+      "id": "page-80",
+      "title": "Les transports · Découverte · page de leçon",
+      "sourcePages": "80",
+      "legacyProgressIds": [
+        "transport"
+      ],
+      "goal": "Identifier « Bruxelles-Midi », « 21 juin » et « place assise » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 80: « Bruxelles-Midi » est présenté comme la destination du billet.",
+        "Le vocabulaire de la page distingue aussi « 21 juin » (la date du voyage) et « place assise » (la place réservée dans le train).",
+        "Pour réutiliser cette page, mémorisez « composter »: l’action à faire avant l’accès au train."
+      ],
+      "cards": [
+        {
+          "title": "Bruxelles-Midi",
+          "text": "la destination du billet",
+          "tone": "lilac"
+        },
+        {
+          "title": "21 juin",
+          "text": "la date du voyage",
+          "tone": "peach"
+        },
+        {
+          "title": "place assise",
+          "text": "la place réservée dans le train",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 80 désigne précisément la destination du billet ?",
+          "choices": [
+            "Bruxelles-Midi",
+            "21 juin",
+            "place assise"
+          ],
+          "answer": "Bruxelles-Midi",
+          "explanation": "? Bruxelles-Midi ? correspond ? ? la destination du billet ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: la date du voyage.",
+          "answer": "21 juin",
+          "explanation": "Le terme correspondant est « 21 juin »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 80, associez la définition « la place réservée dans le train » au bon terme.",
+          "choices": [
+            "place assise",
+            "Bruxelles-Midi",
+            "composter"
+          ],
+          "answer": "place assise",
+          "explanation": "? place assise ? correspond ? ? la place réservée dans le train ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour l’action à faire avant l’accès au train.",
+          "answer": "composter",
+          "explanation": "Le terme exact est « composter »."
+        }
+      ]
+    },
+    {
+      "id": "page-81",
+      "title": "Les transports · Entraînement · page d’exercices",
+      "sourcePages": "81",
+      "legacyProgressIds": [
+        "transport"
+      ],
+      "goal": "Identifier « Metz Ville », « Cannes » et « 06 h 47 » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 81: « Metz Ville » est présenté comme la gare de départ du billet.",
+        "Le vocabulaire de la page distingue aussi « Cannes » (la gare d’arrivée du billet) et « 06 h 47 » (l’heure de départ indiquée).",
+        "Pour réutiliser cette page, mémorisez « 15 h 32 »: l’heure d’arrivée indiquée."
+      ],
+      "cards": [
+        {
+          "title": "Metz Ville",
+          "text": "la gare de départ du billet",
+          "tone": "lilac"
+        },
+        {
+          "title": "Cannes",
+          "text": "la gare d’arrivée du billet",
+          "tone": "peach"
+        },
+        {
+          "title": "06 h 47",
+          "text": "l’heure de départ indiquée",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 81, lequel correspond à cette définition : la gare de départ du billet ?",
+          "choices": [
+            "Metz Ville",
+            "Cannes",
+            "15 h 32"
+          ],
+          "answer": "Metz Ville",
+          "explanation": "? Metz Ville ? correspond ? ? la gare de départ du billet ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 81: « la gare d’arrivée du billet » → ___.",
+          "answer": "Cannes",
+          "explanation": "Il faut écrire « Cannes »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 81 est associé à la définition « l’heure de départ indiquée » ?",
+          "choices": [
+            "06 h 47",
+            "Metz Ville",
+            "Cannes"
+          ],
+          "answer": "06 h 47",
+          "explanation": "? 06 h 47 ? correspond ? ? l’heure de départ indiquée ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « l’heure d’arrivée indiquée ».",
+          "answer": "15 h 32",
+          "explanation": "« 15 h 32 » désigne « l’heure d’arrivée indiquée »."
+        }
+      ]
+    },
+    {
+      "id": "page-82",
+      "title": "Les petits commerces · Découverte · page de leçon",
+      "sourcePages": "82",
+      "legacyProgressIds": [
+        "shops"
+      ],
+      "goal": "Identifier « roman », « agenda » et « rayon papeterie » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 82: « roman » est présenté comme un livre recherché en librairie.",
+        "Le vocabulaire de la page distingue aussi « agenda » (un article de papeterie demandé) et « rayon papeterie » (l’endroit où sont les fournitures).",
+        "Pour réutiliser cette page, mémorisez « coiffeur »: un professionnel chez qui on prend rendez-vous."
+      ],
+      "cards": [
+        {
+          "title": "roman",
+          "text": "un livre recherché en librairie",
+          "tone": "lilac"
+        },
+        {
+          "title": "agenda",
+          "text": "un article de papeterie demandé",
+          "tone": "peach"
+        },
+        {
+          "title": "rayon papeterie",
+          "text": "l’endroit où sont les fournitures",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 82 désigne précisément un livre recherché en librairie ?",
+          "choices": [
+            "roman",
+            "agenda",
+            "rayon papeterie"
+          ],
+          "answer": "roman",
+          "explanation": "? roman ? correspond ? ? un livre recherché en librairie ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: un article de papeterie demandé.",
+          "answer": "agenda",
+          "explanation": "Le terme correspondant est « agenda »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 82, associez la définition « l’endroit où sont les fournitures » au bon terme.",
+          "choices": [
+            "rayon papeterie",
+            "roman",
+            "coiffeur"
+          ],
+          "answer": "rayon papeterie",
+          "explanation": "? rayon papeterie ? correspond ? ? l’endroit où sont les fournitures ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour un professionnel chez qui on prend rendez-vous.",
+          "answer": "coiffeur",
+          "explanation": "Le terme exact est « coiffeur »."
+        }
+      ]
+    },
+    {
+      "id": "page-83",
+      "title": "Les petits commerces · Entraînement · page d’exercices",
+      "sourcePages": "83",
+      "legacyProgressIds": [
+        "shops"
+      ],
+      "goal": "Identifier « fournitures scolaires », « librairie » et « marchand de journaux » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 83: « fournitures scolaires » est présenté comme les articles achetés à la papeterie.",
+        "Le vocabulaire de la page distingue aussi « librairie » (le commerce où l’on achète un livre) et « marchand de journaux » (le commerce qui vend le journal).",
+        "Pour réutiliser cette page, mémorisez « coiffeur »: le professionnel pour une coupe."
+      ],
+      "cards": [
+        {
+          "title": "fournitures scolaires",
+          "text": "les articles achetés à la papeterie",
+          "tone": "lilac"
+        },
+        {
+          "title": "librairie",
+          "text": "le commerce où l’on achète un livre",
+          "tone": "peach"
+        },
+        {
+          "title": "marchand de journaux",
+          "text": "le commerce qui vend le journal",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 83, lequel correspond à cette définition : les articles achetés à la papeterie ?",
+          "choices": [
+            "fournitures scolaires",
+            "librairie",
+            "coiffeur"
+          ],
+          "answer": "fournitures scolaires",
+          "explanation": "? fournitures scolaires ? correspond ? ? les articles achetés à la papeterie ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 83: « le commerce où l’on achète un livre » → ___.",
+          "answer": "librairie",
+          "explanation": "Il faut écrire « librairie »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 83 est associé à la définition « le commerce qui vend le journal » ?",
+          "choices": [
+            "marchand de journaux",
+            "fournitures scolaires",
+            "librairie"
+          ],
+          "answer": "marchand de journaux",
+          "explanation": "? marchand de journaux ? correspond ? ? le commerce qui vend le journal ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « le professionnel pour une coupe ».",
+          "answer": "coiffeur",
+          "explanation": "« coiffeur » désigne « le professionnel pour une coupe »."
+        }
+      ]
+    },
+    {
+      "id": "page-84",
+      "title": "La description physique · Découverte · page de leçon",
+      "sourcePages": "84",
+      "legacyProgressIds": [
+        "appearance"
+      ],
+      "goal": "Identifier « menton », « cheveux raides » et « yeux verts » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 84: « menton » est présenté comme une partie du visage.",
+        "Le vocabulaire de la page distingue aussi « cheveux raides » (une texture de cheveux) et « yeux verts » (la couleur des yeux de Julie).",
+        "Pour réutiliser cette page, mémorisez « brune »: une femme aux cheveux bruns."
+      ],
+      "cards": [
+        {
+          "title": "menton",
+          "text": "une partie du visage",
+          "tone": "lilac"
+        },
+        {
+          "title": "cheveux raides",
+          "text": "une texture de cheveux",
+          "tone": "peach"
+        },
+        {
+          "title": "yeux verts",
+          "text": "la couleur des yeux de Julie",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 84 désigne précisément une partie du visage ?",
+          "choices": [
+            "menton",
+            "cheveux raides",
+            "yeux verts"
+          ],
+          "answer": "menton",
+          "explanation": "? menton ? correspond ? ? une partie du visage ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: une texture de cheveux.",
+          "answer": "cheveux raides",
+          "explanation": "Le terme correspondant est « cheveux raides »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 84, associez la définition « la couleur des yeux de Julie » au bon terme.",
+          "choices": [
+            "yeux verts",
+            "menton",
+            "brune"
+          ],
+          "answer": "yeux verts",
+          "explanation": "? yeux verts ? correspond ? ? la couleur des yeux de Julie ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour une femme aux cheveux bruns.",
+          "answer": "brune",
+          "explanation": "Le terme exact est « brune »."
+        }
+      ]
+    },
+    {
+      "id": "page-85",
+      "title": "La description physique · Entraînement · page d’exercices",
+      "sourcePages": "85",
+      "legacyProgressIds": [
+        "appearance"
+      ],
+      "goal": "Identifier « bleus », « longs » et « roux » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 85: « bleus » est présenté comme la couleur possible des yeux.",
+        "Le vocabulaire de la page distingue aussi « longs » (la longueur possible des cheveux) et « roux » (une couleur de cheveux).",
+        "Pour réutiliser cette page, mémorisez « bruns »: la couleur de cheveux à transformer au féminin/pluriel."
+      ],
+      "cards": [
+        {
+          "title": "bleus",
+          "text": "la couleur possible des yeux",
+          "tone": "lilac"
+        },
+        {
+          "title": "longs",
+          "text": "la longueur possible des cheveux",
+          "tone": "peach"
+        },
+        {
+          "title": "roux",
+          "text": "une couleur de cheveux",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 85, lequel correspond à cette définition : la couleur possible des yeux ?",
+          "choices": [
+            "bleus",
+            "longs",
+            "bruns"
+          ],
+          "answer": "bleus",
+          "explanation": "? bleus ? correspond ? ? la couleur possible des yeux ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 85: « la longueur possible des cheveux » → ___.",
+          "answer": "longs",
+          "explanation": "Il faut écrire « longs »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 85 est associé à la définition « une couleur de cheveux » ?",
+          "choices": [
+            "roux",
+            "bleus",
+            "longs"
+          ],
+          "answer": "roux",
+          "explanation": "? roux ? correspond ? ? une couleur de cheveux ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « la couleur de cheveux à transformer au féminin/pluriel ».",
+          "answer": "bruns",
+          "explanation": "« bruns » désigne « la couleur de cheveux à transformer au féminin/pluriel »."
+        }
+      ]
+    },
+    {
+      "id": "page-86",
+      "title": "La description physique · Découverte · page de leçon",
+      "sourcePages": "86",
+      "legacyProgressIds": [
+        "appearance"
+      ],
+      "goal": "Identifier « 1,87 mètre », « 1,65 mètre » et « 120 kg » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 86: « 1,87 mètre » est présenté comme la taille de Paul.",
+        "Le vocabulaire de la page distingue aussi « 1,65 mètre » (la taille de Jean) et « 120 kg » (le poids de Paul).",
+        "Pour réutiliser cette page, mémorisez « taille moyenne »: la description de la mère."
+      ],
+      "cards": [
+        {
+          "title": "1,87 mètre",
+          "text": "la taille de Paul",
+          "tone": "lilac"
+        },
+        {
+          "title": "1,65 mètre",
+          "text": "la taille de Jean",
+          "tone": "peach"
+        },
+        {
+          "title": "120 kg",
+          "text": "le poids de Paul",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 86 désigne précisément la taille de Paul ?",
+          "choices": [
+            "1,87 mètre",
+            "1,65 mètre",
+            "120 kg"
+          ],
+          "answer": "1,87 mètre",
+          "explanation": "? 1,87 mètre ? correspond ? ? la taille de Paul ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: la taille de Jean.",
+          "answer": "1,65 mètre",
+          "explanation": "Le terme correspondant est « 1,65 mètre »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 86, associez la définition « le poids de Paul » au bon terme.",
+          "choices": [
+            "120 kg",
+            "1,87 mètre",
+            "taille moyenne"
+          ],
+          "answer": "120 kg",
+          "explanation": "? 120 kg ? correspond ? ? le poids de Paul ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour la description de la mère.",
+          "answer": "taille moyenne",
+          "explanation": "Le terme exact est « taille moyenne »."
+        }
+      ]
+    },
+    {
+      "id": "page-87",
+      "title": "La description physique · Entraînement · page d’exercices",
+      "sourcePages": "87",
+      "legacyProgressIds": [
+        "appearance"
+      ],
+      "goal": "Identifier « mince », « petite » et « grand » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 87: « mince » est présenté comme le contraire de gros dans l’exercice.",
+        "Le vocabulaire de la page distingue aussi « petite » (le contraire de grande au féminin) et « grand » (la taille demandée pour Marco).",
+        "Pour réutiliser cette page, mémorisez « 90 kilos »: le poids indiqué dans une phrase."
+      ],
+      "cards": [
+        {
+          "title": "mince",
+          "text": "le contraire de gros dans l’exercice",
+          "tone": "lilac"
+        },
+        {
+          "title": "petite",
+          "text": "le contraire de grande au féminin",
+          "tone": "peach"
+        },
+        {
+          "title": "grand",
+          "text": "la taille demandée pour Marco",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 87, lequel correspond à cette définition : le contraire de gros dans l’exercice ?",
+          "choices": [
+            "mince",
+            "petite",
+            "90 kilos"
+          ],
+          "answer": "mince",
+          "explanation": "? mince ? correspond ? ? le contraire de gros dans l’exercice ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 87: « le contraire de grande au féminin » → ___.",
+          "answer": "petite",
+          "explanation": "Il faut écrire « petite »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 87 est associé à la définition « la taille demandée pour Marco » ?",
+          "choices": [
+            "grand",
+            "mince",
+            "petite"
+          ],
+          "answer": "grand",
+          "explanation": "? grand ? correspond ? ? la taille demandée pour Marco ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « le poids indiqué dans une phrase ».",
+          "answer": "90 kilos",
+          "explanation": "« 90 kilos » désigne « le poids indiqué dans une phrase »."
+        }
+      ]
+    },
+    {
+      "id": "page-88",
+      "title": "Les vêtements · Découverte · page de leçon",
+      "sourcePages": "88",
+      "legacyProgressIds": [
+        "clothing"
+      ],
+      "goal": "Identifier « robe », « jupe » et « veste » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 88: « robe » est présenté comme un vêtement recherché dans le dialogue.",
+        "Le vocabulaire de la page distingue aussi « jupe » (un vêtement du rayon femme) et « veste » (un vêtement disponible avec la jupe).",
+        "Pour réutiliser cette page, mémorisez « chemisiers »: les articles près des tailleurs."
+      ],
+      "cards": [
+        {
+          "title": "robe",
+          "text": "un vêtement recherché dans le dialogue",
+          "tone": "lilac"
+        },
+        {
+          "title": "jupe",
+          "text": "un vêtement du rayon femme",
+          "tone": "peach"
+        },
+        {
+          "title": "veste",
+          "text": "un vêtement disponible avec la jupe",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 88 désigne précisément un vêtement recherché dans le dialogue ?",
+          "choices": [
+            "robe",
+            "jupe",
+            "veste"
+          ],
+          "answer": "robe",
+          "explanation": "? robe ? correspond ? ? un vêtement recherché dans le dialogue ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: un vêtement du rayon femme.",
+          "answer": "jupe",
+          "explanation": "Le terme correspondant est « jupe »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 88, associez la définition « un vêtement disponible avec la jupe » au bon terme.",
+          "choices": [
+            "veste",
+            "robe",
+            "chemisiers"
+          ],
+          "answer": "veste",
+          "explanation": "? veste ? correspond ? ? un vêtement disponible avec la jupe ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour les articles près des tailleurs.",
+          "answer": "chemisiers",
+          "explanation": "Le terme exact est « chemisiers »."
+        }
+      ]
+    },
+    {
+      "id": "page-89",
+      "title": "Les vêtements · Entraînement · page d’exercices",
+      "sourcePages": "89",
+      "legacyProgressIds": [
+        "clothing"
+      ],
+      "goal": "Identifier « chemise », « jupe » et « tailleur » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 89: « chemise » est présenté comme un vêtement à relier à son image.",
+        "Le vocabulaire de la page distingue aussi « jupe » (un vêtement du rayon femme) et « tailleur » (un ensemble féminin de vêtements).",
+        "Pour réutiliser cette page, mémorisez « pantalon »: un vêtement à retrouver dans la grille."
+      ],
+      "cards": [
+        {
+          "title": "chemise",
+          "text": "un vêtement à relier à son image",
+          "tone": "lilac"
+        },
+        {
+          "title": "jupe",
+          "text": "un vêtement du rayon femme",
+          "tone": "peach"
+        },
+        {
+          "title": "tailleur",
+          "text": "un ensemble féminin de vêtements",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 89, lequel correspond à cette définition : un vêtement à relier à son image ?",
+          "choices": [
+            "chemise",
+            "jupe",
+            "pantalon"
+          ],
+          "answer": "chemise",
+          "explanation": "? chemise ? correspond ? ? un vêtement à relier à son image ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 89: « un vêtement du rayon femme » → ___.",
+          "answer": "jupe",
+          "explanation": "Il faut écrire « jupe »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 89 est associé à la définition « un ensemble féminin de vêtements » ?",
+          "choices": [
+            "tailleur",
+            "chemise",
+            "jupe"
+          ],
+          "answer": "tailleur",
+          "explanation": "? tailleur ? correspond ? ? un ensemble féminin de vêtements ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « un vêtement à retrouver dans la grille ».",
+          "answer": "pantalon",
+          "explanation": "« pantalon » désigne « un vêtement à retrouver dans la grille »."
+        }
+      ]
+    },
+    {
+      "id": "page-90",
+      "title": "Les vêtements · Découverte · page de leçon",
+      "sourcePages": "90",
+      "legacyProgressIds": [
+        "clothing"
+      ],
+      "goal": "Identifier « short », « soutien-gorge » et « ceinture » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 90: « short » est présenté comme un vêtement court.",
+        "Le vocabulaire de la page distingue aussi « soutien-gorge » (un sous-vêtement féminin) et « ceinture » (un accessoire porté à la taille).",
+        "Pour réutiliser cette page, mémorisez « parapluie »: un accessoire contre la pluie."
+      ],
+      "cards": [
+        {
+          "title": "short",
+          "text": "un vêtement court",
+          "tone": "lilac"
+        },
+        {
+          "title": "soutien-gorge",
+          "text": "un sous-vêtement féminin",
+          "tone": "peach"
+        },
+        {
+          "title": "ceinture",
+          "text": "un accessoire porté à la taille",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 90 désigne précisément un vêtement court ?",
+          "choices": [
+            "short",
+            "soutien-gorge",
+            "ceinture"
+          ],
+          "answer": "short",
+          "explanation": "? short ? correspond ? ? un vêtement court ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: un sous-vêtement féminin.",
+          "answer": "soutien-gorge",
+          "explanation": "Le terme correspondant est « soutien-gorge »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 90, associez la définition « un accessoire porté à la taille » au bon terme.",
+          "choices": [
+            "ceinture",
+            "short",
+            "parapluie"
+          ],
+          "answer": "ceinture",
+          "explanation": "? ceinture ? correspond ? ? un accessoire porté à la taille ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour un accessoire contre la pluie.",
+          "answer": "parapluie",
+          "explanation": "Le terme exact est « parapluie »."
+        }
+      ]
+    },
+    {
+      "id": "page-91",
+      "title": "Les vêtements · Entraînement · page d’exercices",
+      "sourcePages": "91",
+      "legacyProgressIds": [
+        "clothing"
+      ],
+      "goal": "Identifier « cravate », « pull » et « chapeau » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 91: « cravate » est présenté comme un accessoire à classer.",
+        "Le vocabulaire de la page distingue aussi « pull » (un vêtement à distinguer des sous-vêtements) et « chapeau » (un accessoire proposé).",
+        "Pour réutiliser cette page, mémorisez « chaussettes »: un vêtement à porter aux pieds."
+      ],
+      "cards": [
+        {
+          "title": "cravate",
+          "text": "un accessoire à classer",
+          "tone": "lilac"
+        },
+        {
+          "title": "pull",
+          "text": "un vêtement à distinguer des sous-vêtements",
+          "tone": "peach"
+        },
+        {
+          "title": "chapeau",
+          "text": "un accessoire proposé",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 91, lequel correspond à cette définition : un accessoire à classer ?",
+          "choices": [
+            "cravate",
+            "pull",
+            "chaussettes"
+          ],
+          "answer": "cravate",
+          "explanation": "? cravate ? correspond ? ? un accessoire à classer ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 91: « un vêtement à distinguer des sous-vêtements » → ___.",
+          "answer": "pull",
+          "explanation": "Il faut écrire « pull »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 91 est associé à la définition « un accessoire proposé » ?",
+          "choices": [
+            "chapeau",
+            "cravate",
+            "pull"
+          ],
+          "answer": "chapeau",
+          "explanation": "? chapeau ? correspond ? ? un accessoire proposé ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « un vêtement à porter aux pieds ».",
+          "answer": "chaussettes",
+          "explanation": "« chaussettes » désigne « un vêtement à porter aux pieds »."
+        }
+      ]
+    },
+    {
+      "id": "page-92",
+      "title": "La santé · Découverte · page de leçon",
+      "sourcePages": "92",
+      "legacyProgressIds": [
+        "health"
+      ],
+      "goal": "Identifier « ventre », « jambe » et « fièvre » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 92: « ventre » est présenté comme une partie du corps où le patient a mal.",
+        "Le vocabulaire de la page distingue aussi « jambe » (une partie du corps) et « fièvre » (un symptôme du patient).",
+        "Pour réutiliser cette page, mémorisez « ordonnance »: le document remis par le médecin."
+      ],
+      "cards": [
+        {
+          "title": "ventre",
+          "text": "une partie du corps où le patient a mal",
+          "tone": "lilac"
+        },
+        {
+          "title": "jambe",
+          "text": "une partie du corps",
+          "tone": "peach"
+        },
+        {
+          "title": "fièvre",
+          "text": "un symptôme du patient",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 92 désigne précisément une partie du corps où le patient a mal ?",
+          "choices": [
+            "ventre",
+            "jambe",
+            "fièvre"
+          ],
+          "answer": "ventre",
+          "explanation": "? ventre ? correspond ? ? une partie du corps où le patient a mal ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: une partie du corps.",
+          "answer": "jambe",
+          "explanation": "Le terme correspondant est « jambe »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 92, associez la définition « un symptôme du patient » au bon terme.",
+          "choices": [
+            "fièvre",
+            "ventre",
+            "ordonnance"
+          ],
+          "answer": "fièvre",
+          "explanation": "? fièvre ? correspond ? ? un symptôme du patient ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour le document remis par le médecin.",
+          "answer": "ordonnance",
+          "explanation": "Le terme exact est « ordonnance »."
+        }
+      ]
+    },
+    {
+      "id": "page-93",
+      "title": "La santé · Entraînement · page d’exercices",
+      "sourcePages": "93",
+      "legacyProgressIds": [
+        "health"
+      ],
+      "goal": "Identifier « tête », « enrhumé » et « tousse » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 93: « tête » est présenté comme une partie du corps à compléter.",
+        "Le vocabulaire de la page distingue aussi « enrhumé » (l’état de Franck) et « tousse » (l’action liée à un symptôme respiratoire).",
+        "Pour réutiliser cette page, mémorisez « pharmacie »: le lieu où il achète des médicaments."
+      ],
+      "cards": [
+        {
+          "title": "tête",
+          "text": "une partie du corps à compléter",
+          "tone": "lilac"
+        },
+        {
+          "title": "enrhumé",
+          "text": "l’état de Franck",
+          "tone": "peach"
+        },
+        {
+          "title": "tousse",
+          "text": "l’action liée à un symptôme respiratoire",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 93, lequel correspond à cette définition : une partie du corps à compléter ?",
+          "choices": [
+            "tête",
+            "enrhumé",
+            "pharmacie"
+          ],
+          "answer": "tête",
+          "explanation": "? tête ? correspond ? ? une partie du corps à compléter ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 93: « l’état de Franck » → ___.",
+          "answer": "enrhumé",
+          "explanation": "Il faut écrire « enrhumé »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 93 est associé à la définition « l’action liée à un symptôme respiratoire » ?",
+          "choices": [
+            "tousse",
+            "tête",
+            "enrhumé"
+          ],
+          "answer": "tousse",
+          "explanation": "? tousse ? correspond ? ? l’action liée à un symptôme respiratoire ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « le lieu où il achète des médicaments ».",
+          "answer": "pharmacie",
+          "explanation": "« pharmacie » désigne « le lieu où il achète des médicaments »."
+        }
+      ]
+    },
+    {
+      "id": "page-94",
+      "title": "La santé · Découverte · page de leçon",
+      "sourcePages": "94",
+      "legacyProgressIds": [
+        "health"
+      ],
+      "goal": "Identifier « comprimés », « sirop » et « pastilles » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 94: « comprimés » est présenté comme un médicament pris contre la fièvre.",
+        "Le vocabulaire de la page distingue aussi « sirop » (un médicament pris contre la toux) et « pastilles » (un produit pour la gorge).",
+        "Pour réutiliser cette page, mémorisez « aspirine »: un médicament contre le mal de tête."
+      ],
+      "cards": [
+        {
+          "title": "comprimés",
+          "text": "un médicament pris contre la fièvre",
+          "tone": "lilac"
+        },
+        {
+          "title": "sirop",
+          "text": "un médicament pris contre la toux",
+          "tone": "peach"
+        },
+        {
+          "title": "pastilles",
+          "text": "un produit pour la gorge",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 94 désigne précisément un médicament pris contre la fièvre ?",
+          "choices": [
+            "comprimés",
+            "sirop",
+            "pastilles"
+          ],
+          "answer": "comprimés",
+          "explanation": "? comprimés ? correspond ? ? un médicament pris contre la fièvre ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: un médicament pris contre la toux.",
+          "answer": "sirop",
+          "explanation": "Le terme correspondant est « sirop »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 94, associez la définition « un produit pour la gorge » au bon terme.",
+          "choices": [
+            "pastilles",
+            "comprimés",
+            "aspirine"
+          ],
+          "answer": "pastilles",
+          "explanation": "? pastilles ? correspond ? ? un produit pour la gorge ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour un médicament contre le mal de tête.",
+          "answer": "aspirine",
+          "explanation": "Le terme exact est « aspirine »."
+        }
+      ]
+    },
+    {
+      "id": "page-95",
+      "title": "La santé · Entraînement · page d’exercices",
+      "sourcePages": "95",
+      "legacyProgressIds": [
+        "health"
+      ],
+      "goal": "Identifier « désinfectant », « pansements » et « pastilles » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 95: « désinfectant » est présenté comme un produit à relier à son image.",
+        "Le vocabulaire de la page distingue aussi « pansements » (des produits à appliquer sur une plaie) et « pastilles » (le produit adapté au mal de gorge).",
+        "Pour réutiliser cette page, mémorisez « sirop »: le produit adapté à la toux."
+      ],
+      "cards": [
+        {
+          "title": "désinfectant",
+          "text": "un produit à relier à son image",
+          "tone": "lilac"
+        },
+        {
+          "title": "pansements",
+          "text": "des produits à appliquer sur une plaie",
+          "tone": "peach"
+        },
+        {
+          "title": "pastilles",
+          "text": "le produit adapté au mal de gorge",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 95, lequel correspond à cette définition : un produit à relier à son image ?",
+          "choices": [
+            "désinfectant",
+            "pansements",
+            "sirop"
+          ],
+          "answer": "désinfectant",
+          "explanation": "? désinfectant ? correspond ? ? un produit à relier à son image ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 95: « des produits à appliquer sur une plaie » → ___.",
+          "answer": "pansements",
+          "explanation": "Il faut écrire « pansements »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 95 est associé à la définition « le produit adapté au mal de gorge » ?",
+          "choices": [
+            "pastilles",
+            "désinfectant",
+            "pansements"
+          ],
+          "answer": "pastilles",
+          "explanation": "? pastilles ? correspond ? ? le produit adapté au mal de gorge ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « le produit adapté à la toux ».",
+          "answer": "sirop",
+          "explanation": "« sirop » désigne « le produit adapté à la toux »."
+        }
+      ]
+    },
+    {
+      "id": "page-96",
+      "title": "Les émotions · Découverte · page de leçon",
+      "sourcePages": "96",
+      "legacyProgressIds": [
+        "emotions"
+      ],
+      "goal": "Identifier « heureux », « en colère » et « peur » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 96: « heureux » est présenté comme un sentiment positif au masculin.",
+        "Le vocabulaire de la page distingue aussi « en colère » (un sentiment de contrariété) et « peur » (un sentiment introduit avec avoir).",
+        "Pour réutiliser cette page, mémorisez « surprise »: la forme féminine du sentiment d’étonnement."
+      ],
+      "cards": [
+        {
+          "title": "heureux",
+          "text": "un sentiment positif au masculin",
+          "tone": "lilac"
+        },
+        {
+          "title": "en colère",
+          "text": "un sentiment de contrariété",
+          "tone": "peach"
+        },
+        {
+          "title": "peur",
+          "text": "un sentiment introduit avec avoir",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 96 désigne précisément un sentiment positif au masculin ?",
+          "choices": [
+            "heureux",
+            "en colère",
+            "peur"
+          ],
+          "answer": "heureux",
+          "explanation": "? heureux ? correspond ? ? un sentiment positif au masculin ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: un sentiment de contrariété.",
+          "answer": "en colère",
+          "explanation": "Le terme correspondant est « en colère »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 96, associez la définition « un sentiment introduit avec avoir » au bon terme.",
+          "choices": [
+            "peur",
+            "heureux",
+            "surprise"
+          ],
+          "answer": "peur",
+          "explanation": "? peur ? correspond ? ? un sentiment introduit avec avoir ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour la forme féminine du sentiment d’étonnement.",
+          "answer": "surprise",
+          "explanation": "Le terme exact est « surprise »."
+        }
+      ]
+    },
+    {
+      "id": "page-97",
+      "title": "Les émotions · Entraînement · page d’exercices",
+      "sourcePages": "97",
+      "legacyProgressIds": [
+        "emotions"
+      ],
+      "goal": "Identifier « froid », « chaud » et « peur » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 97: « froid » est présenté comme la sensation en hiver.",
+        "Le vocabulaire de la page distingue aussi « chaud » (la sensation au restaurant) et « peur » (le sentiment associé à la nuit).",
+        "Pour réutiliser cette page, mémorisez « surprise »: un sentiment à nommer à partir d’une photo."
+      ],
+      "cards": [
+        {
+          "title": "froid",
+          "text": "la sensation en hiver",
+          "tone": "lilac"
+        },
+        {
+          "title": "chaud",
+          "text": "la sensation au restaurant",
+          "tone": "peach"
+        },
+        {
+          "title": "peur",
+          "text": "le sentiment associé à la nuit",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 97, lequel correspond à cette définition : la sensation en hiver ?",
+          "choices": [
+            "froid",
+            "chaud",
+            "surprise"
+          ],
+          "answer": "froid",
+          "explanation": "? froid ? correspond ? ? la sensation en hiver ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 97: « la sensation au restaurant » → ___.",
+          "answer": "chaud",
+          "explanation": "Il faut écrire « chaud »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 97 est associé à la définition « le sentiment associé à la nuit » ?",
+          "choices": [
+            "peur",
+            "froid",
+            "chaud"
+          ],
+          "answer": "peur",
+          "explanation": "? peur ? correspond ? ? le sentiment associé à la nuit ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « un sentiment à nommer à partir d’une photo ».",
+          "answer": "surprise",
+          "explanation": "« surprise » désigne « un sentiment à nommer à partir d’une photo »."
+        }
+      ]
+    },
+    {
+      "id": "page-98",
+      "title": "Les goûts et les préférences · Découverte · page de leçon",
+      "sourcePages": "98",
+      "legacyProgressIds": [
+        "preferences"
+      ],
+      "goal": "Identifier « J’adore », « Je n’aime pas » et « Je préfère » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 98: « J’adore » est présenté comme le goût très positif pour la pizza.",
+        "Le vocabulaire de la page distingue aussi « Je n’aime pas » (une préférence négative) et « Je préfère » (la formule pour choisir entre deux aliments).",
+        "Pour réutiliser cette page, mémorisez « sympathique »: une qualité d’une personne."
+      ],
+      "cards": [
+        {
+          "title": "J’adore",
+          "text": "le goût très positif pour la pizza",
+          "tone": "lilac"
+        },
+        {
+          "title": "Je n’aime pas",
+          "text": "une préférence négative",
+          "tone": "peach"
+        },
+        {
+          "title": "Je préfère",
+          "text": "la formule pour choisir entre deux aliments",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 98 désigne précisément le goût très positif pour la pizza ?",
+          "choices": [
+            "J’adore",
+            "Je n’aime pas",
+            "Je préfère"
+          ],
+          "answer": "J’adore",
+          "explanation": "? J’adore ? correspond ? ? le goût très positif pour la pizza ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: une préférence négative.",
+          "answer": "Je n’aime pas",
+          "explanation": "Le terme correspondant est « Je n’aime pas »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 98, associez la définition « la formule pour choisir entre deux aliments » au bon terme.",
+          "choices": [
+            "Je préfère",
+            "J’adore",
+            "sympathique"
+          ],
+          "answer": "Je préfère",
+          "explanation": "? Je préfère ? correspond ? ? la formule pour choisir entre deux aliments ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour une qualité d’une personne.",
+          "answer": "sympathique",
+          "explanation": "Le terme exact est « sympathique »."
+        }
+      ]
+    },
+    {
+      "id": "page-99",
+      "title": "Les goûts et les préférences · Entraînement · page d’exercices",
+      "sourcePages": "99",
+      "legacyProgressIds": [
+        "preferences"
+      ],
+      "goal": "Identifier « adore », « déteste » et « drôle » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 99: « adore » est présenté comme le verbe exprimant un goût fort.",
+        "Le vocabulaire de la page distingue aussi « déteste » (le verbe exprimant une aversion) et « drôle » (une qualité de Jacques).",
+        "Pour réutiliser cette page, mémorisez « antipathique »: un défaut opposé à sympathique."
+      ],
+      "cards": [
+        {
+          "title": "adore",
+          "text": "le verbe exprimant un goût fort",
+          "tone": "lilac"
+        },
+        {
+          "title": "déteste",
+          "text": "le verbe exprimant une aversion",
+          "tone": "peach"
+        },
+        {
+          "title": "drôle",
+          "text": "une qualité de Jacques",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 99, lequel correspond à cette définition : le verbe exprimant un goût fort ?",
+          "choices": [
+            "adore",
+            "déteste",
+            "antipathique"
+          ],
+          "answer": "adore",
+          "explanation": "? adore ? correspond ? ? le verbe exprimant un goût fort ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 99: « le verbe exprimant une aversion » → ___.",
+          "answer": "déteste",
+          "explanation": "Il faut écrire « déteste »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 99 est associé à la définition « une qualité de Jacques » ?",
+          "choices": [
+            "drôle",
+            "adore",
+            "déteste"
+          ],
+          "answer": "drôle",
+          "explanation": "? drôle ? correspond ? ? une qualité de Jacques ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « un défaut opposé à sympathique ».",
+          "answer": "antipathique",
+          "explanation": "« antipathique » désigne « un défaut opposé à sympathique »."
+        }
+      ]
+    },
+    {
+      "id": "page-100",
+      "title": "Le logement · Découverte · page de leçon",
+      "sourcePages": "100",
+      "legacyProgressIds": [
+        "housing"
+      ],
+      "goal": "Identifier « salle à manger », « salle de bains » et « toilettes » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 100: « salle à manger » est présenté comme la pièce où l’on prend les repas.",
+        "Le vocabulaire de la page distingue aussi « salle de bains » (la pièce où l’on se lave) et « toilettes » (une pièce de service).",
+        "Pour réutiliser cette page, mémorisez « jardin »: un espace extérieur d’une maison."
+      ],
+      "cards": [
+        {
+          "title": "salle à manger",
+          "text": "la pièce où l’on prend les repas",
+          "tone": "lilac"
+        },
+        {
+          "title": "salle de bains",
+          "text": "la pièce où l’on se lave",
+          "tone": "peach"
+        },
+        {
+          "title": "toilettes",
+          "text": "une pièce de service",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 100 désigne précisément la pièce où l’on prend les repas ?",
+          "choices": [
+            "salle à manger",
+            "salle de bains",
+            "toilettes"
+          ],
+          "answer": "salle à manger",
+          "explanation": "? salle à manger ? correspond ? ? la pièce où l’on prend les repas ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: la pièce où l’on se lave.",
+          "answer": "salle de bains",
+          "explanation": "Le terme correspondant est « salle de bains »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 100, associez la définition « une pièce de service » au bon terme.",
+          "choices": [
+            "toilettes",
+            "salle à manger",
+            "jardin"
+          ],
+          "answer": "toilettes",
+          "explanation": "? toilettes ? correspond ? ? une pièce de service ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour un espace extérieur d’une maison.",
+          "answer": "jardin",
+          "explanation": "Le terme exact est « jardin »."
+        }
+      ]
+    },
+    {
+      "id": "page-101",
+      "title": "Le logement · Entraînement · page d’exercices",
+      "sourcePages": "101",
+      "legacyProgressIds": [
+        "housing"
+      ],
+      "goal": "Identifier « maison », « chambre » et « garage » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 101: « maison » est présenté comme un des six mots cachés dans la grille.",
+        "Le vocabulaire de la page distingue aussi « chambre » (une pièce à compléter) et « garage » (un des mots du logement dans la grille).",
+        "Pour réutiliser cette page, mémorisez « salon »: une pièce de la maison."
+      ],
+      "cards": [
+        {
+          "title": "maison",
+          "text": "un des six mots cachés dans la grille",
+          "tone": "lilac"
+        },
+        {
+          "title": "chambre",
+          "text": "une pièce à compléter",
+          "tone": "peach"
+        },
+        {
+          "title": "garage",
+          "text": "un des mots du logement dans la grille",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 101, lequel correspond à cette définition : un des six mots cachés dans la grille ?",
+          "choices": [
+            "maison",
+            "chambre",
+            "salon"
+          ],
+          "answer": "maison",
+          "explanation": "? maison ? correspond ? ? un des six mots cachés dans la grille ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 101: « une pièce à compléter » → ___.",
+          "answer": "chambre",
+          "explanation": "Il faut écrire « chambre »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 101 est associé à la définition « un des mots du logement dans la grille » ?",
+          "choices": [
+            "garage",
+            "maison",
+            "chambre"
+          ],
+          "answer": "garage",
+          "explanation": "? garage ? correspond ? ? un des mots du logement dans la grille ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « une pièce de la maison ».",
+          "answer": "salon",
+          "explanation": "« salon » désigne « une pièce de la maison »."
+        }
+      ]
+    },
+    {
+      "id": "page-102",
+      "title": "Le logement · Découverte · page de leçon",
+      "sourcePages": "102",
+      "legacyProgressIds": [
+        "housing"
+      ],
+      "goal": "Identifier « trois pièces », « 62 mètres carrés » et « 907 euros » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 102: « trois pièces » est présenté comme le type d’appartement recherché.",
+        "Le vocabulaire de la page distingue aussi « 62 mètres carrés » (la superficie de l’appartement) et « 907 euros » (le loyer mensuel annoncé).",
+        "Pour réutiliser cette page, mémorisez « Montreuil »: la ville où se trouve l’appartement."
+      ],
+      "cards": [
+        {
+          "title": "trois pièces",
+          "text": "le type d’appartement recherché",
+          "tone": "lilac"
+        },
+        {
+          "title": "62 mètres carrés",
+          "text": "la superficie de l’appartement",
+          "tone": "peach"
+        },
+        {
+          "title": "907 euros",
+          "text": "le loyer mensuel annoncé",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 102 désigne précisément le type d’appartement recherché ?",
+          "choices": [
+            "trois pièces",
+            "62 mètres carrés",
+            "907 euros"
+          ],
+          "answer": "trois pièces",
+          "explanation": "? trois pièces ? correspond ? ? le type d’appartement recherché ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: la superficie de l’appartement.",
+          "answer": "62 mètres carrés",
+          "explanation": "Le terme correspondant est « 62 mètres carrés »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 102, associez la définition « le loyer mensuel annoncé » au bon terme.",
+          "choices": [
+            "907 euros",
+            "trois pièces",
+            "Montreuil"
+          ],
+          "answer": "907 euros",
+          "explanation": "? 907 euros ? correspond ? ? le loyer mensuel annoncé ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour la ville où se trouve l’appartement.",
+          "answer": "Montreuil",
+          "explanation": "Le terme exact est « Montreuil »."
+        }
+      ]
+    },
+    {
+      "id": "page-103",
+      "title": "Le logement · Entraînement · page d’exercices",
+      "sourcePages": "103",
+      "legacyProgressIds": [
+        "housing"
+      ],
+      "goal": "Identifier « maison à louer », « Aubagne » et « quatre pièces » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 103: « maison à louer » est présenté comme le type de logement recherché dans le dialogue.",
+        "Le vocabulaire de la page distingue aussi « Aubagne » (la ville de la maison proposée) et « quatre pièces » (le nombre de pièces de la maison annoncée).",
+        "Pour réutiliser cette page, mémorisez « louer »: l’action recherchée par les personnes."
+      ],
+      "cards": [
+        {
+          "title": "maison à louer",
+          "text": "le type de logement recherché dans le dialogue",
+          "tone": "lilac"
+        },
+        {
+          "title": "Aubagne",
+          "text": "la ville de la maison proposée",
+          "tone": "peach"
+        },
+        {
+          "title": "quatre pièces",
+          "text": "le nombre de pièces de la maison annoncée",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 103, lequel correspond à cette définition : le type de logement recherché dans le dialogue ?",
+          "choices": [
+            "maison à louer",
+            "Aubagne",
+            "louer"
+          ],
+          "answer": "maison à louer",
+          "explanation": "? maison à louer ? correspond ? ? le type de logement recherché dans le dialogue ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 103: « la ville de la maison proposée » → ___.",
+          "answer": "Aubagne",
+          "explanation": "Il faut écrire « Aubagne »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 103 est associé à la définition « le nombre de pièces de la maison annoncée » ?",
+          "choices": [
+            "quatre pièces",
+            "maison à louer",
+            "Aubagne"
+          ],
+          "answer": "quatre pièces",
+          "explanation": "? quatre pièces ? correspond ? ? le nombre de pièces de la maison annoncée ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « l’action recherchée par les personnes ».",
+          "answer": "louer",
+          "explanation": "« louer » désigne « l’action recherchée par les personnes »."
+        }
+      ]
+    },
+    {
+      "id": "page-104",
+      "title": "Bilan 2 · Vie quotidienne",
+      "sourcePages": "104",
+      "legacyProgressIds": [
+        "bilan-final"
+      ],
+      "goal": "Identifier « heureuse », « drôle » et « déteste » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 104: « heureuse » est présenté comme l’émotion de Margaux dans sa lettre.",
+        "Le vocabulaire de la page distingue aussi « drôle » (une qualité de son amie) et « déteste » (un verbe de goût négatif dans le texte).",
+        "Pour réutiliser cette page, mémorisez « crêpes »: un aliment aimé dans la lettre."
+      ],
+      "cards": [
+        {
+          "title": "heureuse",
+          "text": "l’émotion de Margaux dans sa lettre",
+          "tone": "lilac"
+        },
+        {
+          "title": "drôle",
+          "text": "une qualité de son amie",
+          "tone": "peach"
+        },
+        {
+          "title": "déteste",
+          "text": "un verbe de goût négatif dans le texte",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 104 désigne précisément l’émotion de Margaux dans sa lettre ?",
+          "choices": [
+            "heureuse",
+            "drôle",
+            "déteste"
+          ],
+          "answer": "heureuse",
+          "explanation": "? heureuse ? correspond ? ? l’émotion de Margaux dans sa lettre ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: une qualité de son amie.",
+          "answer": "drôle",
+          "explanation": "Le terme correspondant est « drôle »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 104, associez la définition « un verbe de goût négatif dans le texte » au bon terme.",
+          "choices": [
+            "déteste",
+            "heureuse",
+            "crêpes"
+          ],
+          "answer": "déteste",
+          "explanation": "? déteste ? correspond ? ? un verbe de goût négatif dans le texte ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour un aliment aimé dans la lettre.",
+          "answer": "crêpes",
+          "explanation": "Le terme exact est « crêpes »."
+        }
+      ]
+    },
+    {
+      "id": "page-105",
+      "title": "Bilan 2 · Santé, commerces et logement",
+      "sourcePages": "105",
+      "legacyProgressIds": [
+        "bilan-final"
+      ],
+      "goal": "Identifier « ananas », « banane » et « boulangerie » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 105: « ananas » est présenté comme un fruit à trouver dans la grille.",
+        "Le vocabulaire de la page distingue aussi « banane » (un fruit à trouver dans la grille) et « boulangerie » (le magasin où l’on achète du pain).",
+        "Pour réutiliser cette page, mémorisez « pharmacie »: le magasin où l’on achète des médicaments."
+      ],
+      "cards": [
+        {
+          "title": "ananas",
+          "text": "un fruit à trouver dans la grille",
+          "tone": "lilac"
+        },
+        {
+          "title": "banane",
+          "text": "un fruit à trouver dans la grille",
+          "tone": "peach"
+        },
+        {
+          "title": "boulangerie",
+          "text": "le magasin où l’on achète du pain",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 105, lequel correspond à cette définition : un fruit à trouver dans la grille ?",
+          "choices": [
+            "ananas",
+            "banane",
+            "pharmacie"
+          ],
+          "answer": "ananas",
+          "explanation": "? ananas ? correspond ? ? un fruit à trouver dans la grille ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 105: « un fruit à trouver dans la grille » → ___.",
+          "answer": "banane",
+          "explanation": "Il faut écrire « banane »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 105 est associé à la définition « le magasin où l’on achète du pain » ?",
+          "choices": [
+            "boulangerie",
+            "ananas",
+            "banane"
+          ],
+          "answer": "boulangerie",
+          "explanation": "? boulangerie ? correspond ? ? le magasin où l’on achète du pain ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « le magasin où l’on achète des médicaments ».",
+          "answer": "pharmacie",
+          "explanation": "« pharmacie » désigne « le magasin où l’on achète des médicaments »."
+        }
+      ]
+    },
+    {
+      "id": "page-106",
+      "title": "Test d’évaluation · Lexique initial",
+      "sourcePages": "106",
+      "legacyProgressIds": [],
+      "goal": "Identifier « cahier », « pommes de terre » et « baguettes » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 106: « cahier » est présenté comme un objet présent dans la classe.",
+        "Le vocabulaire de la page distingue aussi « pommes de terre » (un produit du marché) et « baguettes » (un produit de boulangerie).",
+        "Pour réutiliser cette page, mémorisez « sirop »: un produit vendu en pharmacie."
+      ],
+      "cards": [
+        {
+          "title": "cahier",
+          "text": "un objet présent dans la classe",
+          "tone": "lilac"
+        },
+        {
+          "title": "pommes de terre",
+          "text": "un produit du marché",
+          "tone": "peach"
+        },
+        {
+          "title": "baguettes",
+          "text": "un produit de boulangerie",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 106 désigne précisément un objet présent dans la classe ?",
+          "choices": [
+            "cahier",
+            "pommes de terre",
+            "baguettes"
+          ],
+          "answer": "cahier",
+          "explanation": "? cahier ? correspond ? ? un objet présent dans la classe ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: un produit du marché.",
+          "answer": "pommes de terre",
+          "explanation": "Le terme correspondant est « pommes de terre »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 106, associez la définition « un produit de boulangerie » au bon terme.",
+          "choices": [
+            "baguettes",
+            "cahier",
+            "sirop"
+          ],
+          "answer": "baguettes",
+          "explanation": "? baguettes ? correspond ? ? un produit de boulangerie ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour un produit vendu en pharmacie.",
+          "answer": "sirop",
+          "explanation": "Le terme exact est « sirop »."
+        }
+      ]
+    },
+    {
+      "id": "page-107",
+      "title": "Test d’évaluation · Situations du quotidien",
+      "sourcePages": "107",
+      "legacyProgressIds": [],
+      "goal": "Identifier « Budapest », « 1,87 mètre » et « voudrais » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 107: « Budapest » est présenté comme la ville donnée comme lieu d’habitation.",
+        "Le vocabulaire de la page distingue aussi « 1,87 mètre » (la taille à exprimer dans le test) et « voudrais » (le verbe pour commander poliment).",
+        "Pour réutiliser cette page, mémorisez « enrhumée »: l’adjectif pour une femme malade du nez."
+      ],
+      "cards": [
+        {
+          "title": "Budapest",
+          "text": "la ville donnée comme lieu d’habitation",
+          "tone": "lilac"
+        },
+        {
+          "title": "1,87 mètre",
+          "text": "la taille à exprimer dans le test",
+          "tone": "peach"
+        },
+        {
+          "title": "voudrais",
+          "text": "le verbe pour commander poliment",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 107, lequel correspond à cette définition : la ville donnée comme lieu d’habitation ?",
+          "choices": [
+            "Budapest",
+            "1,87 mètre",
+            "enrhumée"
+          ],
+          "answer": "Budapest",
+          "explanation": "? Budapest ? correspond ? ? la ville donnée comme lieu d’habitation ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 107: « la taille à exprimer dans le test » → ___.",
+          "answer": "1,87 mètre",
+          "explanation": "Il faut écrire « 1,87 mètre »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 107 est associé à la définition « le verbe pour commander poliment » ?",
+          "choices": [
+            "voudrais",
+            "Budapest",
+            "1,87 mètre"
+          ],
+          "answer": "voudrais",
+          "explanation": "? voudrais ? correspond ? ? le verbe pour commander poliment ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « l’adjectif pour une femme malade du nez ».",
+          "answer": "enrhumée",
+          "explanation": "« enrhumée » désigne « l’adjectif pour une femme malade du nez »."
+        }
+      ]
+    },
+    {
+      "id": "page-108",
+      "title": "Test d’évaluation · Synthèse finale",
+      "sourcePages": "108",
+      "legacyProgressIds": [],
+      "goal": "Identifier « comprimés effervescents », « boxe » et « surligneur » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 108: « comprimés effervescents » est présenté comme un produit à trouver en pharmacie.",
+        "Le vocabulaire de la page distingue aussi « boxe » (un sport que l’on peut pratiquer) et « surligneur » (un objet de trousse).",
+        "Pour réutiliser cette page, mémorisez « magazine »: un texte périodique que l’on peut lire."
+      ],
+      "cards": [
+        {
+          "title": "comprimés effervescents",
+          "text": "un produit à trouver en pharmacie",
+          "tone": "lilac"
+        },
+        {
+          "title": "boxe",
+          "text": "un sport que l’on peut pratiquer",
+          "tone": "peach"
+        },
+        {
+          "title": "surligneur",
+          "text": "un objet de trousse",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 108 désigne précisément un produit à trouver en pharmacie ?",
+          "choices": [
+            "comprimés effervescents",
+            "boxe",
+            "surligneur"
+          ],
+          "answer": "comprimés effervescents",
+          "explanation": "? comprimés effervescents ? correspond ? ? un produit à trouver en pharmacie ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: un sport que l’on peut pratiquer.",
+          "answer": "boxe",
+          "explanation": "Le terme correspondant est « boxe »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 108, associez la définition « un objet de trousse » au bon terme.",
+          "choices": [
+            "surligneur",
+            "comprimés effervescents",
+            "magazine"
+          ],
+          "answer": "surligneur",
+          "explanation": "? surligneur ? correspond ? ? un objet de trousse ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour un texte périodique que l’on peut lire.",
+          "answer": "magazine",
+          "explanation": "Le terme exact est « magazine »."
+        }
+      ]
+    },
+    {
+      "id": "page-109",
+      "title": "Lexique imprimé · A à C",
+      "sourcePages": "109",
+      "legacyProgressIds": [],
+      "goal": "Identifier « abricot », « accent » et « addition » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 109: « abricot » est présenté comme une entrée du lexique à la lettre A.",
+        "Le vocabulaire de la page distingue aussi « accent » (une entrée associée à la page imprimée 6) et « addition » (une entrée associée au restaurant).",
+        "Pour réutiliser cette page, mémorisez « adresse »: une entrée associée aux informations personnelles."
+      ],
+      "cards": [
+        {
+          "title": "abricot",
+          "text": "une entrée du lexique à la lettre A",
+          "tone": "lilac"
+        },
+        {
+          "title": "accent",
+          "text": "une entrée associée à la page imprimée 6",
+          "tone": "peach"
+        },
+        {
+          "title": "addition",
+          "text": "une entrée associée au restaurant",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 109, lequel correspond à cette définition : une entrée du lexique à la lettre A ?",
+          "choices": [
+            "abricot",
+            "accent",
+            "adresse"
+          ],
+          "answer": "abricot",
+          "explanation": "? abricot ? correspond ? ? une entrée du lexique à la lettre A ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 109: « une entrée associée à la page imprimée 6 » → ___.",
+          "answer": "accent",
+          "explanation": "Il faut écrire « accent »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 109 est associé à la définition « une entrée associée au restaurant » ?",
+          "choices": [
+            "addition",
+            "abricot",
+            "accent"
+          ],
+          "answer": "addition",
+          "explanation": "? addition ? correspond ? ? une entrée associée au restaurant ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « une entrée associée aux informations personnelles ».",
+          "answer": "adresse",
+          "explanation": "« adresse » désigne « une entrée associée aux informations personnelles »."
+        }
+      ]
+    },
+    {
+      "id": "page-110",
+      "title": "Lexique imprimé · D à I",
+      "sourcePages": "110",
+      "legacyProgressIds": [],
+      "goal": "Identifier « dessert », « départ » et « décembre » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 110: « dessert » est présenté comme une entrée associée au repas.",
+        "Le vocabulaire de la page distingue aussi « départ » (une entrée associée au train) et « décembre » (un mois de l’année).",
+        "Pour réutiliser cette page, mémorisez « devant »: une préposition de lieu."
+      ],
+      "cards": [
+        {
+          "title": "dessert",
+          "text": "une entrée associée au repas",
+          "tone": "lilac"
+        },
+        {
+          "title": "départ",
+          "text": "une entrée associée au train",
+          "tone": "peach"
+        },
+        {
+          "title": "décembre",
+          "text": "un mois de l’année",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 110 désigne précisément une entrée associée au repas ?",
+          "choices": [
+            "dessert",
+            "départ",
+            "décembre"
+          ],
+          "answer": "dessert",
+          "explanation": "? dessert ? correspond ? ? une entrée associée au repas ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: une entrée associée au train.",
+          "answer": "départ",
+          "explanation": "Le terme correspondant est « départ »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 110, associez la définition « un mois de l’année » au bon terme.",
+          "choices": [
+            "décembre",
+            "dessert",
+            "devant"
+          ],
+          "answer": "décembre",
+          "explanation": "? décembre ? correspond ? ? un mois de l’année ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour une préposition de lieu.",
+          "answer": "devant",
+          "explanation": "Le terme exact est « devant »."
+        }
+      ]
+    },
+    {
+      "id": "page-111",
+      "title": "Lexique imprimé · J à R",
+      "sourcePages": "111",
+      "legacyProgressIds": [],
+      "goal": "Identifier « manteau », « médecin » et « menton » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 111: « manteau » est présenté comme une entrée de vêtement.",
+        "Le vocabulaire de la page distingue aussi « médecin » (une entrée de profession) et « menton » (une partie du visage).",
+        "Pour réutiliser cette page, mémorisez « mardi »: un jour de la semaine."
+      ],
+      "cards": [
+        {
+          "title": "manteau",
+          "text": "une entrée de vêtement",
+          "tone": "lilac"
+        },
+        {
+          "title": "médecin",
+          "text": "une entrée de profession",
+          "tone": "peach"
+        },
+        {
+          "title": "menton",
+          "text": "une partie du visage",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Parmi les mots de la page 111, lequel correspond à cette définition : une entrée de vêtement ?",
+          "choices": [
+            "manteau",
+            "médecin",
+            "mardi"
+          ],
+          "answer": "manteau",
+          "explanation": "? manteau ? correspond ? ? une entrée de vêtement ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Complétez avec le terme exact de la page 111: « une entrée de profession » → ___.",
+          "answer": "médecin",
+          "explanation": "Il faut écrire « médecin »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quel mot de la page 111 est associé à la définition « une partie du visage » ?",
+          "choices": [
+            "menton",
+            "manteau",
+            "médecin"
+          ],
+          "answer": "menton",
+          "explanation": "? menton ? correspond ? ? une partie du visage ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Donnez le mot de la page qui désigne « un jour de la semaine ».",
+          "answer": "mardi",
+          "explanation": "« mardi » désigne « un jour de la semaine »."
+        }
+      ]
+    },
+    {
+      "id": "page-112",
+      "title": "Lexique imprimé · S à Z",
+      "sourcePages": "112",
+      "legacyProgressIds": [],
+      "goal": "Identifier « samedi », « saucisse » et « sirop » à partir de leur sens sur cette page.",
+      "explanation": [
+        "Page 112: « samedi » est présenté comme un jour de la semaine.",
+        "Le vocabulaire de la page distingue aussi « saucisse » (un aliment de boucherie) et « sirop » (un produit de pharmacie).",
+        "Pour réutiliser cette page, mémorisez « seize »: le nombre après quinze."
+      ],
+      "cards": [
+        {
+          "title": "samedi",
+          "text": "un jour de la semaine",
+          "tone": "lilac"
+        },
+        {
+          "title": "saucisse",
+          "text": "un aliment de boucherie",
+          "tone": "peach"
+        },
+        {
+          "title": "sirop",
+          "text": "un produit de pharmacie",
+          "tone": "mint"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Quel élément de la page 112 désigne précisément un jour de la semaine ?",
+          "choices": [
+            "samedi",
+            "saucisse",
+            "sirop"
+          ],
+          "answer": "samedi",
+          "explanation": "? samedi ? correspond ? ? un jour de la semaine ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Écrivez le terme associé à cette définition de la page: un aliment de boucherie.",
+          "answer": "saucisse",
+          "explanation": "Le terme correspondant est « saucisse »."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour la page 112, associez la définition « un produit de pharmacie » au bon terme.",
+          "choices": [
+            "sirop",
+            "samedi",
+            "seize"
+          ],
+          "answer": "sirop",
+          "explanation": "? sirop ? correspond ? ? un produit de pharmacie ?."
+        },
+        {
+          "type": "text",
+          "prompt": "Retrouvez le terme exact de cette page pour le nombre après quinze.",
+          "answer": "seize",
+          "explanation": "Le terme exact est « seize »."
+        }
+      ]
+    }
   ],
-  finalTest: [
-    { type: 'choice', prompt: 'Quel signe porte la lettre é ?', choices: ['Un accent aigu', 'Un accent grave', 'Un tréma'], answer: 'Un accent aigu', explanation: 'La lettre é porte un accent aigu.' },
-    { type: 'text', prompt: 'Écrivez 80 en lettres, en français de France.', answer: 'quatre-vingts', explanation: 'En français de France, 80 se dit quatre-vingts.' },
-    { type: 'choice', prompt: 'Comment indique-t-on son âge ?', choices: ['J’ai 20 ans.', 'Je suis 20 ans.', 'Je m’appelle 20 ans.'], answer: 'J’ai 20 ans.', explanation: 'Pour l’âge, on emploie le verbe avoir.' },
-    { type: 'choice', prompt: 'Quel signe se lit « arobase » ?', choices: ['@', '_', '.'], answer: '@', explanation: 'Le signe @ se lit « arobase ».' },
-    { type: 'choice', prompt: 'Quel aliment est un légume ?', choices: ['Un poivron', 'Une orange', 'Un raisin'], answer: 'Un poivron', explanation: 'Le poivron est un légume.' },
-    { type: 'choice', prompt: 'Quel couvert sert à piquer les aliments ?', choices: ['Une fourchette', 'Un verre', 'Une serviette'], answer: 'Une fourchette', explanation: 'On pique les aliments avec une fourchette.' },
-    { type: 'choice', prompt: 'Où achète-t-on des médicaments ?', choices: ['À la pharmacie', 'À la boulangerie', 'À la gare'], answer: 'À la pharmacie', explanation: 'Les médicaments s’achètent à la pharmacie.' },
-    { type: 'choice', prompt: 'Quelle indication demande de continuer sans tourner ?', choices: ['Tout droit', 'À gauche', 'À droite'], answer: 'Tout droit', explanation: '« Tout droit » indique de continuer dans la même direction.' },
-    { type: 'choice', prompt: 'Quel mot désigne un accessoire ?', choices: ['Une cravate', 'Un slip', 'Un pantalon'], answer: 'Une cravate', explanation: 'La cravate est un accessoire.' },
-    { type: 'choice', prompt: 'Dans quelle pièce trouve-t-on généralement un lit ?', choices: ['Dans une chambre', 'Dans une cuisine', 'Dans un garage'], answer: 'Dans une chambre', explanation: 'On dort généralement dans une chambre.' },
-  ],
+  "finalTest": [
+    {
+      "type": "choice",
+      "prompt": "Quelle lettre est une voyelle?",
+      "choices": [
+        "A",
+        "B",
+        "T"
+      ],
+      "answer": "A",
+      "explanation": "A est une voyelle."
+    },
+    {
+      "type": "choice",
+      "prompt": "Comment dit-on 80 en français de France?",
+      "choices": [
+        "Quatre-vingts",
+        "Septante",
+        "Huitante"
+      ],
+      "answer": "Quatre-vingts",
+      "explanation": "En France, 80 se dit quatre-vingts."
+    },
+    {
+      "type": "choice",
+      "prompt": "Quel objet sert à écrire?",
+      "choices": [
+        "Un stylo",
+        "Une fourchette",
+        "Un billet"
+      ],
+      "answer": "Un stylo",
+      "explanation": "Le stylo sert à écrire."
+    },
+    {
+      "type": "choice",
+      "prompt": "Comment indique-t-on son âge?",
+      "choices": [
+        "J’ai 20 ans",
+        "Je suis 20 ans",
+        "J’habite 20 ans"
+      ],
+      "answer": "J’ai 20 ans",
+      "explanation": "On utilise avoir pour l’âge."
+    },
+    {
+      "type": "choice",
+      "prompt": "Quel signe se lit arobase?",
+      "choices": [
+        "@",
+        ".",
+        "_"
+      ],
+      "answer": "@",
+      "explanation": "Le signe @ se lit arobase."
+    },
+    {
+      "type": "choice",
+      "prompt": "Quel produit est un légume?",
+      "choices": [
+        "Un poivron",
+        "Une orange",
+        "Une banane"
+      ],
+      "answer": "Un poivron",
+      "explanation": "Le poivron est un légume."
+    },
+    {
+      "type": "choice",
+      "prompt": "Où achète-t-on des médicaments?",
+      "choices": [
+        "À la pharmacie",
+        "À la boulangerie",
+        "À la gare"
+      ],
+      "answer": "À la pharmacie",
+      "explanation": "Les médicaments se vendent à la pharmacie."
+    },
+    {
+      "type": "choice",
+      "prompt": "Quelle indication signifie continuer sans tourner?",
+      "choices": [
+        "Tout droit",
+        "À gauche",
+        "À droite"
+      ],
+      "answer": "Tout droit",
+      "explanation": "Tout droit demande de continuer dans la même direction."
+    },
+    {
+      "type": "choice",
+      "prompt": "Quel mot désigne un accessoire?",
+      "choices": [
+        "Une cravate",
+        "Un slip",
+        "Un pantalon"
+      ],
+      "answer": "Une cravate",
+      "explanation": "La cravate est un accessoire."
+    },
+    {
+      "type": "choice",
+      "prompt": "Dans quelle pièce dort-on?",
+      "choices": [
+        "Une chambre",
+        "Une cuisine",
+        "Un garage"
+      ],
+      "answer": "Une chambre",
+      "explanation": "On dort dans une chambre."
+    },
+    {
+      "type": "text",
+      "prompt": "Complétez une commande polie: Je ___ une baguette, s’il vous plaît.",
+      "answer": "voudrais",
+      "explanation": "Je voudrais est une formule polie."
+    },
+    {
+      "type": "text",
+      "prompt": "Complétez une douleur: J’ai mal à la ___.",
+      "answer": "tête",
+      "explanation": "On dit « j’ai mal à la tête »."
+    },
+    {
+      "type": "text",
+      "prompt": "Complétez l’origine d’un pays masculin: Je viens ___ Japon.",
+      "answer": "du",
+      "explanation": "On dit « venir du Japon »."
+    },
+    {
+      "type": "choice",
+      "prompt": "Quelle formule exprime un goût positif très fort?",
+      "choices": [
+        "J’adore",
+        "Je déteste",
+        "Je n’aime pas"
+      ],
+      "answer": "J’adore",
+      "explanation": "J’adore exprime une forte préférence."
+    },
+    {
+      "type": "choice",
+      "prompt": "Quel transport circule sur des rails en ville?",
+      "choices": [
+        "Le tramway",
+        "Le vélo",
+        "La voiture"
+      ],
+      "answer": "Le tramway",
+      "explanation": "Le tramway circule sur des rails."
+    }
+  ]
 });
-
-(() => {
-  const course = window.eduardingoCourses[window.eduardingoCourses.length - 1];
-  const addedQuestions = {
-    alphabet: [
-      { type: 'choice', prompt: 'Quelle lettre est une voyelle ?', choices: ['Le y', 'Le b', 'Le t'], answer: 'Le y', explanation: 'Les voyelles françaises sont a, e, i, o, u et y.' },
-      { type: 'choice', prompt: 'Quel signe porte la lettre ê ?', choices: ['Un accent circonflexe', 'Un accent grave', 'Un tréma'], answer: 'Un accent circonflexe', explanation: 'La lettre ê porte un accent circonflexe.' },
-      { type: 'text', prompt: 'Écrivez la lettre A en minuscule.', answer: 'a', explanation: 'La minuscule de A est a.' },
-    ],
-    numbers: [
-      { type: 'choice', prompt: 'Comment écrit-on 34 en chiffres ?', choices: ['34', '43', '24'], answer: '34', explanation: 'Trente-quatre correspond à 34.' },
-      { type: 'choice', prompt: 'Comment dit-on 70 en France ?', choices: ['Soixante-dix', 'Septante', 'Quatre-vingts'], answer: 'Soixante-dix', explanation: 'En France, 70 se dit soixante-dix.' },
-      { type: 'text', prompt: 'Écrivez 16 en lettres.', answer: 'seize', explanation: 'Le nombre 16 s’écrit seize.' },
-    ],
-    classroom: [
-      { type: 'choice', prompt: 'Quel objet sert à mettre une couleur en évidence dans un texte ?', choices: ['Un surligneur', 'Un cahier', 'Un ordinateur'], answer: 'Un surligneur', explanation: 'Un surligneur sert à marquer un passage.' },
-      { type: 'choice', prompt: 'Quel jour vient après vendredi ?', choices: ['Samedi', 'Jeudi', 'Mardi'], answer: 'Samedi', explanation: 'Après vendredi vient samedi.' },
-      { type: 'text', prompt: 'Complétez : un tableau blanc interactif, ou ___', answer: 'TBI', explanation: 'TBI est l’abréviation de tableau blanc interactif.' },
-    ],
-    'class-actions': [
-      { type: 'choice', prompt: 'Vous n’entendez pas bien. Que pouvez-vous demander ?', choices: ['Tu peux répéter ?', 'Quel âge as-tu ?', 'Où habites-tu ?'], answer: 'Tu peux répéter ?', explanation: 'On demande de répéter quand on n’a pas bien entendu.' },
-      { type: 'choice', prompt: 'Quelle action consiste à dire chaque lettre d’un nom ?', choices: ['Épeler', 'Écouter', 'Répondre'], answer: 'Épeler', explanation: 'Épeler consiste à dire les lettres d’un mot.' },
-      { type: 'text', prompt: 'Complétez : Je ___ une lettre en français.', answer: 'écris', explanation: 'Pour produire un texte, on écrit une lettre.' },
-    ],
-    introductions: [
-      { type: 'choice', prompt: 'Dans « Marie Durand », quel est le prénom ?', choices: ['Marie', 'Durand', 'Marie Durand'], answer: 'Marie', explanation: 'Marie est le prénom ; Durand est le nom de famille.' },
-      { type: 'choice', prompt: 'Dans « Marie Durand », quel est le nom de famille ?', choices: ['Durand', 'Marie', '17 ans'], answer: 'Durand', explanation: 'Durand est le nom de famille.' },
-      { type: 'text', prompt: 'Complétez : Il a 17 ___ .', answer: 'ans', explanation: 'L’âge se dit avec le nombre suivi de « ans ».' },
-      { type: 'choice', prompt: 'Quel verbe emploie-t-on pour indiquer l’âge ?', choices: ['Avoir', 'Être', 'Habiter'], answer: 'Avoir', explanation: 'On dit « J’ai 17 ans » avec le verbe avoir.' },
-    ],
-    greetings: [
-      { type: 'choice', prompt: 'Quelle formule convient pour saluer poliment une commerçante ?', choices: ['Bonjour madame.', 'Salut !', 'À bientôt hier.'], answer: 'Bonjour madame.', explanation: '« Bonjour madame » est une salutation polie.' },
-      { type: 'text', prompt: 'Complétez pour prendre congé : Au ___ !', answer: 'revoir', explanation: 'On prend congé en disant « Au revoir ! ».' },
-      { type: 'choice', prompt: 'Quelle formule demande des nouvelles ?', choices: ['Comment ça va ?', 'Au revoir !', 'Je m’appelle…'], answer: 'Comment ça va ?', explanation: '« Comment ça va ? » demande comment va l’interlocuteur.' },
-      { type: 'choice', prompt: 'Vous répondez positivement à « Comment allez-vous ? ». Que dites-vous ?', choices: ['Très bien, merci.', 'Je viens de Paris.', 'J’ai un cahier.'], answer: 'Très bien, merci.', explanation: '« Très bien, merci » est une réponse positive.' },
-      { type: 'choice', prompt: 'Choisissez l’ordre naturel : A. « Bien, merci. » B. « Comment allez-vous ? » C. « Bonjour madame. »', choices: ['C → B → A', 'A → C → B', 'B → A → C'], answer: 'C → B → A', explanation: 'On salue, on demande des nouvelles, puis on répond.' },
-    ],
-    presentations: [
-      { type: 'choice', prompt: 'Quelle formule sert à parler de soi au début d’une présentation ?', choices: ['Je me présente.', 'Je vous présente.', 'Je te présente.'], answer: 'Je me présente.', explanation: '« Je me présente » annonce que l’on parle de soi.' },
-      { type: 'choice', prompt: 'Un homme dit « Enchanté » ou « Enchantée » ?', choices: ['Enchanté', 'Enchantée', 'Enchantés'], answer: 'Enchanté', explanation: 'Au masculin singulier, on écrit « enchanté ».' },
-      { type: 'text', prompt: 'Complétez : Je vous ___ Madame Lamy.', answer: 'présente', explanation: 'La formule est « Je vous présente… ».' },
-    ],
-    nationality: [
-      { type: 'choice', prompt: 'Une personne vient d’Allemagne. Quelle nationalité peut-elle avoir ?', choices: ['Allemande', 'Allemand', 'Allemagne'], answer: 'Allemande', explanation: 'La forme féminine de cette nationalité est allemande.' },
-      { type: 'choice', prompt: 'Une personne vient des États-Unis. Quelle nationalité peut-elle dire ?', choices: ['Américaine', 'Américain', 'Amérique'], answer: 'Américaine', explanation: 'La forme féminine de la nationalité est américaine.' },
-      { type: 'text', prompt: 'Complétez : Elle est japonaise. Elle vient du ___ .', answer: 'Japon', explanation: 'La nationalité japonaise correspond au Japon.' },
-      { type: 'choice', prompt: 'Comment dit-on la nationalité masculine liée à la France ?', choices: ['Français', 'France', 'Française'], answer: 'Français', explanation: 'Au masculin, on dit français.' },
-    ],
-    addresses: [
-      { type: 'choice', prompt: 'Quel mot désigne le niveau au-dessus du rez-de-chaussée ?', choices: ['Le premier étage', 'Le village', 'La campagne'], answer: 'Le premier étage', explanation: 'Le premier étage se trouve au-dessus du rez-de-chaussée.' },
-      { type: 'choice', prompt: 'Quel logement peut avoir plusieurs étages et plusieurs appartements ?', choices: ['Un immeuble', 'Un stylo', 'Une adresse mail'], answer: 'Un immeuble', explanation: 'Un immeuble comporte des logements sur plusieurs niveaux.' },
-      { type: 'text', prompt: 'Complétez : Paris est une ___ .', answer: 'ville', explanation: 'Paris est une ville.' },
-      { type: 'choice', prompt: 'Comment appelle-t-on un lieu hors de la ville, avec des champs et des villages ?', choices: ['La campagne', 'Le centre-ville', 'Une adresse'], answer: 'La campagne', explanation: 'La campagne désigne un espace rural.' },
-      { type: 'choice', prompt: 'Choisissez l’ordre logique : A. « À Porto. » B. « Vous habitez où ? » C. « Dans quelle ville ? »', choices: ['B → C → A', 'A → B → C', 'C → A → B'], answer: 'B → C → A', explanation: 'On demande d’abord où la personne habite, puis on précise la ville.' },
-    ],
-    contacts: [
-      { type: 'choice', prompt: 'Comment lit-on le signe « - » dans une adresse électronique ?', choices: ['Tiret du haut', 'Arobase', 'Tiret du bas'], answer: 'Tiret du haut', explanation: 'Le signe « - » se lit « tiret du haut ».' },
-      { type: 'choice', prompt: 'Quelle formule demande poliment un numéro de téléphone ?', choices: ['Pouvez-vous me donner votre numéro ?', 'Vous avez quel âge ?', 'Quel est votre métier ?'], answer: 'Pouvez-vous me donner votre numéro ?', explanation: 'Cette phrase demande poliment les coordonnées téléphoniques.' },
-      { type: 'text', prompt: 'Dans une adresse électronique, le signe @ se dit ___ .', answer: 'arobase', explanation: 'Le signe @ se lit « arobase ».' },
-      { type: 'choice', prompt: 'Quel élément est une coordonnée de contact ?', choices: ['Un numéro de téléphone', 'Une fourchette', 'Un croissant'], answer: 'Un numéro de téléphone', explanation: 'Le numéro de téléphone permet de contacter une personne.' },
-      { type: 'choice', prompt: 'Quel est l’indicatif téléphonique de la Belgique ?', choices: ['32', '33', '41'], answer: '32', explanation: 'L’indicatif de la Belgique est 32.' },
-    ],
-    professions: [
-      { type: 'choice', prompt: 'Quel métier travaille souvent dans une boulangerie ?', choices: ['Boulanger ou boulangère', 'Facteur ou factrice', 'Médecin'], answer: 'Boulanger ou boulangère', explanation: 'Le boulanger ou la boulangère travaille dans une boulangerie.' },
-      { type: 'choice', prompt: 'Où peut travailler un ouvrier ?', choices: ['Dans une usine', 'Dans une pharmacie', 'Dans une gare'], answer: 'Dans une usine', explanation: 'L’usine est un lieu de travail cité dans la fiche.' },
-      { type: 'choice', prompt: 'Qui soigne les dents ?', choices: ['Un dentiste', 'Un facteur', 'Un serveur'], answer: 'Un dentiste', explanation: 'Le dentiste soigne les dents.' },
-      { type: 'text', prompt: 'Une personne qui sert les clients au restaurant est un ___ ou une serveuse.', answer: 'serveur', explanation: 'Au masculin, cette profession se dit « serveur ».' },
-    ],
-    activities: [
-      { type: 'choice', prompt: 'Quelle activité est un sport nautique ?', choices: ['La natation', 'La photographie', 'Le théâtre'], answer: 'La natation', explanation: 'La natation est un sport.' },
-      { type: 'choice', prompt: 'Quelle activité se pratique avec un vélo ?', choices: ['Le vélo', 'Le chant', 'Le piano'], answer: 'Le vélo', explanation: 'Le vélo est une activité sportive ou de loisir.' },
-      { type: 'choice', prompt: 'Quelle activité est un loisir musical ?', choices: ['Le piano', 'Le patinage', 'La boxe'], answer: 'Le piano', explanation: 'Jouer du piano est une activité musicale.' },
-      { type: 'text', prompt: 'Complétez : Je fais ___ boxe.', answer: 'de la', explanation: 'On dit « faire de la boxe ».' },
-    ],
-    family: [
-      { type: 'choice', prompt: 'Le père et la mère sont les ___ .', choices: ['parents', 'enfants', 'cousins'], answer: 'parents', explanation: 'Le père et la mère sont les parents.' },
-      { type: 'choice', prompt: 'Comment appelle-t-on la sœur de son père ?', choices: ['La tante', 'La nièce', 'La grand-mère'], answer: 'La tante', explanation: 'La sœur de son père est sa tante.' },
-      { type: 'choice', prompt: 'Quel mot désigne le fils de son frère ou de sa sœur ?', choices: ['Le neveu', 'Le beau-père', 'Le grand-père'], answer: 'Le neveu', explanation: 'Le fils de son frère ou de sa sœur est son neveu.' },
-      { type: 'text', prompt: 'Un homme et une femme mariés forment un ___ .', answer: 'couple', explanation: 'Deux personnes mariées forment un couple.' },
-      { type: 'choice', prompt: 'Quel document peut indiquer la date de naissance ?', choices: ['Un acte de naissance', 'Un menu', 'Un ticket de métro'], answer: 'Un acte de naissance', explanation: 'La date de naissance figure sur les documents d’état civil.' },
-    ],
-    'fruits-vegetables': [
-      { type: 'choice', prompt: 'Quel produit est un légume ?', choices: ['Une courgette', 'Une cerise', 'Un raisin'], answer: 'Une courgette', explanation: 'La courgette est un légume.' },
-      { type: 'choice', prompt: 'Quel fruit est cité parmi les produits du marché ?', choices: ['La cerise', 'Le poivron', 'La pomme de terre'], answer: 'La cerise', explanation: 'La cerise est un fruit.' },
-      { type: 'choice', prompt: 'Quel produit pousse sous la terre ?', choices: ['La pomme de terre', 'La banane', 'Le raisin'], answer: 'La pomme de terre', explanation: 'La pomme de terre est un légume du marché.' },
-      { type: 'text', prompt: 'Complétez la demande : Je voudrais un ___ de pommes.', answer: 'kilo', explanation: 'On peut demander un kilo de pommes.' },
-      { type: 'choice', prompt: 'Pour acheter 300 grammes, quelle unité de poids demande-t-on ?', choices: ['Des grammes', 'Des litres', 'Des mètres'], answer: 'Des grammes', explanation: 'Les grammes servent à mesurer le poids des aliments.' },
-    ],
-    food: [
-      { type: 'choice', prompt: 'Quel aliment se trouve à la poissonnerie ?', choices: ['Une huître', 'Un bifteck', 'Un yaourt'], answer: 'Une huître', explanation: 'Les huîtres sont des produits de la poissonnerie.' },
-      { type: 'choice', prompt: 'Quel produit vient de la mer ?', choices: ['Une moule', 'Une saucisse', 'Un œuf'], answer: 'Une moule', explanation: 'La moule est un fruit de mer.' },
-      { type: 'choice', prompt: 'Quel aliment est une viande ?', choices: ['Un rôti de bœuf', 'Une bouteille de lait', 'Du riz'], answer: 'Un rôti de bœuf', explanation: 'Le rôti de bœuf est une viande.' },
-      { type: 'choice', prompt: 'Quel produit est au rayon épicerie ?', choices: ['De la farine', 'Un poulet', 'Une huître'], answer: 'De la farine', explanation: 'La farine se trouve au rayon épicerie.' },
-      { type: 'text', prompt: 'Complétez : Le camembert est un ___ .', answer: 'fromage', explanation: 'Le camembert est un fromage.' },
-    ],
-    bakery: [
-      { type: 'choice', prompt: 'Quelle pâtisserie est une tarte ?', choices: ['Une tarte aux pommes', 'Une baguette', 'Un pain de mie'], answer: 'Une tarte aux pommes', explanation: 'La tarte aux pommes est une pâtisserie.' },
-      { type: 'choice', prompt: 'Quel produit est une viennoiserie ?', choices: ['Un pain aux raisins', 'Un bifteck', 'Une assiette'], answer: 'Un pain aux raisins', explanation: 'Le pain aux raisins est une viennoiserie.' },
-      { type: 'choice', prompt: 'Quel produit est un dessert glacé ?', choices: ['Une glace', 'Un pain de campagne', 'Une baguette'], answer: 'Une glace', explanation: 'La glace est un dessert glacé.' },
-      { type: 'choice', prompt: 'Comment appelle-t-on une pâtisserie au chocolat allongée ?', choices: ['Un éclair au chocolat', 'Un pain de mie', 'Une salade'], answer: 'Un éclair au chocolat', explanation: 'L’éclair au chocolat est une pâtisserie.' },
-      { type: 'choice', prompt: 'Choisissez l’ordre naturel à la boulangerie : A. « Voilà, merci. » B. « Bonjour, que désirez-vous ? » C. « Une baguette, s’il vous plaît. »', choices: ['B → C → A', 'A → B → C', 'C → A → B'], answer: 'B → C → A', explanation: 'La boulangère salue et demande la commande, le client répond, puis reçoit son achat.' },
-    ],
-    cutlery: [
-      { type: 'choice', prompt: 'Quel objet sert à couper les aliments ?', choices: ['Un couteau', 'Une assiette', 'Un verre'], answer: 'Un couteau', explanation: 'On coupe les aliments avec un couteau.' },
-      { type: 'choice', prompt: 'Au petit-déjeuner, lequel peut-on boire ?', choices: ['Du thé', 'Un croissant', 'Une tartine'], answer: 'Du thé', explanation: 'Le thé est une boisson ; le croissant et la tartine sont des aliments.' },
-      { type: 'text', prompt: 'Complétez : Pour couper un aliment, on utilise un ___ .', answer: 'couteau', explanation: 'On coupe les aliments avec un couteau.' },
-      { type: 'choice', prompt: 'Au Canada, comment peut-on appeler le repas du soir ?', choices: ['Le souper', 'Le petit-déjeuner', 'Le goûter'], answer: 'Le souper', explanation: 'La fiche signale « souper » pour le repas du soir au Canada.' },
-    ],
-    menu: [
-      { type: 'choice', prompt: 'Quel plat peut être une entrée ?', choices: ['Une salade de tomates', 'Une mousse au chocolat', 'Un billet'], answer: 'Une salade de tomates', explanation: 'La salade de tomates peut être proposée en entrée.' },
-      { type: 'choice', prompt: 'Quel élément est un dessert ?', choices: ['Une mousse au chocolat', 'Un bifteck-frites', 'Une salade de tomates'], answer: 'Une mousse au chocolat', explanation: 'La mousse au chocolat est un dessert.' },
-      { type: 'choice', prompt: 'Que signifie « plat du jour » ?', choices: ['Le plat proposé spécialement aujourd’hui', 'Le dessert de la semaine', 'La réservation du soir'], answer: 'Le plat proposé spécialement aujourd’hui', explanation: 'Le plat du jour est la proposition du restaurant pour la journée.' },
-      { type: 'choice', prompt: 'Vous ne mangez pas de viande. Que pouvez-vous demander ?', choices: ['Un plat de poisson', 'Un bifteck', 'Un rôti de veau'], answer: 'Un plat de poisson', explanation: 'Le poisson est une alternative à la viande dans le dialogue de la fiche.' },
-      { type: 'choice', prompt: 'Choisissez l’ordre logique d’une réservation : A. donner son nom, B. demander une table, C. confirmer l’heure.', choices: ['B → A → C', 'A → C → B', 'C → B → A'], answer: 'B → A → C', explanation: 'On demande une table, on donne son nom, puis on confirme l’heure proposée.' },
-    ],
-    gastronomy: [
-      { type: 'choice', prompt: 'Quel plat contient le mot « bourguignon » ?', choices: ['Le bœuf bourguignon', 'La fondue savoyarde', 'La quiche lorraine'], answer: 'Le bœuf bourguignon', explanation: 'Le bœuf bourguignon est une spécialité citée dans le livre.' },
-      { type: 'choice', prompt: 'Quel plat est à base d’oignon selon son nom ?', choices: ['La soupe à l’oignon', 'Le cassoulet', 'La blanquette de veau'], answer: 'La soupe à l’oignon', explanation: 'La soupe à l’oignon porte le nom de cet ingrédient.' },
-      { type: 'choice', prompt: 'Quel plat est une spécialité sénégalaise citée dans le livre ?', choices: ['Le poulet yassa', 'La quiche lorraine', 'La fondue savoyarde'], answer: 'Le poulet yassa', explanation: 'Le poulet yassa figure parmi les plats sénégalais présentés.' },
-    ],
-    payment: [
-      { type: 'choice', prompt: 'Quel objet permet de payer en espèces ?', choices: ['Une pièce', 'Un agenda', 'Une ordonnance'], answer: 'Une pièce', explanation: 'Une pièce est de la monnaie en espèces.' },
-      { type: 'choice', prompt: 'Quel moyen de paiement comporte une signature ?', choices: ['Un chèque', 'Une baguette', 'Un ticket de métro'], answer: 'Un chèque', explanation: 'Un chèque doit être signé.' },
-      { type: 'text', prompt: 'Écrivez en chiffres : sept euros et soixante centimes.', answer: '7,60', explanation: 'Sept euros et soixante centimes s’écrivent 7,60 €.' },
-      { type: 'choice', prompt: 'À partir de quel montant le dialogue du livre accepte-t-il les chèques ?', choices: ['15 euros', '5 euros', '50 euros'], answer: '15 euros', explanation: 'Dans le dialogue de la fiche, le chèque est accepté à partir de 15 euros.' },
-      { type: 'choice', prompt: 'Après le paiement en espèces, que peut rendre le vendeur ?', choices: ['La monnaie', 'Le menu', 'Le billet de train'], answer: 'La monnaie', explanation: 'Le vendeur peut rendre la monnaie après le paiement.' },
-    ],
-    directions: [
-      { type: 'choice', prompt: 'Sur le trajet de Romain, que fait-on après être allé tout droit ?', choices: ['On tourne à droite.', 'On prend le métro.', 'On traverse la campagne.'], answer: 'On tourne à droite.', explanation: 'Le message indique de tourner à droite, puis de passer devant la poste.' },
-      { type: 'choice', prompt: 'Quel mot indique qu’un lieu est proche ?', choices: ['Près', 'Loin', 'En provenance'], answer: 'Près', explanation: '« Près » indique une courte distance.' },
-      { type: 'choice', prompt: 'Quelle direction est opposée à l’ouest ?', choices: ['L’est', 'Le nord', 'Le sud'], answer: 'L’est', explanation: 'L’est et l’ouest sont des directions opposées.' },
-      { type: 'choice', prompt: 'Quel repère peut aider à trouver une adresse dans le message ?', choices: ['La poste', 'Un yaourt', 'Une fourchette'], answer: 'La poste', explanation: 'La poste est un repère cité sur l’itinéraire.' },
-      { type: 'text', prompt: 'Complétez : La Bretagne est à l’___ de la France.', answer: 'ouest', explanation: 'La fiche situe la Bretagne à l’ouest de la France.' },
-    ],
-    transport: [
-      { type: 'choice', prompt: 'Dans le billet de la fiche, quelle est la ville de départ ?', choices: ['Metz', 'Cannes', 'Paris'], answer: 'Metz', explanation: 'Le billet indique un départ de Metz-Ville.' },
-      { type: 'text', prompt: 'Dans ce billet, quelle est la ville d’arrivée ?', answer: 'Cannes', explanation: 'Le billet indique une arrivée à Cannes.' },
-      { type: 'choice', prompt: 'À quelle heure part le train indiqué sur le billet ?', choices: ['6 h 47', '15 h 32', '19 h 53'], answer: '6 h 47', explanation: 'Le départ de Metz-Ville est indiqué à 6 h 47.' },
-      { type: 'choice', prompt: 'À quelle heure arrive le train à Cannes ?', choices: ['15 h 32', '6 h 47', '13 h 40'], answer: '15 h 32', explanation: 'L’arrivée à Cannes est indiquée à 15 h 32.' },
-      { type: 'choice', prompt: 'À quelle station le trajet Porte d’Orléans–Château de Vincennes demande-t-il un changement ?', choices: ['Châtelet', 'Opéra', 'Villiers'], answer: 'Châtelet', explanation: 'La réponse lisible dans l’activité est Châtelet.' },
-    ],
-    shops: [
-      { type: 'choice', prompt: 'Où achète-t-on des fournitures scolaires ?', choices: ['À la papeterie', 'Chez le coiffeur', 'À la pharmacie'], answer: 'À la papeterie', explanation: 'La papeterie vend des fournitures scolaires.' },
-      { type: 'text', prompt: 'Où achète-t-on un journal ?', answer: 'chez le marchand de journaux', explanation: 'Le marchand de journaux vend la presse.' },
-      { type: 'choice', prompt: 'Où peut-on acheter un ticket de loto ?', choices: ['Chez le marchand de journaux', 'À la librairie uniquement', 'À la pharmacie'], answer: 'Chez le marchand de journaux', explanation: 'Le marchand de journaux propose des tickets de loto.' },
-      { type: 'choice', prompt: 'Où va-t-on pour une coupe de cheveux ?', choices: ['Chez le coiffeur', 'À la papeterie', 'À la gare'], answer: 'Chez le coiffeur', explanation: 'Le coiffeur réalise une coupe de cheveux.' },
-    ],
-    appearance: [
-      { type: 'choice', prompt: 'Quelle couleur décrit les yeux dans « Elle a les yeux verts » ?', choices: ['Verts', 'Grands', 'Longs'], answer: 'Verts', explanation: '« Verts » décrit ici la couleur des yeux.' },
-      { type: 'choice', prompt: 'Quel adjectif décrit la longueur des cheveux ?', choices: ['Longs', 'Verts', 'Mince'], answer: 'Longs', explanation: 'On dit « les cheveux longs ».' },
-      { type: 'text', prompt: 'Complétez : Il a les cheveux ___ (couleur du chocolat).', answer: 'bruns', explanation: 'On peut dire « les cheveux bruns ».' },
-      { type: 'choice', prompt: 'Une personne qui n’est pas grosse est plutôt…', choices: ['Mince', 'Grande', 'Rousse'], answer: 'Mince', explanation: '« Mince » décrit une silhouette fine.' },
-      { type: 'choice', prompt: 'Quelle phrase décrit correctement une femme de grande taille ?', choices: ['Elle est grande.', 'Elle est grand.', 'Elle a les cheveux grandes.'], answer: 'Elle est grande.', explanation: 'L’adjectif s’accorde au féminin : grande.' },
-    ],
-    clothing: [
-      { type: 'choice', prompt: 'Quel vêtement peut-on porter pour un mariage ?', choices: ['Un costume', 'Un surligneur', 'Un tablier de cuisine'], answer: 'Un costume', explanation: 'Le costume est un vêtement porté notamment pour une cérémonie.' },
-      { type: 'choice', prompt: 'Quel vêtement est généralement porté en bas du corps ?', choices: ['Une jupe', 'Une chemise', 'Une cravate'], answer: 'Une jupe', explanation: 'La jupe se porte sur le bas du corps.' },
-      { type: 'choice', prompt: 'Quel accessoire protège de la pluie ?', choices: ['Un parapluie', 'Un pantalon', 'Une chaussette'], answer: 'Un parapluie', explanation: 'Le parapluie protège de la pluie.' },
-      { type: 'choice', prompt: 'Lequel est un sous-vêtement ?', choices: ['Un soutien-gorge', 'Un manteau', 'Une ceinture'], answer: 'Un soutien-gorge', explanation: 'Le soutien-gorge est un sous-vêtement.' },
-      { type: 'text', prompt: 'Pour demander la taille d’un vêtement, on dit : « Vous faites quelle ___ ? »', answer: 'taille', explanation: 'On demande la taille d’un vêtement avec « Vous faites quelle taille ? ».' },
-    ],
-    health: [
-      { type: 'choice', prompt: 'Quel symptôme exprime une température élevée ?', choices: ['De la fièvre', 'Un billet', 'Une ordonnance'], answer: 'De la fièvre', explanation: 'La fièvre est une température corporelle élevée.' },
-      { type: 'choice', prompt: 'Quel produit est adapté à une douleur à la gorge dans le vocabulaire de la fiche ?', choices: ['Des pastilles pour la gorge', 'Des pansements', 'Un ticket'], answer: 'Des pastilles pour la gorge', explanation: 'Les pastilles pour la gorge sont citées pour ce symptôme.' },
-      { type: 'choice', prompt: 'Quel produit peut-on utiliser pour nettoyer une petite plaie ?', choices: ['Un désinfectant', 'Du sirop', 'Un yaourt'], answer: 'Un désinfectant', explanation: 'Le désinfectant sert à désinfecter une plaie.' },
-      { type: 'choice', prompt: 'Quel produit peut-on mettre sur une petite blessure ?', choices: ['Un pansement', 'Une pastille', 'Une baguette'], answer: 'Un pansement', explanation: 'Le pansement protège une blessure.' },
-      { type: 'choice', prompt: 'Où achète-t-on les médicaments prescrits ?', choices: ['À la pharmacie', 'À la papeterie', 'À la boulangerie'], answer: 'À la pharmacie', explanation: 'Les médicaments s’achètent à la pharmacie.' },
-    ],
-    emotions: [
-      { type: 'choice', prompt: 'En hiver, quelle sensation peut-on exprimer ?', choices: ['J’ai froid.', 'Je suis une pharmacie.', 'J’ai une adresse.'], answer: 'J’ai froid.', explanation: '« J’ai froid » exprime une sensation liée à la température.' },
-      { type: 'text', prompt: 'Complétez : Je suis en ___ .', answer: 'colère', explanation: '« Être en colère » signifie être fâché.' },
-      { type: 'choice', prompt: 'Au restaurant, un plat semble délicieux. Quelle réaction convient ?', choices: ['Ça a l’air bon !', 'Je suis perdu.', 'Je ne comprends pas.'], answer: 'Ça a l’air bon !', explanation: 'Cette phrase exprime une réaction positive devant un plat.' },
-    ],
-    preferences: [
-      { type: 'choice', prompt: 'Quel adjectif exprime une qualité positive ?', choices: ['Sympathique', 'Antipathique', 'Détestable'], answer: 'Sympathique', explanation: '« Sympathique » décrit une qualité positive.' },
-      { type: 'choice', prompt: 'Quel adjectif peut décrire une personne qui fait rire ?', choices: ['Drôle', 'Enrhumée', 'Rousse'], answer: 'Drôle', explanation: '« Drôle » décrit une personne amusante.' },
-      { type: 'choice', prompt: 'Quelle expression signifie que l’on n’aime pas du tout un aliment ?', choices: ['Je déteste…', 'J’adore…', 'Je préfère…'], answer: 'Je déteste…', explanation: '« Je déteste » exprime un goût très négatif.' },
-      { type: 'text', prompt: 'Complétez : J’___ le poisson.', answer: 'aime', explanation: 'On exprime un goût avec « J’aime… ».' },
-    ],
-    housing: [
-      { type: 'choice', prompt: 'Combien de pièces comporte l’appartement recherché dans l’activité ?', choices: ['Trois pièces', 'Une pièce', 'Six pièces'], answer: 'Trois pièces', explanation: 'L’activité présente la recherche d’un appartement de trois pièces.' },
-      { type: 'choice', prompt: 'Quel est le loyer mensuel de la maison proposée dans le dialogue ?', choices: ['700 euros', '70 euros', '7 000 euros'], answer: '700 euros', explanation: 'La maison proposée coûte 700 euros par mois.' },
-      { type: 'choice', prompt: 'La maison du dialogue se trouve dans quelle ville ?', choices: ['Aubagne', 'Cannes', 'Budapest'], answer: 'Aubagne', explanation: 'La maison proposée est située à Aubagne.' },
-      { type: 'choice', prompt: 'Quelle pièce sert à préparer les repas ?', choices: ['La cuisine', 'La chambre', 'Le garage'], answer: 'La cuisine', explanation: 'On prépare les repas dans la cuisine.' },
-      { type: 'text', prompt: 'Complétez : un salon, une chambre, une cuisine sont des ___ .', answer: 'pièces', explanation: 'Ce sont des pièces d’un logement.' },
-    ],
-  };
-
-  course.lessons.forEach((lesson) => lesson.questions.push(...addedQuestions[lesson.id]));
-
-  const familyBilan = {
-    id: 'bilan-family',
-    title: 'Bilan : se présenter et parler de sa famille',
-    sourcePages: '46–47',
-    goal: 'Réunir les mots de la famille et les informations d’une présentation.',
-    explanation: [
-      'Le bilan reprend les liens familiaux, l’identité, l’âge, la nationalité, la ville et la profession.',
-      'Pour présenter une personne, on peut donner son prénom, son âge, son pays, sa ville et son métier.',
-    ],
-    cards: [
-      { title: 'Identité', text: 'Prénom et nom de famille.', tone: 'lilac' },
-      { title: 'Origine', text: 'Nationalité et pays.', tone: 'peach' },
-      { title: 'Vie quotidienne', text: 'Ville, âge et profession.', tone: 'mint' },
-    ],
-    questions: [
-      { type: 'choice', prompt: 'Quel est l’âge d’Alexandros Constantinou dans le tableau du bilan ?', choices: ['25 ans', '30 ans', '40 ans'], answer: '25 ans', explanation: 'Le tableau donne 25 ans à Alexandros Constantinou.' },
-      { type: 'choice', prompt: 'Quelle est la nationalité d’Alexandros ?', choices: ['Grec', 'Hongrois', 'Chinois'], answer: 'Grec', explanation: 'Le tableau indique la nationalité grecque au masculin : grec.' },
-      { type: 'text', prompt: 'Dans quelle ville habite Alexandros ?', answer: 'Athènes', explanation: 'La ville indiquée pour Alexandros est Athènes.' },
-      { type: 'choice', prompt: 'Quel métier exercent Mei et Liam ?', choices: ['Boulangers', 'Étudiants', 'Coiffeurs'], answer: 'Boulangers', explanation: 'Le tableau indique la profession de boulanger pour Mei et Liam.' },
-      { type: 'choice', prompt: 'Quelle est la nationalité d’Erika Kovacs ?', choices: ['Hongroise', 'Grecque', 'Française'], answer: 'Hongroise', explanation: 'Le tableau indique qu’Erika est hongroise.' },
-      { type: 'choice', prompt: 'Dans quelle ville habite Erika ?', choices: ['Budapest', 'Athènes', 'Pékin'], answer: 'Budapest', explanation: 'Le tableau associe Erika à Budapest.' },
-      { type: 'choice', prompt: 'Quel métier exerce Erika ?', choices: ['Coiffeuse', 'Boulangère', 'Étudiante'], answer: 'Coiffeuse', explanation: 'Le tableau indique la profession de coiffeuse.' },
-      { type: 'choice', prompt: 'Comment appelle-t-on la mère de son père ?', choices: ['La grand-mère', 'La belle-sœur', 'La fille'], answer: 'La grand-mère', explanation: 'La mère de son père est sa grand-mère.' },
-    ],
-  };
-  const familyIndex = course.lessons.findIndex((lesson) => lesson.id === 'family');
-  course.lessons.splice(familyIndex + 1, 0, familyBilan);
-
-  const secondBilan = {
-    id: 'bilan-final',
-    title: 'Bilan : les achats, les goûts et le logement',
-    sourcePages: '104–105',
-    goal: 'Réviser les commerces, les aliments, les préférences et le logement.',
-    explanation: [
-      'Le bilan réunit des tâches sur les commerces, les fruits et légumes, le petit-déjeuner, les vêtements et les annonces de logement.',
-      'Les activités audio du bilan ne sont pas incluses : aucun enregistrement n’accompagne le fichier OCR.',
-    ],
-    cards: [
-      { title: 'Les commerces', text: 'Associer un magasin au produit recherché.', tone: 'lilac' },
-      { title: 'Les aliments', text: 'Reconnaître les fruits, les légumes et le petit-déjeuner.', tone: 'peach' },
-      { title: 'Le logement', text: 'Comprendre le nombre de pièces et le loyer.', tone: 'mint' },
-    ],
-    questions: [
-      { type: 'choice', prompt: 'À la librairie-papeterie, qu’achète-t-on ?', choices: ['Un agenda', 'Un sirop', 'Une baguette'], answer: 'Un agenda', explanation: 'On achète un agenda à la librairie-papeterie.' },
-      { type: 'choice', prompt: 'Chez le marchand de journaux, qu’achète-t-on ?', choices: ['Un journal', 'Des médicaments', 'Un appartement'], answer: 'Un journal', explanation: 'Le marchand de journaux vend des journaux.' },
-      { type: 'choice', prompt: 'Quel mot est un fruit du bilan ?', choices: ['Ananas', 'Surligneur', 'Pansement'], answer: 'Ananas', explanation: 'L’ananas est un fruit.' },
-      { type: 'choice', prompt: 'Quel mot désigne un légume ou un produit du rayon légumes ?', choices: ['Champignon', 'Baguette', 'Ordonnance'], answer: 'Champignon', explanation: 'Le champignon figure parmi les produits de la grille du bilan.' },
-      { type: 'choice', prompt: 'Au petit-déjeuner, lequel est une boisson ?', choices: ['Le thé', 'La tartine', 'Le croissant'], answer: 'Le thé', explanation: 'Le thé est une boisson ; la tartine et le croissant sont des aliments.' },
-      { type: 'choice', prompt: 'Quel adjectif complète « Lucile est ___ » pour dire qu’elle fait rire ?', choices: ['Drôle', 'Enrhumée', 'Grande'], answer: 'Drôle', explanation: '« Drôle » signifie amusante.' },
-      { type: 'choice', prompt: 'Pour dire qu’on aime beaucoup les crêpes, on peut dire…', choices: ['J’adore les crêpes.', 'Je déteste les crêpes.', 'Je suis enrhumé.'], answer: 'J’adore les crêpes.', explanation: '« J’adore » exprime un goût très positif.' },
-      { type: 'choice', prompt: 'Dans une annonce, « studio 1 pièce » désigne quel logement ?', choices: ['Un studio', 'Une maison de quatre pièces', 'Une chambre d’hôpital'], answer: 'Un studio', explanation: 'Un studio est un logement d’une pièce.' },
-      { type: 'text', prompt: 'Complétez au féminin : Je suis ___ ! (heureux)', answer: 'heureuse', explanation: 'Le féminin de « heureux » est « heureuse ».' },
-      { type: 'text', prompt: 'Quel verbe exprime le contraire de « adorer » : je ___ ?', answer: 'déteste', explanation: '« Détester » exprime un goût très négatif.' },
-    ],
-  };
-  const housingIndex = course.lessons.findIndex((lesson) => lesson.id === 'housing');
-  course.lessons.splice(housingIndex + 1, 0, secondBilan);
-
-  course.finalTest.push(
-    { type: 'choice', prompt: 'Dans une trousse, lequel trouve-t-on ?', choices: ['Un surligneur', 'Un bifteck', 'Un billet de train'], answer: 'Un surligneur', explanation: 'Le surligneur est un objet scolaire.' },
-    { type: 'choice', prompt: 'Au marché, lequel achète-t-on ?', choices: ['Des pommes de terre', 'Des médicaments', 'Un menu'], answer: 'Des pommes de terre', explanation: 'Les pommes de terre sont des produits du marché.' },
-    { type: 'choice', prompt: 'À la boulangerie, quel produit trouve-t-on ?', choices: ['Un éclair au chocolat', 'De l’aspirine', 'Du coton'], answer: 'Un éclair au chocolat', explanation: 'L’éclair au chocolat est une pâtisserie de boulangerie.' },
-    { type: 'choice', prompt: 'À la pharmacie, quel produit trouve-t-on ?', choices: ['Des pastilles pour la gorge', 'Des tomates', 'Des billets de train'], answer: 'Des pastilles pour la gorge', explanation: 'Les pastilles pour la gorge sont vendues en pharmacie.' },
-    { type: 'choice', prompt: 'Au restaurant, quel objet trouve-t-on sur la table ?', choices: ['Une assiette', 'Une culotte', 'Un pantalon'], answer: 'Une assiette', explanation: 'On utilise une assiette pour servir le repas.' },
-    { type: 'choice', prompt: 'Quelle pièce trouve-t-on dans un appartement ?', choices: ['Une cuisine', 'Un croissant', 'Un bus'], answer: 'Une cuisine', explanation: 'La cuisine est une pièce d’un logement.' },
-    { type: 'choice', prompt: 'Dans un magasin de vêtements, lequel trouve-t-on ?', choices: ['Une ceinture', 'De la farine', 'De l’huile'], answer: 'Une ceinture', explanation: 'La ceinture est un accessoire vestimentaire.' },
-    { type: 'choice', prompt: 'Lequel est un lieu de la ville ?', choices: ['Une gare', 'Un yaourt', 'Un bifteck'], answer: 'Une gare', explanation: 'La gare est un lieu en ville.' },
-    { type: 'choice', prompt: 'À la librairie-papeterie, lequel trouve-t-on ?', choices: ['Des fournitures scolaires', 'Des slips', 'Des chaussures'], answer: 'Des fournitures scolaires', explanation: 'La librairie-papeterie vend des fournitures scolaires.' },
-    { type: 'choice', prompt: 'Au rayon épicerie, lequel trouve-t-on ?', choices: ['De la moutarde', 'Du raisin', 'Des oignons'], answer: 'De la moutarde', explanation: 'La moutarde est un produit d’épicerie.' },
-    { type: 'text', prompt: 'On achète des fruits de mer au rayon ___ .', answer: 'poissonnerie', explanation: 'Les fruits de mer se trouvent à la poissonnerie.' },
-    { type: 'text', prompt: 'Pour saluer un ami de façon familière, on peut dire ___ .', answer: 'salut', explanation: '« Salut » est une formule familière.' },
-    { type: 'text', prompt: 'Mélanie travaille dans un magasin et vend des produits : elle est ___ .', answer: 'vendeuse', explanation: 'Une femme qui vend des produits est une vendeuse.' },
-    { type: 'text', prompt: 'Le ___ au restaurant peut proposer une entrée, un plat et un dessert.', answer: 'menu', explanation: 'Le menu présente les entrées, les plats et les desserts.' },
-    { type: 'text', prompt: 'Pour acheter un magazine, on peut aller chez le marchand de ___ .', answer: 'journaux', explanation: 'Le marchand de journaux vend des magazines.' },
-    { type: 'text', prompt: 'Pour prendre le train, on achète un ___ .', answer: 'billet', explanation: 'Le billet est un titre de transport.' },
-    { type: 'text', prompt: 'Le ___ au chocolat est une viennoiserie.', answer: 'pain', explanation: 'On dit « pain au chocolat ».' },
-    { type: 'choice', prompt: 'La lettre « a » est…', choices: ['Une voyelle', 'Une consonne', 'Un chiffre'], answer: 'Une voyelle', explanation: 'A est une voyelle.' },
-    { type: 'choice', prompt: 'Où peut-on acheter un rôti de veau ?', choices: ['À la boucherie', 'À la librairie', 'À la pharmacie'], answer: 'À la boucherie', explanation: 'Le rôti de veau est une viande vendue à la boucherie.' },
-    { type: 'choice', prompt: 'Au restaurant, que demande-t-on pour régler le repas ?', choices: ['L’addition', 'L’ordonnance', 'Le cahier'], answer: 'L’addition', explanation: 'On demande l’addition pour payer le repas.' },
-    { type: 'choice', prompt: 'Dans le tableau du bilan, Alexandros vient de quel pays ?', choices: ['La Grèce', 'La Hongrie', 'La Chine'], answer: 'La Grèce', explanation: 'Le tableau associe Alexandros à la Grèce.' },
-    { type: 'text', prompt: 'Complétez avec le verbe avoir : Elle ___ les yeux verts.', answer: 'a', explanation: 'On dit « Elle a les yeux verts ».' },
-    { type: 'text', prompt: 'Complétez : Combien ___ cet appartement ?', answer: 'coûte', explanation: 'La question sur le prix est « Combien coûte cet appartement ? ».' },
-    { type: 'text', prompt: 'Complétez : Je ___ une baguette, s’il vous plaît.', answer: 'voudrais', explanation: '« Je voudrais… » est une formule de commande polie.' },
-    { type: 'text', prompt: 'Complétez : Je ___ enrhumée.', answer: 'suis', explanation: 'On dit « Je suis enrhumée ».' },
-    { type: 'choice', prompt: 'Quarante et un s’écrit…', choices: ['41', '81', '14'], answer: '41', explanation: 'Quarante et un correspond au nombre 41.' },
-    { type: 'choice', prompt: 'Au restaurant, que donne souvent le serveur au début ?', choices: ['La carte', 'L’addition', 'Une ordonnance'], answer: 'La carte', explanation: 'Le serveur présente la carte pour choisir le repas.' },
-    { type: 'choice', prompt: 'Eva est la fille de ma mère : c’est…', choices: ['Ma sœur', 'Mon frère', 'Ma tante'], answer: 'Ma sœur', explanation: 'La fille de sa mère est sa sœur.' },
-    { type: 'choice', prompt: 'Nicolas vient de France : il est…', choices: ['Français', 'Francien', 'France'], answer: 'Français', explanation: 'La nationalité masculine est français.' },
-    { type: 'choice', prompt: 'Sur quel moyen de paiement écrit-on un montant en lettres ?', choices: ['Un chèque', 'Une carte bancaire', 'Une pièce'], answer: 'Un chèque', explanation: 'Le montant en toutes lettres s’écrit sur le chèque.' },
-    { type: 'choice', prompt: 'Au rayon boucherie, que peut-on acheter ?', choices: ['Un bifteck et des saucisses', 'Des huîtres et des moules', 'Des oranges et des raisins'], answer: 'Un bifteck et des saucisses', explanation: 'Le bifteck et les saucisses sont des produits de boucherie.' },
-    { type: 'choice', prompt: 'À la poissonnerie, que peut-on acheter ?', choices: ['Des huîtres et des moules', 'Un rôti et des saucisses', 'Du pain et un éclair'], answer: 'Des huîtres et des moules', explanation: 'Les huîtres et les moules sont des produits de la mer.' },
-    { type: 'choice', prompt: 'Pour pratiquer un sport, laquelle de ces activités peut-on faire ?', choices: ['De la boxe', 'Du piano', 'De la pharmacie'], answer: 'De la boxe', explanation: 'La boxe est un sport.' },
-    { type: 'choice', prompt: 'Que trouve-t-on dans une trousse scolaire ?', choices: ['Un surligneur et un stylo', 'Du riz et du sel', 'Un menu et une fourchette'], answer: 'Un surligneur et un stylo', explanation: 'Le surligneur et le stylo sont des objets scolaires.' },
-    { type: 'choice', prompt: 'Quelle nationalité correspond à une personne qui vient de Chine ?', choices: ['Chinoise', 'Allemagne', 'Hongrie'], answer: 'Chinoise', explanation: 'Une femme qui vient de Chine peut dire « chinoise ».' },
-    { type: 'text', prompt: 'Louis, ce n’est pas mon nom de famille : c’est mon ___ .', answer: 'prénom', explanation: 'Le prénom est le nom personnel ; le nom de famille est le patronyme.' },
-    { type: 'text', prompt: 'Denis n’est pas gentil ; il est ___ .', answer: 'méchant', explanation: '« Méchant » est un contraire de « gentil ».' },
-    { type: 'text', prompt: 'Tu n’es pas grande, tu es ___ .', answer: 'petite', explanation: '« Petite » est le contraire de « grande » au féminin.' },
-    { type: 'text', prompt: 'Tu ne veux pas poser une question ; tu veux ___ à la question.', answer: 'répondre', explanation: 'On pose une question et on y répond.' },
-    { type: 'text', prompt: 'Tu n’as pas les cheveux courts ; tu as les cheveux ___ .', answer: 'longs', explanation: '« Longs » est le contraire de « courts » pour les cheveux.' },
-    { type: 'choice', prompt: 'Quel est le contraire de « j’adore lire » ?', choices: ['Je déteste lire.', 'Je préfère lire.', 'Je lis un livre.'], answer: 'Je déteste lire.', explanation: '« Détester » exprime le contraire d’« adorer ».' },
-    { type: 'text', prompt: 'Tu n’habites pas en centre-ville ; tu habites en ___ .', answer: 'banlieue', explanation: 'La banlieue se situe à l’extérieur du centre-ville.' },
-    { type: 'text', prompt: 'Ahmed n’est pas vieux ; il est ___ .', answer: 'jeune', explanation: '« Jeune » est le contraire de « vieux ».' },
-    { type: 'text', prompt: 'Au Canada, le repas du midi peut s’appeler le ___ .', answer: 'dîner', explanation: 'La fiche distingue les noms des repas selon les usages régionaux.' },
-    { type: 'choice', prompt: 'La poste est à gauche. Où est-elle si l’on corrige cette information ?', choices: ['À droite', 'Tout droit', 'Au nord'], answer: 'À droite', explanation: '« À droite » est le côté opposé à « à gauche ».' },
-    { type: 'choice', prompt: 'Vrai ou faux ? Le poulet yassa est une spécialité belge.', choices: ['Vrai', 'Faux'], answer: 'Faux', explanation: 'Le livre cite le poulet yassa parmi les plats sénégalais.' },
-    { type: 'choice', prompt: 'Vrai ou faux ? On peut acheter du sirop contre la toux en pharmacie.', choices: ['Vrai', 'Faux'], answer: 'Vrai', explanation: 'Le sirop est un produit de santé vendu en pharmacie.' },
-    { type: 'choice', prompt: 'En France, à quel moment dîne-t-on généralement ?', choices: ['Le soir', 'Le matin', 'Au petit-déjeuner'], answer: 'Le soir', explanation: 'La fiche indique qu’en France, on dîne le soir.' },
-    { type: 'choice', prompt: 'Que demande-t-on pour payer au restaurant ?', choices: ['L’addition', 'Le ticket de métro', 'Le cahier'], answer: 'L’addition', explanation: 'On demande l’addition à la fin du repas.' },
-    { type: 'choice', prompt: 'Vrai ou faux ? En Belgique, on peut dire « nonante » pour 90.', choices: ['Vrai', 'Faux'], answer: 'Vrai', explanation: '« Nonante » est une variante régionale utilisée notamment en Belgique.' },
-    { type: 'choice', prompt: 'Vrai ou faux ? On donne généralement son prénom avant son nom de famille.', choices: ['Vrai', 'Faux'], answer: 'Vrai', explanation: 'On se présente généralement par le prénom, puis le nom de famille.' },
-    { type: 'choice', prompt: 'Vrai ou faux ? Avec un commerçant que l’on ne connaît pas, on emploie généralement « vous ».', choices: ['Vrai', 'Faux'], answer: 'Vrai', explanation: '« Vous » marque une adresse polie dans cette situation.' },
-    { type: 'choice', prompt: 'Dans une adresse électronique, comment lit-on le signe @ ?', choices: ['Arobase', 'Tiret du bas', 'Point'], answer: 'Arobase', explanation: 'Le signe @ se lit « arobase ».' },
-    { type: 'choice', prompt: 'En France, quels gestes peuvent accompagner une salutation ?', choices: ['Une bise ou une poignée de main', 'Un repas ou un billet', 'Un chèque ou un ticket'], answer: 'Une bise ou une poignée de main', explanation: 'La salutation peut s’accompagner d’une bise ou d’une poignée de main selon le contexte.' },
-    { type: 'choice', prompt: 'Vrai ou faux ? En général, on mange le fromage en entrée.', choices: ['Vrai', 'Faux'], answer: 'Faux', explanation: 'La fiche distingue entrée, plat et dessert ; elle ne classe pas le fromage comme entrée.' },
-    { type: 'choice', prompt: 'Vrai ou faux ? L’indicatif téléphonique de la Belgique est 32.', choices: ['Vrai', 'Faux'], answer: 'Vrai', explanation: 'Le test du livre cite l’indicatif 32 pour la Belgique.' },
-    { type: 'choice', prompt: 'Vrai ou faux ? Le pourboire est obligatoire en France.', choices: ['Vrai', 'Faux'], answer: 'Faux', explanation: 'Le pourboire est un supplément facultatif.' },
-  );
-})();
